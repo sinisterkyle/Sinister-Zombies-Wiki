@@ -1,0 +1,657 @@
+[
+{
+"eid": "petmod:arctic_cat",
+"h": 0.8,
+"w": 0.5,
+"name": "pet_arctic_cat",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 1.7000000000000002
+},
+{
+"eid": "petmod:arctic_fox",
+"h": 0.8,
+"w": 0.5,
+"name": "pet_arctic_fox",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 1.7000000000000002
+},
+{
+"eid": "petmod:armordillo",
+"h": 0.6,
+"w": 0.6,
+"name": "pet_armordillo",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 1.94
+},
+{
+"eid": "petmod:baby_zombie",
+"h": 1.0,
+"w": 0.5,
+"name": "pet_baby_zombie",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 2.0
+},
+{
+"eid": "petmod:babydactyl",
+"h": 1.0,
+"w": 0.5,
+"name": "pet_babydactyl",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 2.0
+},
+{
+"eid": "petmod:bat",
+"h": 1.0,
+"w": 0.5,
+"name": "pet_bat",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 2.0
+},
+{
+"eid": "petmod:bee",
+"h": 0.7,
+"w": 0.5,
+"name": "pet_bee",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 1.7000000000000002
+},
+{
+"eid": "petmod:black_cat",
+"h": 0.8,
+"w": 0.5,
+"name": "pet_black_cat",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 1.7000000000000002
+},
+{
+"eid": "petmod:black_wolf",
+"h": 0.9,
+"w": 0.6,
+"name": "pet_black_wolf",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 1.94
+},
+{
+"eid": "petmod:bloomstag",
+"h": 1.9,
+"w": 0.9,
+"name": "pet_bloomstag",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 3.3499999999999996
+},
+{
+"eid": "petmod:bluebird",
+"h": 0.8,
+"w": 0.4,
+"name": "pet_bluebird",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 1.7000000000000002
+},
+{
+"eid": "petmod:bone_dragon",
+"h": 1.3,
+"w": 1.0,
+"name": "pet_bone_dragon",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 2.9000000000000004
+},
+{
+"eid": "petmod:bunny",
+"h": 0.9,
+"w": 0.45,
+"name": "pet_bunny",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 1.85
+},
+{
+"eid": "petmod:cat",
+"h": 0.8,
+"w": 0.5,
+"name": "pet_cat",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 1.7000000000000002
+},
+{
+"eid": "petmod:chameleon",
+"h": 0.6,
+"w": 0.5,
+"name": "pet_chameleon",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 1.7000000000000002
+},
+{
+"eid": "petmod:chick",
+"h": 0.8,
+"w": 0.4,
+"name": "pet_chick",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 1.7000000000000002
+},
+{
+"eid": "petmod:chimera",
+"h": 1.6,
+"w": 1.0,
+"name": "pet_chimera",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 2.9000000000000004
+},
+{
+"eid": "petmod:chocolate_bunny",
+"h": 0.9,
+"w": 0.45,
+"name": "pet_chocolate_bunny",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 1.85
+},
+{
+"eid": "petmod:crab",
+"h": 0.5,
+"w": 0.6,
+"name": "pet_crab",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 1.94
+},
+{
+"eid": "petmod:crow",
+"h": 0.7,
+"w": 0.5,
+"name": "pet_crow",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 1.7000000000000002
+},
+{
+"eid": "petmod:crystal_butterfly",
+"h": 0.6,
+"w": 0.5,
+"name": "pet_crystal_butterfly",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 1.7000000000000002
+},
+{
+"eid": "petmod:cyclops",
+"h": 1.3,
+"w": 0.7,
+"name": "pet_cyclops",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 2.45
+},
+{
+"eid": "petmod:dalmatian",
+"h": 0.8,
+"w": 0.5,
+"name": "pet_dalmatian",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 1.7000000000000002
+},
+{
+"eid": "petmod:dragon",
+"h": 1.0,
+"w": 0.55,
+"name": "pet_dragon",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 2.0
+},
+{
+"eid": "petmod:dryad",
+"h": 1.5,
+"w": 0.55,
+"name": "pet_dryad",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 2.75
+},
+{
+"eid": "petmod:ember_bee",
+"h": 0.7,
+"w": 0.5,
+"name": "pet_ember_bee",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 1.7000000000000002
+},
+{
+"eid": "petmod:emperor_penguin",
+"h": 0.9,
+"w": 0.5,
+"name": "pet_emperor_penguin",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 1.85
+},
+{
+"eid": "petmod:fire_beetle",
+"h": 0.5,
+"w": 0.6,
+"name": "pet_fire_beetle",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 1.94
+},
+{
+"eid": "petmod:flame_dragon",
+"h": 1.3,
+"w": 1.0,
+"name": "pet_flame_dragon",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 2.9000000000000004
+},
+{
+"eid": "petmod:forest_dragon",
+"h": 1.3,
+"w": 1.0,
+"name": "pet_forest_dragon",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 2.9000000000000004
+},
+{
+"eid": "petmod:fox",
+"h": 0.8,
+"w": 0.5,
+"name": "pet_fox",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 1.7000000000000002
+},
+{
+"eid": "petmod:frankenbunny",
+"h": 0.9,
+"w": 0.45,
+"name": "pet_frankenbunny",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 1.85
+},
+{
+"eid": "petmod:frog",
+"h": 0.6,
+"w": 0.5,
+"name": "pet_frog",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 1.7000000000000002
+},
+{
+"eid": "petmod:gearworks",
+"h": 1.1,
+"w": 0.8,
+"name": "pet_gearworks",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 2.4200000000000004
+},
+{
+"eid": "petmod:ghost_dragon",
+"h": 1.3,
+"w": 1.0,
+"name": "pet_ghost_dragon",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 2.9000000000000004
+},
+{
+"eid": "petmod:ghost_spirit",
+"h": 1.3,
+"w": 0.6,
+"name": "pet_ghost_spirit",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 2.45
+},
+{
+"eid": "petmod:ghosthound",
+"h": 1.2,
+"w": 0.8,
+"name": "pet_ghosthound",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 2.4200000000000004
+},
+{
+"eid": "petmod:gloomy_eye",
+"h": 0.6,
+"w": 0.55,
+"name": "pet_gloomy_eye",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 1.8200000000000003
+},
+{
+"eid": "petmod:hell_hound",
+"h": 1.3,
+"w": 0.9,
+"name": "pet_hell_hound",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 2.66
+},
+{
+"eid": "petmod:hippo",
+"h": 1.7999999999999998,
+"w": 1.35,
+"name": "pet_hippo",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 3.74
+},
+{
+"eid": "petmod:ice_wyvern",
+"h": 1.3,
+"w": 1.0,
+"name": "pet_ice_wyvern",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 2.9000000000000004
+},
+{
+"eid": "petmod:imp",
+"h": 1.4,
+"w": 0.6,
+"name": "pet_imp",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 2.5999999999999996
+},
+{
+"eid": "petmod:jellyfish",
+"h": 1.1,
+"w": 0.9,
+"name": "pet_jellyfish",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 2.66
+},
+{
+"eid": "petmod:leprechaun",
+"h": 0.9,
+"w": 0.45,
+"name": "pet_leprechaun",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 1.85
+},
+{
+"eid": "petmod:mech_dragon",
+"h": 1.3,
+"w": 1.0,
+"name": "pet_mech_dragon",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 2.9000000000000004
+},
+{
+"eid": "petmod:mechanical_fox",
+"h": 0.8,
+"w": 0.5,
+"name": "pet_mechanical_fox",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 1.7000000000000002
+},
+{
+"eid": "petmod:mechanical_owl",
+"h": 0.9,
+"w": 0.5,
+"name": "pet_mechanical_owl",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 1.85
+},
+{
+"eid": "petmod:orrery_sentinel",
+"h": 1.1,
+"w": 0.9,
+"name": "pet_orrery_sentinel",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 2.66
+},
+{
+"eid": "petmod:owl",
+"h": 1.0,
+"w": 0.5,
+"name": "pet_owl",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 2.0
+},
+{
+"eid": "petmod:panda",
+"h": 0.9,
+"w": 0.6,
+"name": "pet_panda",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 1.94
+},
+{
+"eid": "petmod:penguin",
+"h": 0.9,
+"w": 0.5,
+"name": "pet_penguin",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 1.85
+},
+{
+"eid": "petmod:poison_dart_frog",
+"h": 0.6,
+"w": 0.5,
+"name": "pet_poison_dart_frog",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 1.7000000000000002
+},
+{
+"eid": "petmod:puppy",
+"h": 0.8,
+"w": 0.5,
+"name": "pet_puppy",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 1.7000000000000002
+},
+{
+"eid": "petmod:red_panda",
+"h": 0.9,
+"w": 0.6,
+"name": "pet_red_panda",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 1.94
+},
+{
+"eid": "petmod:robot",
+"h": 1.0,
+"w": 0.5,
+"name": "pet_robot",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 2.0
+},
+{
+"eid": "petmod:rusty_robot",
+"h": 1.0,
+"w": 0.5,
+"name": "pet_rusty_robot",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 2.0
+},
+{
+"eid": "petmod:sea_turtle",
+"h": 0.5,
+"w": 0.6,
+"name": "pet_sea_turtle",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 1.94
+},
+{
+"eid": "petmod:silverveil",
+"h": 1.4,
+"w": 0.6,
+"name": "pet_silverveil",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 2.5999999999999996
+},
+{
+"eid": "petmod:skeleton",
+"h": 1.1,
+"w": 0.5,
+"name": "pet_skeleton",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 2.1500000000000004
+},
+{
+"eid": "petmod:snowy_owl",
+"h": 1.0,
+"w": 0.5,
+"name": "pet_snowy_owl",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 2.0
+},
+{
+"eid": "petmod:starlight_manta",
+"h": 0.6,
+"w": 1.2,
+"name": "pet_starlight_manta",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 3.38
+},
+{
+"eid": "petmod:sword",
+"h": 1.0,
+"w": 0.4,
+"name": "pet_sword",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 2.0
+},
+{
+"eid": "petmod:sylph",
+"h": 1.4,
+"w": 0.55,
+"name": "pet_sylph",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 2.5999999999999996
+},
+{
+"eid": "petmod:tempest_griffin",
+"h": 1.2,
+"w": 0.9,
+"name": "pet_tempest_griffin",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 2.66
+},
+{
+"eid": "petmod:turtle",
+"h": 0.5,
+"w": 0.6,
+"name": "pet_turtle",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 1.94
+},
+{
+"eid": "petmod:vampire_bat",
+"h": 1.0,
+"w": 0.5,
+"name": "pet_vampire_bat",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 2.0
+},
+{
+"eid": "petmod:water_dragon",
+"h": 1.3,
+"w": 1.0,
+"name": "pet_water_dragon",
+"nbt": "Hat:\"none\",HatRoll:3",
+"extent": 2.9000000000000004
+},
+{
+"eid": "bankaimc:horned_hollow",
+"h": 15.8,
+"w": 3.5,
+"name": "hollow_horned",
+"extent": 19.75
+},
+{
+"eid": "bankaimc:cero_hollow",
+"h": 16.0,
+"w": 2.5,
+"name": "hollow_cero",
+"extent": 20.0
+},
+{
+"eid": "bankaimc:serpent_hollow",
+"h": 16.0,
+"w": 3.0,
+"name": "hollow_serpent",
+"extent": 20.0
+},
+{
+"eid": "bankaimc:stalker_hollow",
+"h": 15.0,
+"w": 4.0,
+"name": "hollow_stalker",
+"extent": 18.75
+},
+{
+"eid": "bankaimc:glutton_hollow",
+"h": 15.0,
+"w": 5.0,
+"name": "hollow_glutton",
+"extent": 18.75
+},
+{
+"eid": "minecraft:zombie",
+"h": 1.95,
+"w": 0.6,
+"name": "mob_zombie",
+"extent": 2.6424999999999996
+},
+{
+"eid": "minecraft:silverfish",
+"h": 0.3,
+"w": 0.4,
+"name": "mob_silverfish",
+"extent": 1.1360000000000001
+},
+{
+"eid": "minecraft:wither_skeleton",
+"h": 2.4,
+"w": 0.7,
+"name": "mob_wither_skeleton",
+"extent": 3.1599999999999997
+},
+{
+"eid": "minecraft:zombified_piglin",
+"h": 1.95,
+"w": 0.6,
+"name": "mob_zombified_piglin",
+"extent": 2.6424999999999996
+},
+{
+"eid": "minecraft:blaze",
+"h": 1.8,
+"w": 0.6,
+"name": "mob_blaze",
+"extent": 2.4699999999999998
+},
+{
+"eid": "minecraft:ghast",
+"h": 4.0,
+"w": 4.0,
+"name": "mob_ghast",
+"extent": 7.76
+},
+{
+"eid": "minecraft:husk",
+"h": 1.95,
+"w": 0.6,
+"name": "mob_husk",
+"extent": 2.6424999999999996
+},
+{
+"eid": "minecraft:drowned",
+"h": 1.95,
+"w": 0.6,
+"name": "mob_drowned",
+"extent": 2.6424999999999996
+},
+{
+"eid": "minecraft:zombie_villager",
+"h": 1.95,
+"w": 0.6,
+"name": "mob_zombie_villager",
+"extent": 2.6424999999999996
+},
+{
+"eid": "hordes:zombie_player",
+"h": 1.95,
+"w": 0.6,
+"name": "hordes_zombie_player",
+"extent": 2.6
+},
+{
+"eid": "hordes:husk_player",
+"h": 1.95,
+"w": 0.6,
+"name": "hordes_husk_player",
+"extent": 2.6
+},
+{
+"eid": "hordes:drowned_player",
+"h": 1.95,
+"w": 0.6,
+"name": "hordes_drowned_player",
+"extent": 2.6
+}
+]

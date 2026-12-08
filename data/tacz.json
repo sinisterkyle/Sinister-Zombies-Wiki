@@ -1,0 +1,4616 @@
+{
+"guns": [
+{
+"id": "aa12",
+"item": "tacz:gun/aa12",
+"name": "AA12 Shotgun",
+"desc": "Suffocating barrage of pellets.",
+"type": "shotgun",
+"sort": 2,
+"ammo": "tacz:12g",
+"mag": 8,
+"xmag": [
+16,
+24,
+32
+],
+"rpm": 350,
+"damage": 30,
+"pellets": 10,
+"headshot": 1.33,
+"armor_ignore": 0.0,
+"falloff": [
+{
+"distance": 15,
+"damage": 30
+},
+{
+"distance": 30,
+"damage": 25
+},
+{
+"distance": "infinite",
+"damage": 15
+}
+],
+"speed": 130,
+"pierce": 1,
+"fire_mode": [
+"semi",
+"auto"
+],
+"bolt": "open_bolt",
+"weight": 5.2,
+"aim_time": 0.2,
+"reload": {
+"empty": 3,
+"tactical": 2.3
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "ai_awp",
+"item": "tacz:gun/ai_awp",
+"name": "Accuracy International AWM",
+"desc": "Unquestionably precious.",
+"type": "sniper",
+"sort": 1,
+"ammo": "tacz:338",
+"mag": 5,
+"xmag": [
+6,
+7,
+8
+],
+"rpm": 171,
+"damage": 50,
+"pellets": 1,
+"headshot": 2,
+"armor_ignore": 0.6,
+"falloff": [
+{
+"distance": 80,
+"damage": 50
+},
+{
+"distance": 160,
+"damage": 45
+},
+{
+"distance": "infinite",
+"damage": 40
+}
+],
+"speed": 575,
+"pierce": 4,
+"fire_mode": [
+"semi"
+],
+"bolt": "manual_action",
+"weight": 6.9,
+"aim_time": 0.33,
+"reload": {
+"empty": 2.85,
+"tactical": 2.05
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "ak12",
+"item": "tacz:gun/ak12",
+"name": "AK-12 Assault Rifle",
+"desc": "A highly-anticipated design, but it didn't pass acceptance.",
+"type": "rifle",
+"sort": 24,
+"ammo": "tacz:545x39",
+"mag": 30,
+"xmag": [
+40,
+50,
+60
+],
+"rpm": 660,
+"damage": 7.5,
+"pellets": 1,
+"headshot": 1.65,
+"armor_ignore": 0.25,
+"falloff": [
+{
+"distance": 32,
+"damage": 7.5
+},
+{
+"distance": 64,
+"damage": 6.5
+},
+{
+"distance": "infinite",
+"damage": 5.5
+}
+],
+"speed": 325,
+"pierce": 1,
+"fire_mode": [
+"auto",
+"semi"
+],
+"bolt": "closed_bolt",
+"weight": 3.5,
+"aim_time": 0.2,
+"reload": {
+"empty": 2.6,
+"tactical": 1.17
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "ak47",
+"item": "tacz:gun/ak47",
+"name": "AKM",
+"desc": "From jungles to bays, it's always present.",
+"type": "rifle",
+"sort": 1,
+"ammo": "tacz:762x39",
+"mag": 30,
+"xmag": [
+34,
+37,
+40
+],
+"rpm": 600,
+"damage": 9,
+"pellets": 1,
+"headshot": 1.5,
+"armor_ignore": 0.25,
+"falloff": [
+{
+"distance": 30,
+"damage": 9
+},
+{
+"distance": 60,
+"damage": 7.5
+},
+{
+"distance": "infinite",
+"damage": 6
+}
+],
+"speed": 250,
+"pierce": 1,
+"fire_mode": [
+"auto",
+"semi"
+],
+"bolt": "closed_bolt",
+"weight": 3.5,
+"aim_time": 0.22,
+"reload": {
+"empty": 2.25,
+"tactical": 1.55
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "ak74m",
+"item": "tacz:gun/ak74m",
+"name": "AK-74M",
+"desc": "From jungles to bays, and now to the snowfields.",
+"type": "rifle",
+"sort": 22,
+"ammo": "tacz:545x39",
+"mag": 30,
+"xmag": [
+40,
+50,
+60
+],
+"rpm": 650,
+"damage": 8,
+"pellets": 1,
+"headshot": 1.65,
+"armor_ignore": 0.2,
+"falloff": [
+{
+"distance": 30,
+"damage": 8
+},
+{
+"distance": 60,
+"damage": 6.5
+},
+{
+"distance": "infinite",
+"damage": 5
+}
+],
+"speed": 295,
+"pierce": 1,
+"fire_mode": [
+"auto",
+"semi"
+],
+"bolt": "closed_bolt",
+"weight": 3.4,
+"aim_time": 0.2,
+"reload": {
+"empty": 2.6,
+"tactical": 1.17
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "aug",
+"item": "tacz:gun/aug",
+"name": "AUG",
+"desc": "It's a nice thing to carry, isn't it?",
+"type": "rifle",
+"sort": 10,
+"ammo": "tacz:556x45",
+"mag": 30,
+"xmag": [
+35,
+40,
+50
+],
+"rpm": 750,
+"damage": 7,
+"pellets": 1,
+"headshot": 1.5,
+"armor_ignore": 0.25,
+"falloff": [
+{
+"distance": 28,
+"damage": 7
+},
+{
+"distance": 65,
+"damage": 6
+},
+{
+"distance": "infinite",
+"damage": 5
+}
+],
+"speed": 350,
+"pierce": 1,
+"fire_mode": [
+"auto",
+"semi"
+],
+"bolt": "closed_bolt",
+"weight": 3.1,
+"aim_time": 0.24,
+"reload": {
+"empty": 2.63,
+"tactical": 1.42
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "b93r",
+"item": "tacz:gun/b93r",
+"name": "B93R",
+"desc": "Bureaucratic lie again? Maybe not.",
+"type": "pistol",
+"sort": 7,
+"ammo": "tacz:9mm",
+"mag": 20,
+"xmag": [
+23,
+26,
+32
+],
+"rpm": 900,
+"damage": 7.5,
+"pellets": 1,
+"headshot": 1.25,
+"armor_ignore": 0.2,
+"falloff": [
+{
+"distance": 16,
+"damage": 7.5
+},
+{
+"distance": 32,
+"damage": 6
+},
+{
+"distance": 48,
+"damage": 4
+},
+{
+"distance": "infinite",
+"damage": 3
+}
+],
+"speed": 190,
+"pierce": 0,
+"fire_mode": [
+"burst",
+"semi"
+],
+"bolt": "closed_bolt",
+"weight": 1.5,
+"aim_time": 0.16,
+"reload": {
+"empty": 1.53,
+"tactical": 1.2
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "cz75",
+"item": "tacz:gun/cz75",
+"name": "CZ 75",
+"desc": "No limit of shots taken to hit the target.",
+"type": "pistol",
+"sort": 3,
+"ammo": "tacz:9mm",
+"mag": 16,
+"xmag": [
+19,
+23,
+27
+],
+"rpm": 900,
+"damage": 5,
+"pellets": 1,
+"headshot": 1.3,
+"armor_ignore": 0.2,
+"falloff": [
+{
+"distance": 12,
+"damage": 5
+},
+{
+"distance": 30,
+"damage": 4
+},
+{
+"distance": "infinite",
+"damage": 3
+}
+],
+"speed": 170,
+"pierce": 0,
+"fire_mode": [
+"auto"
+],
+"bolt": "closed_bolt",
+"weight": 1.1,
+"aim_time": 0.16,
+"reload": {
+"empty": 1.75,
+"tactical": 1
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "db_long",
+"item": "tacz:gun/db_long",
+"name": "DB-4 Ursus",
+"desc": "You can use words and money to solve the problem. Or, just bring it to the table.",
+"type": "shotgun",
+"sort": 0,
+"ammo": "tacz:12g",
+"mag": 2,
+"xmag": null,
+"rpm": 200,
+"damage": 36,
+"pellets": 12,
+"headshot": 1.5,
+"armor_ignore": 0.25,
+"falloff": [
+{
+"distance": 24,
+"damage": 36
+},
+{
+"distance": 36,
+"damage": 30
+},
+{
+"distance": "infinite",
+"damage": 24
+}
+],
+"speed": 190,
+"pierce": 1,
+"fire_mode": [
+"semi"
+],
+"bolt": "open_bolt",
+"weight": 3.2,
+"aim_time": 0.18,
+"reload": {
+"empty": 1.83,
+"tactical": 1.23
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "db_short",
+"item": "tacz:gun/db_short",
+"name": "DB-2 Durin",
+"desc": "Although it's not the right size, it gets the job done.",
+"type": "shotgun",
+"sort": 0,
+"ammo": "tacz:12g",
+"mag": 2,
+"xmag": null,
+"rpm": 150,
+"damage": 32,
+"pellets": 16,
+"headshot": 1.25,
+"armor_ignore": 0.33,
+"falloff": [
+{
+"distance": 5,
+"damage": 32
+},
+{
+"distance": 9,
+"damage": 24
+},
+{
+"distance": "infinite",
+"damage": 16
+}
+],
+"speed": 130,
+"pierce": 1,
+"fire_mode": [
+"burst",
+"semi"
+],
+"bolt": "open_bolt",
+"weight": 2.1,
+"aim_time": 0.1,
+"reload": {
+"empty": 1.83,
+"tactical": 1.23
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "deagle",
+"item": "tacz:gun/deagle",
+"name": "Deagle 50",
+"desc": "It can destroy anything just like your wrists.",
+"type": "pistol",
+"sort": 2,
+"ammo": "tacz:50ae",
+"mag": 7,
+"xmag": [
+8,
+10,
+12
+],
+"rpm": 300,
+"damage": 16,
+"pellets": 1,
+"headshot": 1.75,
+"armor_ignore": 0.25,
+"falloff": [
+{
+"distance": 15,
+"damage": 16
+},
+{
+"distance": 30,
+"damage": 14
+},
+{
+"distance": 50,
+"damage": 12
+},
+{
+"distance": "infinite",
+"damage": 10
+}
+],
+"speed": 170,
+"pierce": 1,
+"fire_mode": [
+"semi"
+],
+"bolt": "closed_bolt",
+"weight": 2,
+"aim_time": 0.2,
+"reload": {
+"empty": 1.67,
+"tactical": 1.2
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "deagle_golden",
+"item": "tacz:gun/deagle_golden",
+"name": "Golden Deagle 357",
+"desc": "Shiny and charismatic.",
+"type": "pistol",
+"sort": 4,
+"ammo": "tacz:357mag",
+"mag": 9,
+"xmag": [
+12,
+15,
+17
+],
+"rpm": 350,
+"damage": 12,
+"pellets": 1,
+"headshot": 1.8,
+"armor_ignore": 0.2,
+"falloff": [
+{
+"distance": 18,
+"damage": 12
+},
+{
+"distance": 36,
+"damage": 11
+},
+{
+"distance": 55,
+"damage": 9
+},
+{
+"distance": "infinite",
+"damage": 7
+}
+],
+"speed": 200,
+"pierce": 1,
+"fire_mode": [
+"semi"
+],
+"bolt": "closed_bolt",
+"weight": 2,
+"aim_time": 0.2,
+"reload": {
+"empty": 1.67,
+"tactical": 1.2
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "fn_evolys",
+"item": "tacz:gun/fn_evolys",
+"name": "FN EVOLYS Machine Gun",
+"desc": "Hey, this is an integrated receiver... what are you doing!?",
+"type": "mg",
+"sort": 4,
+"ammo": "tacz:308",
+"mag": 75,
+"xmag": [
+100,
+125,
+150
+],
+"rpm": 750,
+"damage": 12,
+"pellets": 1,
+"headshot": 1.6,
+"armor_ignore": 0.4,
+"falloff": [
+{
+"distance": 40,
+"damage": 12
+},
+{
+"distance": 80,
+"damage": 8
+},
+{
+"distance": "infinite",
+"damage": 6
+}
+],
+"speed": 280,
+"pierce": 1,
+"fire_mode": [
+"auto"
+],
+"bolt": "open_bolt",
+"weight": 5.5,
+"aim_time": 0.25,
+"reload": {
+"empty": 6,
+"tactical": 4.82
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "fn_fal",
+"item": "tacz:gun/fn_fal",
+"name": "FN FAL Battle Rifle",
+"desc": "The right hand of the free world",
+"type": "rifle",
+"sort": 18,
+"ammo": "tacz:308",
+"mag": 20,
+"xmag": [
+25,
+30,
+35
+],
+"rpm": 350,
+"damage": 13,
+"pellets": 1,
+"headshot": 1.8,
+"armor_ignore": 0.4,
+"falloff": [
+{
+"distance": 45,
+"damage": 13
+},
+{
+"distance": 90,
+"damage": 10
+},
+{
+"distance": "infinite",
+"damage": 8
+}
+],
+"speed": 350,
+"pierce": 1,
+"fire_mode": [
+"semi",
+"auto"
+],
+"bolt": "closed_bolt",
+"weight": 4.7,
+"aim_time": 0.2,
+"reload": {
+"empty": 2.53,
+"tactical": 1.43
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "g36k",
+"item": "tacz:gun/g36k",
+"name": "G36K",
+"desc": "Polymer Tech, Boy!",
+"type": "rifle",
+"sort": 14,
+"ammo": "tacz:556x45",
+"mag": 30,
+"xmag": [
+50,
+75,
+100
+],
+"rpm": 780,
+"damage": 7,
+"pellets": 1,
+"headshot": 1.5,
+"armor_ignore": 0.2,
+"falloff": [
+{
+"distance": 45,
+"damage": 7
+},
+{
+"distance": 72,
+"damage": 6
+},
+{
+"distance": "infinite",
+"damage": 5.5
+}
+],
+"speed": 310,
+"pierce": 1,
+"fire_mode": [
+"auto",
+"semi"
+],
+"bolt": "closed_bolt",
+"weight": 3.3,
+"aim_time": 0.2,
+"reload": {
+"empty": 2.4,
+"tactical": 1.8
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "glock_17",
+"item": "tacz:gun/glock_17",
+"name": "Glock 17",
+"desc": "Exercise your Second Amendment rights.",
+"type": "pistol",
+"sort": 1,
+"ammo": "tacz:9mm",
+"mag": 17,
+"xmag": [
+20,
+25,
+30
+],
+"rpm": 400,
+"damage": 6,
+"pellets": 1,
+"headshot": 1.5,
+"armor_ignore": 0,
+"falloff": [
+{
+"distance": 18,
+"damage": 7
+},
+{
+"distance": 45,
+"damage": 5
+},
+{
+"distance": "infinite",
+"damage": 4
+}
+],
+"speed": 150,
+"pierce": 1,
+"fire_mode": [
+"semi"
+],
+"bolt": "closed_bolt",
+"weight": 1,
+"aim_time": 0.16,
+"reload": {
+"empty": 1.63,
+"tactical": 1.05
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "hcar",
+"item": "tacz:gun/hcar",
+"name": "H.C.A.R \"Heavy Counter-Assault Rifle\"",
+"desc": "Old wine in a new bottle.",
+"type": "rifle",
+"sort": 20,
+"ammo": "tacz:30_06",
+"mag": 20,
+"xmag": [
+30,
+40,
+50
+],
+"rpm": 350,
+"damage": 18,
+"pellets": 1,
+"headshot": 1.5,
+"armor_ignore": 0.4,
+"falloff": [
+{
+"distance": 32,
+"damage": 18
+},
+{
+"distance": 64,
+"damage": 15
+},
+{
+"distance": 96,
+"damage": 12
+},
+{
+"distance": "infinite",
+"damage": 10
+}
+],
+"speed": 350,
+"pierce": 2,
+"fire_mode": [
+"auto",
+"burst"
+],
+"bolt": "closed_bolt",
+"weight": 5.3,
+"aim_time": 0.25,
+"reload": {
+"empty": 2.93,
+"tactical": 2.07
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "hk416d",
+"item": "tacz:gun/hk416d",
+"name": "HK-416A5",
+"desc": "Don't call me M416.",
+"type": "rifle",
+"sort": 9,
+"ammo": "tacz:556x45",
+"mag": 30,
+"xmag": [
+40,
+50,
+100
+],
+"rpm": 943,
+"damage": 7,
+"pellets": 1,
+"headshot": 1.5,
+"armor_ignore": 0.2,
+"falloff": [
+{
+"distance": 20,
+"damage": 7
+},
+{
+"distance": 48,
+"damage": 5.5
+},
+{
+"distance": "infinite",
+"damage": 4
+}
+],
+"speed": 310,
+"pierce": 1,
+"fire_mode": [
+"auto",
+"semi"
+],
+"bolt": "closed_bolt",
+"weight": 3.4,
+"aim_time": 0.2,
+"reload": {
+"empty": 1.86,
+"tactical": 1.3
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "hk_g3",
+"item": "tacz:gun/hk_g3",
+"name": "HK G3 Battle rifle",
+"desc": "The other arm of the free world.",
+"type": "rifle",
+"sort": 3,
+"ammo": "tacz:308",
+"mag": 20,
+"xmag": [
+30,
+35,
+40
+],
+"rpm": 350,
+"damage": 12,
+"pellets": 1,
+"headshot": 1.5,
+"armor_ignore": 0.5,
+"falloff": [
+{
+"distance": 40,
+"damage": 12
+},
+{
+"distance": 80,
+"damage": 10
+},
+{
+"distance": "infinite",
+"damage": 9
+}
+],
+"speed": 375,
+"pierce": 2,
+"fire_mode": [
+"semi",
+"auto"
+],
+"bolt": "closed_bolt",
+"weight": 4.3,
+"aim_time": 0.24,
+"reload": {
+"empty": 2.7,
+"tactical": 1.55
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "hk_mk23",
+"item": "tacz:gun/hk_mk23",
+"name": "MK23 Offensive Pistol",
+"desc": "Under the truck, old friend. An echo of Shadow Moses.",
+"type": "pistol",
+"sort": 12,
+"ammo": "tacz:45acp",
+"mag": 12,
+"xmag": [
+16,
+20,
+24
+],
+"rpm": 50,
+"damage": 12,
+"pellets": 1,
+"headshot": 1.75,
+"armor_ignore": 0.2,
+"falloff": [
+{
+"distance": 20,
+"damage": 12
+},
+{
+"distance": 50,
+"damage": 11
+},
+{
+"distance": "infinite",
+"damage": 9
+}
+],
+"speed": 190,
+"pierce": 1,
+"fire_mode": [
+"semi",
+"burst"
+],
+"bolt": "closed_bolt",
+"weight": 1.4,
+"aim_time": 0.16,
+"reload": {
+"empty": 1.96,
+"tactical": 1.16
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "hk_mp5a5",
+"item": "tacz:gun/hk_mp5a5",
+"name": "HK-MP5A5",
+"desc": "Just like petting a purring cat.",
+"type": "smg",
+"sort": 1,
+"ammo": "tacz:9mm",
+"mag": 30,
+"xmag": [
+40,
+50,
+60
+],
+"rpm": 820,
+"damage": 7,
+"pellets": 1,
+"headshot": 1.25,
+"armor_ignore": 0.15,
+"falloff": [
+{
+"distance": 18,
+"damage": 7
+},
+{
+"distance": 40,
+"damage": 5
+},
+{
+"distance": 65,
+"damage": 4.5
+},
+{
+"distance": "infinite",
+"damage": 3.5
+}
+],
+"speed": 180,
+"pierce": 1,
+"fire_mode": [
+"auto",
+"burst",
+"semi"
+],
+"bolt": "closed_bolt",
+"weight": 2.5,
+"aim_time": 0.18,
+"reload": {
+"empty": 2.7,
+"tactical": 1.33
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "hk_mp7a1",
+"item": "tacz:gun/hk_mp7a1",
+"name": "MP7A1 PDW",
+"desc": "Draw a crying face on their helmet.",
+"type": "smg",
+"sort": 6,
+"ammo": "tacz:46x30",
+"mag": 20,
+"xmag": [
+30,
+40,
+60
+],
+"rpm": 950,
+"damage": 6,
+"pellets": 1,
+"headshot": 1.25,
+"armor_ignore": 0.65,
+"falloff": [
+{
+"distance": 20,
+"damage": 6
+},
+{
+"distance": 40,
+"damage": 5
+},
+{
+"distance": 65,
+"damage": 4.5
+},
+{
+"distance": "infinite",
+"damage": 3.5
+}
+],
+"speed": 360,
+"pierce": 1,
+"fire_mode": [
+"auto",
+"semi"
+],
+"bolt": "closed_bolt",
+"weight": 2.1,
+"aim_time": 0.18,
+"reload": {
+"empty": 2.7,
+"tactical": 1.33
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "hm50b",
+"item": "tacz:gun/hm50b",
+"name": "HM50B .50 Cal Antimaterial",
+"desc": "Stand your ground, then pull the trigger.",
+"type": "sniper",
+"sort": 8,
+"ammo": "tacz:50bmg",
+"mag": 10,
+"xmag": [
+12,
+15,
+18
+],
+"rpm": 180,
+"damage": 70,
+"pellets": 1,
+"headshot": 2.0,
+"armor_ignore": 0.6,
+"falloff": [
+{
+"distance": 75,
+"damage": 70
+},
+{
+"distance": 150,
+"damage": 60
+},
+{
+"distance": "infinite",
+"damage": 45
+}
+],
+"speed": 400,
+"pierce": 5,
+"fire_mode": [
+"semi"
+],
+"bolt": "manual_action",
+"weight": 13.0,
+"aim_time": 0.4,
+"reload": {
+"empty": 4.87,
+"tactical": 3.17
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "kar98",
+"item": "tacz:gun/kar98",
+"name": "Mauser Kar98k Rifle",
+"desc": "Did those 98ks lying on the ground back then ever get rusty?",
+"type": "sniper",
+"sort": 6,
+"ammo": "tacz:792x57",
+"mag": 4,
+"xmag": [
+4,
+4,
+4
+],
+"rpm": 250,
+"damage": 26,
+"pellets": 1,
+"headshot": 1.85,
+"armor_ignore": 0.4,
+"falloff": [
+{
+"distance": 40,
+"damage": 26
+},
+{
+"distance": 80,
+"damage": 22
+},
+{
+"distance": "infinite",
+"damage": 15
+}
+],
+"speed": 400,
+"pierce": 2,
+"fire_mode": [
+"semi"
+],
+"bolt": "manual_action",
+"weight": 3.8,
+"aim_time": 0.2,
+"reload": {
+"empty": 3.5,
+"tactical": 2.85
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "lonetrail",
+"item": "tacz:gun/lonetrail",
+"name": ".30-06 Lonetrail Hand Cannon",
+"desc": "Ad Astra.",
+"type": "pistol",
+"sort": 11,
+"ammo": "tacz:30_06",
+"mag": 1,
+"xmag": [
+1,
+1,
+1
+],
+"rpm": 90,
+"damage": 21.5,
+"pellets": 1,
+"headshot": 1.75,
+"armor_ignore": 0.4,
+"falloff": [
+{
+"distance": 45,
+"damage": 24
+},
+{
+"distance": 75,
+"damage": 21
+},
+{
+"distance": "infinite",
+"damage": 18
+}
+],
+"speed": 360,
+"pierce": 1,
+"fire_mode": [
+"semi"
+],
+"bolt": "open_bolt",
+"weight": 2.5,
+"aim_time": 0.25,
+"reload": {
+"empty": 1.5
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "m1014",
+"item": "tacz:gun/m1014",
+"name": "M1014 Battle Shotgun",
+"desc": "Dragon's breath rounds are not provided in principle.",
+"type": "shotgun",
+"sort": 3,
+"ammo": "tacz:12g",
+"mag": 6,
+"xmag": [
+8,
+10,
+12
+],
+"rpm": 200,
+"damage": 40,
+"pellets": 8,
+"headshot": 1.33,
+"armor_ignore": 0.25,
+"falloff": [
+{
+"distance": 14,
+"damage": 40
+},
+{
+"distance": 28,
+"damage": 32
+},
+{
+"distance": "infinite",
+"damage": 24
+}
+],
+"speed": 150,
+"pierce": 1,
+"fire_mode": [
+"semi"
+],
+"bolt": "closed_bolt",
+"weight": 3.8,
+"aim_time": 0.18,
+"reload": {
+"empty": 2.13,
+"tactical": 0.67
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "m107",
+"item": "tacz:gun/m107",
+"name": "M107 Sniper Rifle",
+"desc": "Destroying them, Politely.",
+"type": "sniper",
+"sort": 4,
+"ammo": "tacz:50bmg",
+"mag": 10,
+"xmag": [
+12,
+14,
+20
+],
+"rpm": 250,
+"damage": 55,
+"pellets": 1,
+"headshot": 1.5,
+"armor_ignore": 0.5,
+"falloff": [
+{
+"distance": 65,
+"damage": 50
+},
+{
+"distance": 120,
+"damage": 40
+},
+{
+"distance": "infinite",
+"damage": 35
+}
+],
+"speed": 400,
+"pierce": 5,
+"fire_mode": [
+"semi"
+],
+"bolt": "closed_bolt",
+"weight": 10.5,
+"aim_time": 0.35,
+"reload": {
+"empty": 4.3,
+"tactical": 3.28
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "m16a1",
+"item": "tacz:gun/m16a1",
+"name": "M16A1 Service Rifle",
+"desc": "This is my rifle. There are many like it, but this one is mine.",
+"type": "rifle",
+"sort": 7,
+"ammo": "tacz:556x45",
+"mag": 20,
+"xmag": [
+30,
+40,
+50
+],
+"rpm": 700,
+"damage": 8,
+"pellets": 1,
+"headshot": 1.5,
+"armor_ignore": 0.25,
+"falloff": [
+{
+"distance": 45,
+"damage": 8.5
+},
+{
+"distance": 70,
+"damage": 7
+},
+{
+"distance": "infinite",
+"damage": 5
+}
+],
+"speed": 360,
+"pierce": 1,
+"fire_mode": [
+"auto",
+"semi"
+],
+"bolt": "closed_bolt",
+"weight": 3.6,
+"aim_time": 0.22,
+"reload": {
+"empty": 2.17,
+"tactical": 1.33
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "m16a4",
+"item": "tacz:gun/m16a4",
+"name": "M16A4 Service Rifle",
+"desc": "A lie of the bureaucracy.",
+"type": "rifle",
+"sort": 8,
+"ammo": "tacz:556x45",
+"mag": 30,
+"xmag": [
+33,
+39,
+45
+],
+"rpm": 400,
+"damage": 8,
+"pellets": 1,
+"headshot": 1.35,
+"armor_ignore": 0.25,
+"falloff": [
+{
+"distance": 32,
+"damage": 8
+},
+{
+"distance": 64,
+"damage": 7
+},
+{
+"distance": "infinite",
+"damage": 6
+}
+],
+"speed": 360,
+"pierce": 1,
+"fire_mode": [
+"burst",
+"semi"
+],
+"bolt": "closed_bolt",
+"weight": 3.6,
+"aim_time": 0.22,
+"reload": {
+"empty": 2.17,
+"tactical": 1.33
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "m1866",
+"item": "tacz:gun/m1866",
+"name": "Winchester 1866 Rifle",
+"desc": "The gun that won the West.",
+"type": "dmr",
+"sort": 25,
+"ammo": "tacz:45acp",
+"mag": 5,
+"xmag": [
+7,
+9,
+11
+],
+"rpm": 350,
+"damage": 12,
+"pellets": 1,
+"headshot": 1.75,
+"armor_ignore": 0.0,
+"falloff": [
+{
+"distance": 12,
+"damage": 12
+},
+{
+"distance": 36,
+"damage": 9
+},
+{
+"distance": "infinite",
+"damage": 6
+}
+],
+"speed": 190,
+"pierce": 1,
+"fire_mode": [
+"auto"
+],
+"bolt": "manual_action",
+"weight": 4.0,
+"aim_time": 0.19,
+"reload": null,
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "m1897",
+"item": "tacz:gun/m1897",
+"name": "M1897 \u201cTrench Gun\u201d",
+"desc": "Slam Firing!",
+"type": "shotgun",
+"sort": 1,
+"ammo": "tacz:12g",
+"mag": 5,
+"xmag": null,
+"rpm": 400,
+"damage": 32,
+"pellets": 8,
+"headshot": 1.25,
+"armor_ignore": 0.25,
+"falloff": [
+{
+"distance": 16,
+"damage": 32
+},
+{
+"distance": 20,
+"damage": 28
+},
+{
+"distance": 24,
+"damage": 24
+},
+{
+"distance": "infinite",
+"damage": 16
+}
+],
+"speed": 150,
+"pierce": 1,
+"fire_mode": [
+"auto"
+],
+"bolt": "manual_action",
+"weight": 3.6,
+"aim_time": 0.18,
+"reload": null,
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "m1911",
+"item": "tacz:gun/m1911",
+"name": "M1911",
+"desc": "Why reinvent the wheel?",
+"type": "pistol",
+"sort": 6,
+"ammo": "tacz:45acp",
+"mag": 7,
+"xmag": [
+9,
+12,
+14
+],
+"rpm": 350,
+"damage": 11,
+"pellets": 1,
+"headshot": 1.5,
+"armor_ignore": 0.2,
+"falloff": [
+{
+"distance": 19,
+"damage": 11
+},
+{
+"distance": 40,
+"damage": 9
+},
+{
+"distance": "infinite",
+"damage": 5
+}
+],
+"speed": 180,
+"pierce": 1,
+"fire_mode": [
+"semi"
+],
+"bolt": "closed_bolt",
+"weight": 1.2,
+"aim_time": 0.16,
+"reload": {
+"empty": 1.5,
+"tactical": 1.16
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "m249",
+"item": "tacz:gun/m249",
+"name": "M249 Machine Gun",
+"desc": "Cut anything down in your way.",
+"type": "mg",
+"sort": 1,
+"ammo": "tacz:556x45",
+"mag": 75,
+"xmag": [
+100,
+150,
+200
+],
+"rpm": 750,
+"damage": 7.5,
+"pellets": 1,
+"headshot": 1.5,
+"armor_ignore": 0.3,
+"falloff": [
+{
+"distance": 35,
+"damage": 7
+},
+{
+"distance": 80,
+"damage": 5.5
+},
+{
+"distance": "infinite",
+"damage": 4.5
+}
+],
+"speed": 350,
+"pierce": 1,
+"fire_mode": [
+"auto"
+],
+"bolt": "open_bolt",
+"weight": 8,
+"aim_time": 0.3,
+"reload": {
+"empty": 6.4,
+"tactical": 4.7
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "m320",
+"item": "tacz:gun/m320",
+"name": "M320 Grenade Launcher",
+"desc": "Count to three, you still have a chance to run... Three!",
+"type": "rpg",
+"sort": 0,
+"ammo": "tacz:40mm",
+"mag": 1,
+"xmag": null,
+"rpm": 150,
+"damage": 10,
+"pellets": 1,
+"headshot": 1.0,
+"armor_ignore": 0.0,
+"falloff": null,
+"speed": 60,
+"pierce": 0,
+"fire_mode": [
+"semi"
+],
+"bolt": "open_bolt",
+"weight": 3.6,
+"aim_time": 0.1,
+"reload": {
+"empty": 1.78
+},
+"reload_type": "magazine",
+"explosion": true
+},
+{
+"id": "m4a1",
+"item": "tacz:gun/m4a1",
+"name": "M4A1 Carbine",
+"desc": "Soldiers' love, wife, and mistress.",
+"type": "rifle",
+"sort": 2,
+"ammo": "tacz:556x45",
+"mag": 30,
+"xmag": [
+40,
+50,
+60
+],
+"rpm": 800,
+"damage": 7,
+"pellets": 1,
+"headshot": 1.5,
+"armor_ignore": 0.2,
+"falloff": [
+{
+"distance": 32,
+"damage": 7
+},
+{
+"distance": 64,
+"damage": 6
+},
+{
+"distance": "infinite",
+"damage": 4.5
+}
+],
+"speed": 270,
+"pierce": 1,
+"fire_mode": [
+"auto",
+"semi"
+],
+"bolt": "closed_bolt",
+"weight": 3.5,
+"aim_time": 0.2,
+"reload": {
+"empty": 1.87,
+"tactical": 1.4
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "m700",
+"item": "tacz:gun/m700",
+"name": "M700 Sniper Rifle",
+"desc": "You know, I'm a minimalist.",
+"type": "sniper",
+"sort": 3,
+"ammo": "tacz:30_06",
+"mag": 5,
+"xmag": [
+6,
+8,
+10
+],
+"rpm": 180,
+"damage": 24,
+"pellets": 1,
+"headshot": 2,
+"armor_ignore": 0.5,
+"falloff": [
+{
+"distance": 48,
+"damage": 24
+},
+{
+"distance": 96,
+"damage": 19
+},
+{
+"distance": 190,
+"damage": 16
+},
+{
+"distance": "infinite",
+"damage": 14
+}
+],
+"speed": 380,
+"pierce": 2,
+"fire_mode": [
+"semi"
+],
+"bolt": "manual_action",
+"weight": 6.5,
+"aim_time": 0.3,
+"reload": {
+"empty": 2.85,
+"tactical": 1.75
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "m870",
+"item": "tacz:gun/m870",
+"name": "M870",
+"desc": "You pick the wrong house, Fool!",
+"type": "shotgun",
+"sort": 1,
+"ammo": "tacz:12g",
+"mag": 5,
+"xmag": [
+6,
+7,
+8
+],
+"rpm": 180,
+"damage": 36,
+"pellets": 9,
+"headshot": 1.33,
+"armor_ignore": 0.25,
+"falloff": [
+{
+"distance": 18,
+"damage": 36
+},
+{
+"distance": 32,
+"damage": 27
+},
+{
+"distance": "infinite",
+"damage": 18
+}
+],
+"speed": 150,
+"pierce": 1,
+"fire_mode": [
+"semi"
+],
+"bolt": "manual_action",
+"weight": 3.2,
+"aim_time": 0.18,
+"reload": {
+"empty": 2.13,
+"tactical": 0.67
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "m95",
+"item": "tacz:gun/m95",
+"name": "M95 .50 Cal Antimaterial",
+"desc": "Listen to the whistle of the authority.",
+"type": "sniper",
+"sort": 2,
+"ammo": "tacz:50bmg",
+"mag": 5,
+"xmag": [
+6,
+8,
+10
+],
+"rpm": 151,
+"damage": 75,
+"pellets": 1,
+"headshot": 2.5,
+"armor_ignore": 0.75,
+"falloff": [
+{
+"distance": 75,
+"damage": 75
+},
+{
+"distance": 150,
+"damage": 65
+},
+{
+"distance": "infinite",
+"damage": 50
+}
+],
+"speed": 400,
+"pierce": 5,
+"fire_mode": [
+"semi"
+],
+"bolt": "manual_action",
+"weight": 10.7,
+"aim_time": 0.37,
+"reload": {
+"empty": 4.93,
+"tactical": 2.8
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "m9a4",
+"item": "tacz:gun/m9a4",
+"name": "M9A4",
+"desc": "Pizza color won't help tactics, but at least you'll look good before you shoot",
+"type": "pistol",
+"sort": 14,
+"ammo": "tacz:9mm",
+"mag": 17,
+"xmag": [
+20,
+25,
+30
+],
+"rpm": 450,
+"damage": 7,
+"pellets": 1,
+"headshot": 1.35,
+"armor_ignore": 0.25,
+"falloff": [
+{
+"distance": 20,
+"damage": 7.5
+},
+{
+"distance": 45,
+"damage": 5.5
+},
+{
+"distance": "infinite",
+"damage": 4
+}
+],
+"speed": 190,
+"pierce": 0,
+"fire_mode": [
+"semi"
+],
+"bolt": "closed_bolt",
+"weight": 1,
+"aim_time": 0.16,
+"reload": {
+"empty": 1.58,
+"tactical": 1.13
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "mcx_spear_lt",
+"item": "tacz:gun/mcx_spear_lt",
+"name": "MCX Spear LT",
+"desc": "The ultimate answer to modularity, until the next generation comes along.",
+"type": "rifle",
+"sort": 19,
+"ammo": "tacz:300blk",
+"mag": 30,
+"xmag": [
+40,
+50,
+60
+],
+"rpm": 1000,
+"damage": 8,
+"pellets": 1,
+"headshot": 1.5,
+"armor_ignore": 0.2,
+"falloff": [
+{
+"distance": 20,
+"damage": 8
+},
+{
+"distance": 30,
+"damage": 7
+},
+{
+"distance": 40,
+"damage": 6
+},
+{
+"distance": 50,
+"damage": 5
+},
+{
+"distance": "infinite",
+"damage": 4
+}
+],
+"speed": 240,
+"pierce": 1,
+"fire_mode": [
+"auto",
+"semi"
+],
+"bolt": "closed_bolt",
+"weight": 3.1,
+"aim_time": 0.2,
+"reload": {
+"empty": 1.65,
+"tactical": 1.32
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "minigun",
+"item": "tacz:gun/minigun",
+"name": "M134 Minigun",
+"desc": "\"Burn me to the ground\"",
+"type": "mg",
+"sort": 3,
+"ammo": "tacz:308",
+"mag": null,
+"xmag": null,
+"rpm": 1200,
+"damage": 8,
+"pellets": 1,
+"headshot": 1.5,
+"armor_ignore": 0.5,
+"falloff": [
+{
+"distance": 50,
+"damage": 8
+},
+{
+"distance": 95,
+"damage": 7
+},
+{
+"distance": "infinite",
+"damage": 6
+}
+],
+"speed": 340,
+"pierce": 2,
+"fire_mode": [
+"auto",
+"burst"
+],
+"bolt": "open_bolt",
+"weight": 15.5,
+"aim_time": 0.25,
+"reload": {
+"empty": 2.25,
+"tactical": 1.55
+},
+"reload_type": "inventory",
+"explosion": false
+},
+{
+"id": "mk14",
+"item": "tacz:gun/mk14",
+"name": "MK14 EBR",
+"desc": "Not born on the wrong date, just on the wrong place.",
+"type": "dmr",
+"sort": 11,
+"ammo": "tacz:308",
+"mag": 10,
+"xmag": [
+15,
+18,
+20
+],
+"rpm": 300,
+"damage": 16,
+"pellets": 1,
+"headshot": 1.75,
+"armor_ignore": 0.5,
+"falloff": [
+{
+"distance": 60,
+"damage": 16
+},
+{
+"distance": 120,
+"damage": 13.5
+},
+{
+"distance": "infinite",
+"damage": 10.5
+}
+],
+"speed": 340,
+"pierce": 3,
+"fire_mode": [
+"semi",
+"auto"
+],
+"bolt": "closed_bolt",
+"weight": 5.1,
+"aim_time": 0.21,
+"reload": {
+"empty": 1.97,
+"tactical": 1.53
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "mk18",
+"item": "tacz:gun/mk18",
+"name": "MK18 MOD 1",
+"desc": "The close-quarter icon of screen teams.",
+"type": "rifle",
+"sort": 23,
+"ammo": "tacz:556x45",
+"mag": 30,
+"xmag": [
+40,
+50,
+60
+],
+"rpm": 750,
+"damage": 7.5,
+"pellets": 1,
+"headshot": 1.5,
+"armor_ignore": 0.25,
+"falloff": [
+{
+"distance": 24,
+"damage": 7.5
+},
+{
+"distance": 56,
+"damage": 6
+},
+{
+"distance": "infinite",
+"damage": 4
+}
+],
+"speed": 340,
+"pierce": 1,
+"fire_mode": [
+"auto",
+"semi"
+],
+"bolt": "closed_bolt",
+"weight": 3.5,
+"aim_time": 0.2,
+"reload": {
+"empty": 1.87,
+"tactical": 1.4
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "mrad",
+"item": "tacz:gun/mrad",
+"name": "MRAD Sniper Rifle",
+"desc": "Politeness and precision can coexist.",
+"type": "sniper",
+"sort": 8,
+"ammo": "tacz:338",
+"mag": 10,
+"xmag": [
+10,
+10,
+10
+],
+"rpm": 151,
+"damage": 45,
+"pellets": 1,
+"headshot": 2.5,
+"armor_ignore": 0.75,
+"falloff": [
+{
+"distance": 96,
+"damage": 45
+},
+{
+"distance": 180,
+"damage": 40
+},
+{
+"distance": "infinite",
+"damage": 35
+}
+],
+"speed": 575,
+"pierce": 3,
+"fire_mode": [
+"semi"
+],
+"bolt": "manual_action",
+"weight": 6.5,
+"aim_time": 0.28,
+"reload": {
+"empty": 4.21,
+"tactical": 3.21
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "p320",
+"item": "tacz:gun/p320",
+"name": "P320",
+"desc": "Better throw it away, you can destroy them by firewalking.",
+"type": "pistol",
+"sort": 5,
+"ammo": "tacz:45acp",
+"mag": 12,
+"xmag": [
+14,
+16,
+18
+],
+"rpm": 450,
+"damage": 10,
+"pellets": 1,
+"headshot": 1.75,
+"armor_ignore": 0.2,
+"falloff": [
+{
+"distance": 20,
+"damage": 10
+},
+{
+"distance": 50,
+"damage": 7
+},
+{
+"distance": "infinite",
+"damage": 5
+}
+],
+"speed": 170,
+"pierce": 1,
+"fire_mode": [
+"semi"
+],
+"bolt": "closed_bolt",
+"weight": 1.2,
+"aim_time": 0.16,
+"reload": {
+"empty": 1.96,
+"tactical": 1.16
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "p90",
+"item": "tacz:gun/p90",
+"name": "P90 PDW",
+"desc": "Draw a smiley face on their body armor.",
+"type": "smg",
+"sort": 5,
+"ammo": "tacz:57x28",
+"mag": 50,
+"xmag": [
+35,
+45,
+50
+],
+"rpm": 850,
+"damage": 6,
+"pellets": 1,
+"headshot": 1.25,
+"armor_ignore": 0.7,
+"falloff": [
+{
+"distance": 24,
+"damage": 6
+},
+{
+"distance": 42,
+"damage": 5
+},
+{
+"distance": 64,
+"damage": 4.5
+},
+{
+"distance": "infinite",
+"damage": 3
+}
+],
+"speed": 350,
+"pierce": 1,
+"fire_mode": [
+"auto",
+"burst"
+],
+"bolt": "closed_bolt",
+"weight": 2.5,
+"aim_time": 0.18,
+"reload": {
+"empty": 2.45,
+"tactical": 2.01
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "pkm",
+"item": "tacz:gun/pkm",
+"name": "PKM GPMG",
+"desc": "Until the belt runs dry.",
+"type": "mg",
+"sort": 4,
+"ammo": "tacz:762x54",
+"mag": 75,
+"xmag": [
+100,
+150,
+200
+],
+"rpm": 650,
+"damage": 13,
+"pellets": 1,
+"headshot": 1.6,
+"armor_ignore": 0.45,
+"falloff": [
+{
+"distance": 45,
+"damage": 13
+},
+{
+"distance": 90,
+"damage": 10
+},
+{
+"distance": "infinite",
+"damage": 7.5
+}
+],
+"speed": 300,
+"pierce": 2,
+"fire_mode": [
+"auto"
+],
+"bolt": "open_bolt",
+"weight": 7.75,
+"aim_time": 0.3,
+"reload": {
+"empty": 9.4,
+"tactical": 7.77
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "qbz_191",
+"item": "tacz:gun/qbz_191",
+"name": "QBZ-191 Assault Rifle",
+"desc": "Next one, or next generation?",
+"type": "rifle",
+"sort": 16,
+"ammo": "tacz:58x42",
+"mag": 30,
+"xmag": [
+40,
+50,
+75
+],
+"rpm": 750,
+"damage": 7.5,
+"pellets": 1,
+"headshot": 1.5,
+"armor_ignore": 0.4,
+"falloff": [
+{
+"distance": 40,
+"damage": 7.5
+},
+{
+"distance": 75,
+"damage": 6
+},
+{
+"distance": "infinite",
+"damage": 4.5
+}
+],
+"speed": 325,
+"pierce": 1,
+"fire_mode": [
+"auto",
+"semi"
+],
+"bolt": "closed_bolt",
+"weight": 3.1,
+"aim_time": 0.2,
+"reload": {
+"empty": 1.73,
+"tactical": 1.23
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "qbz_95",
+"item": "tacz:gun/qbz_95",
+"name": "QBZ-95 \"Longbow\"",
+"desc": "What was your mission in Shanghai!",
+"type": "rifle",
+"sort": 13,
+"ammo": "tacz:58x42",
+"mag": 30,
+"xmag": [
+33,
+36,
+75
+],
+"rpm": 660,
+"damage": 7.5,
+"pellets": 1,
+"headshot": 1.5,
+"armor_ignore": 0.4,
+"falloff": [
+{
+"distance": 30,
+"damage": 7.5
+},
+{
+"distance": 64,
+"damage": 6
+},
+{
+"distance": "infinite",
+"damage": 4.5
+}
+],
+"speed": 345,
+"pierce": 1,
+"fire_mode": [
+"auto",
+"semi",
+"burst"
+],
+"bolt": "closed_bolt",
+"weight": 3.5,
+"aim_time": 0.2,
+"reload": {
+"empty": 2.22,
+"tactical": 1.3
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "qr_24",
+"item": "tacz:gun/qr_24",
+"name": "QR-24 \"Prototype\" Assault Rifle",
+"desc": "Tomorrow's firepower, today's bill.",
+"type": "rifle",
+"sort": 21,
+"ammo": "tacz:545x39",
+"mag": 32,
+"xmag": [
+40,
+52,
+72
+],
+"rpm": 880,
+"damage": 7,
+"pellets": 1,
+"headshot": 1.5,
+"armor_ignore": 0.1,
+"falloff": [
+{
+"distance": 25,
+"damage": 7
+},
+{
+"distance": 50,
+"damage": 6
+},
+{
+"distance": "infinite",
+"damage": 5
+}
+],
+"speed": 325,
+"pierce": 1,
+"fire_mode": [
+"auto",
+"burst",
+"semi"
+],
+"bolt": "closed_bolt",
+"weight": 3.25,
+"aim_time": 0.21,
+"reload": {
+"empty": 1.97,
+"tactical": 1.25
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "rhino357",
+"item": "tacz:gun/rhino357",
+"name": ".357 Rhino Revolver",
+"desc": "Maybe you don't want to mess with this rhino.",
+"type": "pistol",
+"sort": 10,
+"ammo": "tacz:357mag",
+"mag": 6,
+"xmag": [
+6,
+6,
+6
+],
+"rpm": 200,
+"damage": 15,
+"pellets": 1,
+"headshot": 2,
+"armor_ignore": 0.3,
+"falloff": [
+{
+"distance": 25,
+"damage": 15
+},
+{
+"distance": 35,
+"damage": 13
+},
+{
+"distance": 50,
+"damage": 11
+},
+{
+"distance": "infinite",
+"damage": 9.5
+}
+],
+"speed": 190,
+"pierce": 1,
+"fire_mode": [
+"semi"
+],
+"bolt": "open_bolt",
+"weight": 1.85,
+"aim_time": 0.16,
+"reload": {
+"empty": 3.35,
+"tactical": 2.65
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "rpg7",
+"item": "tacz:gun/rpg7",
+"name": "RPG-7",
+"desc": "There's nothing the RPG can't deal... except one more shot!",
+"type": "rpg",
+"sort": 0,
+"ammo": "tacz:rpg_rocket",
+"mag": 1,
+"xmag": null,
+"rpm": 150,
+"damage": 20,
+"pellets": 1,
+"headshot": 1,
+"armor_ignore": 0.0,
+"falloff": null,
+"speed": 80,
+"pierce": 0,
+"fire_mode": [
+"semi"
+],
+"bolt": "open_bolt",
+"weight": 6.3,
+"aim_time": 0.2,
+"reload": {
+"empty": 2.63,
+"tactical": 2.63
+},
+"reload_type": "magazine",
+"explosion": true
+},
+{
+"id": "rpk",
+"item": "tacz:gun/rpk",
+"name": "RPK",
+"desc": "Lightweight, but power-up.",
+"type": "mg",
+"sort": 2,
+"ammo": "tacz:762x39",
+"mag": 40,
+"xmag": [
+50,
+60,
+75
+],
+"rpm": 600,
+"damage": 10,
+"pellets": 1,
+"headshot": 1.5,
+"armor_ignore": 0.3,
+"falloff": [
+{
+"distance": 48,
+"damage": 10
+},
+{
+"distance": 72,
+"damage": 8
+},
+{
+"distance": "infinite",
+"damage": 6
+}
+],
+"speed": 340,
+"pierce": 2,
+"fire_mode": [
+"auto",
+"semi"
+],
+"bolt": "closed_bolt",
+"weight": 4.5,
+"aim_time": 0.17,
+"reload": {
+"empty": 2.95,
+"tactical": 1.95
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "scar_h",
+"item": "tacz:gun/scar_h",
+"name": "SCAR-H Battle Rifle",
+"desc": "The only bad thing for expensive things, is the expense.",
+"type": "rifle",
+"sort": 5,
+"ammo": "tacz:308",
+"mag": 20,
+"xmag": [
+25,
+30,
+40
+],
+"rpm": 570,
+"damage": 14,
+"pellets": 1,
+"headshot": 1.5,
+"armor_ignore": 0.5,
+"falloff": [
+{
+"distance": 35,
+"damage": 14
+},
+{
+"distance": 85,
+"damage": 11
+},
+{
+"distance": "infinite",
+"damage": 9
+}
+],
+"speed": 333,
+"pierce": 2,
+"fire_mode": [
+"semi",
+"auto"
+],
+"bolt": "closed_bolt",
+"weight": 4.6,
+"aim_time": 0.24,
+"reload": {
+"empty": 2.05,
+"tactical": 1.2
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "scar_l",
+"item": "tacz:gun/scar_l",
+"name": "SCAR-L Assault Rifle",
+"desc": "Don't touch any high speed moving parts... Ouch!",
+"type": "rifle",
+"sort": 6,
+"ammo": "tacz:556x45",
+"mag": 30,
+"xmag": [
+40,
+55,
+70
+],
+"rpm": 625,
+"damage": 7.5,
+"pellets": 1,
+"headshot": 1.75,
+"armor_ignore": 0.25,
+"falloff": [
+{
+"distance": 30,
+"damage": 7.5
+},
+{
+"distance": 55,
+"damage": 6
+},
+{
+"distance": "infinite",
+"damage": 5
+}
+],
+"speed": 290,
+"pierce": 1,
+"fire_mode": [
+"auto",
+"burst",
+"semi"
+],
+"bolt": "closed_bolt",
+"weight": 3.5,
+"aim_time": 0.21,
+"reload": {
+"empty": 1.83,
+"tactical": 1.13
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "scar_mk20",
+"item": "tacz:gun/scar_mk20",
+"name": "SCAR-MK20 DMR",
+"desc": "Precision is synonymous with luxury",
+"type": "dmr",
+"sort": 8,
+"ammo": "tacz:308",
+"mag": 10,
+"xmag": [
+12,
+15,
+20
+],
+"rpm": 275,
+"damage": 18,
+"pellets": 1,
+"headshot": 1.5,
+"armor_ignore": 0.5,
+"falloff": [
+{
+"distance": 72,
+"damage": 18
+},
+{
+"distance": 120,
+"damage": 16
+},
+{
+"distance": "infinite",
+"damage": 12
+}
+],
+"speed": 375,
+"pierce": 2,
+"fire_mode": [
+"semi"
+],
+"bolt": "closed_bolt",
+"weight": 5.1,
+"aim_time": 0.21,
+"reload": {
+"empty": 2.05,
+"tactical": 1.2
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "sks_tactical",
+"item": "tacz:gun/sks_tactical",
+"name": "Sks Tactical Rifle",
+"desc": "Collectors love to see their favorites reborn in the modern age",
+"type": "dmr",
+"sort": 4,
+"ammo": "tacz:762x39",
+"mag": 10,
+"xmag": [
+15,
+20,
+25
+],
+"rpm": 510,
+"damage": 12,
+"pellets": 1,
+"headshot": 2,
+"armor_ignore": 0.25,
+"falloff": [
+{
+"distance": 55,
+"damage": 12
+},
+{
+"distance": 110,
+"damage": 10
+},
+{
+"distance": "infinite",
+"damage": 7
+}
+],
+"speed": 340,
+"pierce": 1,
+"fire_mode": [
+"semi"
+],
+"bolt": "closed_bolt",
+"weight": 3.85,
+"aim_time": 0.2,
+"reload": {
+"empty": 2.17,
+"tactical": 1.6
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "spas_12",
+"item": "tacz:gun/spas_12",
+"name": "SPAS-12 Multi-purpose Shotgun",
+"desc": "We are not going to Ravenholm.",
+"type": "shotgun",
+"sort": 2,
+"ammo": "tacz:12g",
+"mag": 5,
+"xmag": [
+6,
+7,
+8
+],
+"rpm": 200,
+"damage": 48,
+"pellets": 8,
+"headshot": 1.33,
+"armor_ignore": 0.25,
+"falloff": [
+{
+"distance": 15,
+"damage": 48
+},
+{
+"distance": 30,
+"damage": 40
+},
+{
+"distance": "infinite",
+"damage": 24
+}
+],
+"speed": 150,
+"pierce": 1,
+"fire_mode": [
+"semi",
+"burst"
+],
+"bolt": "manual_action",
+"weight": 4.6,
+"aim_time": 0.21,
+"reload": {
+"empty": 2.13,
+"tactical": 0.67
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "spr15hb",
+"item": "tacz:gun/spr15hb",
+"name": "SPR-15 HB \"Sagittarius\"",
+"desc": "Where there is a will, there is a gun.",
+"type": "dmr",
+"sort": 15,
+"ammo": "tacz:556x45",
+"mag": 15,
+"xmag": [
+20,
+25,
+30
+],
+"rpm": 700,
+"damage": 10,
+"pellets": 1,
+"headshot": 1.75,
+"armor_ignore": 0.3,
+"falloff": [
+{
+"distance": 40,
+"damage": 10
+},
+{
+"distance": 72,
+"damage": 8
+},
+{
+"distance": "infinite",
+"damage": 7
+}
+],
+"speed": 450,
+"pierce": 1,
+"fire_mode": [
+"semi",
+"burst"
+],
+"bolt": "closed_bolt",
+"weight": 3.2,
+"aim_time": 0.2,
+"reload": {
+"empty": 2,
+"tactical": 1.17
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "springfield1873",
+"item": "tacz:gun/springfield1873",
+"name": "Springfield 1873 Trapdoor Rifle",
+"desc": "Poverty shrinks not the gun.",
+"type": "sniper",
+"sort": 5,
+"ammo": "tacz:45_70",
+"mag": 1,
+"xmag": [
+1,
+1,
+1
+],
+"rpm": 90,
+"damage": 35,
+"pellets": 1,
+"headshot": 1.5,
+"armor_ignore": 0.25,
+"falloff": [
+{
+"distance": 40,
+"damage": 35
+},
+{
+"distance": 64,
+"damage": 28
+},
+{
+"distance": 88,
+"damage": 19
+},
+{
+"distance": "infinite",
+"damage": 16
+}
+],
+"speed": 233,
+"pierce": 1,
+"fire_mode": [
+"semi"
+],
+"bolt": "open_bolt",
+"weight": 3.5,
+"aim_time": 0.22,
+"reload": {
+"empty": 2.1
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "svd",
+"item": "tacz:gun/svd",
+"name": "SVD",
+"desc": "Sniper or not, it depends on how you use it.",
+"type": "sniper",
+"sort": 7,
+"ammo": "tacz:762x54",
+"mag": 10,
+"xmag": [
+10,
+10,
+10
+],
+"rpm": 180,
+"damage": 19,
+"pellets": 1,
+"headshot": 1.75,
+"armor_ignore": 0.45,
+"falloff": [
+{
+"distance": 72,
+"damage": 19
+},
+{
+"distance": 120,
+"damage": 17
+},
+{
+"distance": "infinite",
+"damage": 12
+}
+],
+"speed": 425,
+"pierce": 2,
+"fire_mode": [
+"semi"
+],
+"bolt": "closed_bolt",
+"weight": 4,
+"aim_time": 0.25,
+"reload": {
+"empty": 2.23,
+"tactical": 1.75
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "taurus500",
+"item": "tacz:gun/taurus500",
+"name": "Taurus \"Raging Hunter\" Hand Cannon",
+"desc": "Loud, great, and hard on the hands.",
+"type": "pistol",
+"sort": 13,
+"ammo": "tacz:500mag",
+"mag": 5,
+"xmag": [
+5,
+5,
+5
+],
+"rpm": 120,
+"damage": 40,
+"pellets": 1,
+"headshot": 2,
+"armor_ignore": 0.5,
+"falloff": [
+{
+"distance": 40,
+"damage": 40
+},
+{
+"distance": 55,
+"damage": 30
+},
+{
+"distance": 75,
+"damage": 20
+},
+{
+"distance": "infinite",
+"damage": 15
+}
+],
+"speed": 250,
+"pierce": 3,
+"fire_mode": [
+"semi"
+],
+"bolt": "open_bolt",
+"weight": 2.2,
+"aim_time": 0.18,
+"reload": {
+"empty": 2.28,
+"tactical": 2.28
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "taurus943",
+"item": "tacz:gun/taurus943",
+"name": ".22 Modle 943 Revolver",
+"desc": "Winefox, go slay two monsters for me. Make sure they're alive.",
+"type": "pistol",
+"sort": 9,
+"ammo": "tacz:22wmr",
+"mag": 8,
+"xmag": [
+8,
+8,
+8
+],
+"rpm": 200,
+"damage": 8,
+"pellets": 1,
+"headshot": 2.0,
+"armor_ignore": 0.0,
+"falloff": [
+{
+"distance": 12,
+"damage": 8
+},
+{
+"distance": 25,
+"damage": 6
+},
+{
+"distance": 32,
+"damage": 4
+},
+{
+"distance": "infinite",
+"damage": 3
+}
+],
+"speed": 150,
+"pierce": 1,
+"fire_mode": [
+"semi"
+],
+"bolt": "open_bolt",
+"weight": 0.85,
+"aim_time": 0.16,
+"reload": {
+"empty": 6.8,
+"tactical": 6.8
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "tec_9",
+"item": "tacz:gun/tec_9",
+"name": "TEC-9",
+"desc": "Cheap, loud, and prone to jams \u2014 what more could you ask for?",
+"type": "pistol",
+"sort": 15,
+"ammo": "tacz:9mm",
+"mag": 20,
+"xmag": [
+30,
+40,
+50
+],
+"rpm": 1200,
+"damage": 6,
+"pellets": 1,
+"headshot": 1.25,
+"armor_ignore": 0.1,
+"falloff": [
+{
+"distance": 12,
+"damage": 6
+},
+{
+"distance": 22,
+"damage": 5
+},
+{
+"distance": 32,
+"damage": 4
+},
+{
+"distance": "infinite",
+"damage": 2
+}
+],
+"speed": 180,
+"pierce": 1,
+"fire_mode": [
+"auto"
+],
+"bolt": "open_bolt",
+"weight": 1.4,
+"aim_time": 0.16,
+"reload": {
+"empty": 1.9,
+"tactical": 1.2
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "timeless50",
+"item": "tacz:gun/timeless50",
+"name": "Timeless .50 Z-Type",
+"desc": "Let it all start from zero again. \nTaCZ 1st Anniversary",
+"type": "pistol",
+"sort": 8,
+"ammo": "tacz:50ae",
+"mag": 8,
+"xmag": [
+9,
+11,
+13
+],
+"rpm": 300,
+"damage": 15,
+"pellets": 1,
+"headshot": 1.5,
+"armor_ignore": 0.25,
+"falloff": [
+{
+"distance": 20,
+"damage": 16
+},
+{
+"distance": 50,
+"damage": 14
+},
+{
+"distance": "infinite",
+"damage": 9
+}
+],
+"speed": 160,
+"pierce": 1,
+"fire_mode": [
+"semi"
+],
+"bolt": "closed_bolt",
+"weight": 1.65,
+"aim_time": 0.16,
+"reload": {
+"empty": 1.96,
+"tactical": 1.16
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "type_81",
+"item": "tacz:gun/type_81",
+"name": "Type 81-1 Service Rifle",
+"desc": "Trustworthy.",
+"type": "rifle",
+"sort": 12,
+"ammo": "tacz:762x39",
+"mag": 30,
+"xmag": [
+33,
+36,
+40
+],
+"rpm": 650,
+"damage": 9,
+"pellets": 1,
+"headshot": 1.5,
+"armor_ignore": 0.2,
+"falloff": [
+{
+"distance": 25,
+"damage": 9
+},
+{
+"distance": 55,
+"damage": 7
+},
+{
+"distance": "infinite",
+"damage": 4.5
+}
+],
+"speed": 325,
+"pierce": 1,
+"fire_mode": [
+"auto",
+"semi"
+],
+"bolt": "closed_bolt",
+"weight": 3.5,
+"aim_time": 0.2,
+"reload": {
+"empty": 2.25,
+"tactical": 1.4
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "ump45",
+"item": "tacz:gun/ump45",
+"name": "UMP45 SMG",
+"desc": "Its flat design makes the enemy's lifeline also flat.",
+"type": "smg",
+"sort": 4,
+"ammo": "tacz:45acp",
+"mag": 25,
+"xmag": [
+32,
+40,
+48
+],
+"rpm": 660,
+"damage": 10,
+"pellets": 1,
+"headshot": 1.5,
+"armor_ignore": 0.2,
+"falloff": [
+{
+"distance": 30,
+"damage": 10
+},
+{
+"distance": 55,
+"damage": 7
+},
+{
+"distance": "infinite",
+"damage": 5.5
+}
+],
+"speed": 190,
+"pierce": 1,
+"fire_mode": [
+"auto",
+"burst"
+],
+"bolt": "closed_bolt",
+"weight": 2.65,
+"aim_time": 0.18,
+"reload": {
+"empty": 2.37,
+"tactical": 1.57
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "urgi",
+"item": "tacz:gun/urgi",
+"name": "URGI Assault Rifle",
+"desc": "Show your resolve to defend capitalism.",
+"type": "rifle",
+"sort": 26,
+"ammo": "tacz:556x45",
+"mag": 30,
+"xmag": [
+40,
+50,
+60
+],
+"rpm": 750,
+"damage": 7.5,
+"pellets": 1,
+"headshot": 1.5,
+"armor_ignore": 0.25,
+"falloff": [
+{
+"distance": 36,
+"damage": 7.5
+},
+{
+"distance": 68,
+"damage": 6
+},
+{
+"distance": "infinite",
+"damage": 4.5
+}
+],
+"speed": 350,
+"pierce": 1,
+"fire_mode": [
+"auto",
+"semi"
+],
+"bolt": "closed_bolt",
+"weight": 3.5,
+"aim_time": 0.2,
+"reload": {
+"empty": 1.87,
+"tactical": 1.4
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "uzi",
+"item": "tacz:gun/uzi",
+"name": "UZI",
+"desc": "Better than empty hand.",
+"type": "smg",
+"sort": 2,
+"ammo": "tacz:9mm",
+"mag": 20,
+"xmag": [
+32,
+40,
+50
+],
+"rpm": 600,
+"damage": 8.5,
+"pellets": 1,
+"headshot": 1.25,
+"armor_ignore": 0.15,
+"falloff": [
+{
+"distance": 24,
+"damage": 8.5
+},
+{
+"distance": 50,
+"damage": 7.5
+},
+{
+"distance": "infinite",
+"damage": 4
+}
+],
+"speed": 180,
+"pierce": 1,
+"fire_mode": [
+"auto"
+],
+"bolt": "open_bolt",
+"weight": 4,
+"aim_time": 0.18,
+"reload": {
+"empty": 1.97,
+"tactical": 1.17
+},
+"reload_type": "magazine",
+"explosion": false
+},
+{
+"id": "vector45",
+"item": "tacz:gun/vector45",
+"name": "Vector SMG",
+"desc": "It is fast, but a bit too fast.",
+"type": "smg",
+"sort": 3,
+"ammo": "tacz:45acp",
+"mag": 20,
+"xmag": [
+30,
+40,
+50
+],
+"rpm": 1200,
+"damage": 8,
+"pellets": 1,
+"headshot": 1.25,
+"armor_ignore": 0.2,
+"falloff": [
+{
+"distance": 15,
+"damage": 8
+},
+{
+"distance": 36,
+"damage": 6
+},
+{
+"distance": 50,
+"damage": 5
+},
+{
+"distance": "infinite",
+"damage": 4
+}
+],
+"speed": 180,
+"pierce": 1,
+"fire_mode": [
+"auto",
+"burst",
+"semi"
+],
+"bolt": "closed_bolt",
+"weight": 3.0,
+"aim_time": 0.18,
+"reload": {
+"empty": 2.03,
+"tactical": 1.67
+},
+"reload_type": "magazine",
+"explosion": false
+}
+],
+"ammo": [
+{
+"id": "12g",
+"item": "tacz:ammo/12g",
+"name": "12 Gauge Bullet",
+"stack": 36
+},
+{
+"id": "22wmr",
+"item": "tacz:ammo/22wmr",
+"name": ".22 Winchester Magnum",
+"stack": 64
+},
+{
+"id": "300blk",
+"item": "tacz:ammo/300blk",
+"name": ".300BLK Bullet",
+"stack": 50
+},
+{
+"id": "308",
+"item": "tacz:ammo/308",
+"name": ".308 Winchester Bullet",
+"stack": 48
+},
+{
+"id": "30_06",
+"item": "tacz:ammo/30_06",
+"name": ".30-06 Springfield Bullet",
+"stack": 36
+},
+{
+"id": "338",
+"item": "tacz:ammo/338",
+"name": ".338 Lapua Bullet",
+"stack": 30
+},
+{
+"id": "357mag",
+"item": "tacz:ammo/357mag",
+"name": ".357 Magnum",
+"stack": 48
+},
+{
+"id": "40mm",
+"item": "tacz:ammo/40mm",
+"name": "40mm Grenade",
+"stack": 6
+},
+{
+"id": "45_70",
+"item": "tacz:ammo/45_70",
+"name": ".45-70 Bullet",
+"stack": 48
+},
+{
+"id": "45acp",
+"item": "tacz:ammo/45acp",
+"name": ".45 ACP Bullet",
+"stack": 60
+},
+{
+"id": "46x30",
+"item": "tacz:ammo/46x30",
+"name": "4.6mm AP Bullet",
+"stack": 60
+},
+{
+"id": "500mag",
+"item": "tacz:ammo/500mag",
+"name": ".500 Magnum",
+"stack": 42
+},
+{
+"id": "50ae",
+"item": "tacz:ammo/50ae",
+"name": ".50 AE",
+"stack": 48
+},
+{
+"id": "50bmg",
+"item": "tacz:ammo/50bmg",
+"name": ".50 BMG",
+"stack": 30
+},
+{
+"id": "545x39",
+"item": "tacz:ammo/545x39",
+"name": "5.45x39mm Bullet",
+"stack": 60
+},
+{
+"id": "556x45",
+"item": "tacz:ammo/556x45",
+"name": "5.56x45mm Bullet",
+"stack": 60
+},
+{
+"id": "57x28",
+"item": "tacz:ammo/57x28",
+"name": "5.7x28mm AP Bullet",
+"stack": 60
+},
+{
+"id": "58x42",
+"item": "tacz:ammo/58x42",
+"name": "5.8mm DBP87 Bullet",
+"stack": 60
+},
+{
+"id": "68x51fury",
+"item": "tacz:ammo/68x51fury",
+"name": "6.8\u00d751mm Fury Bullet",
+"stack": 60
+},
+{
+"id": "762x25",
+"item": "tacz:ammo/762x25",
+"name": "7.62x25mm Tokarev Bullet",
+"stack": 60
+},
+{
+"id": "762x39",
+"item": "tacz:ammo/762x39",
+"name": "7.62x39mm Bullet",
+"stack": 60
+},
+{
+"id": "762x54",
+"item": "tacz:ammo/762x54",
+"name": "7.62x54mm Bullet",
+"stack": 60
+},
+{
+"id": "792x57",
+"item": "tacz:ammo/792x57",
+"name": "8mm Mauser Bullet",
+"stack": 36
+},
+{
+"id": "9mm",
+"item": "tacz:ammo/9mm",
+"name": "9mm Bullet",
+"stack": 60
+},
+{
+"id": "rpg_rocket",
+"item": "tacz:ammo/rpg_rocket",
+"name": "RPG-7 Rocket",
+"stack": 6
+}
+],
+"attachments": [
+{
+"id": "ammo_mod_fmj",
+"item": "tacz:attachment/ammo_mod_fmj",
+"name": "Full Metal Jacket Ammo",
+"type": "extended_mag",
+"desc": "Steel-covered warheads. \nIncreases armour penetration but reduces after-effects.",
+"sort": 1000
+},
+{
+"id": "ammo_mod_he",
+"item": "tacz:attachment/ammo_mod_he",
+"name": "High Explosive Ammo",
+"type": "extended_mag",
+"desc": "High explosive charged warheads. \nReduced direct hit and penetration capability, but high explosive power. \nChanges shotgun shots to shotgun slugs",
+"sort": 1001
+},
+{
+"id": "ammo_mod_hp",
+"item": "tacz:attachment/ammo_mod_hp",
+"name": "Hollow-Point Ammo",
+"type": "extended_mag",
+"desc": "Hollowed-out warheads. \nEnhances lethality against unarmoured targets, but reduces armour penetration.",
+"sort": 1000
+},
+{
+"id": "ammo_mod_i",
+"item": "tacz:attachment/ammo_mod_i",
+"name": "Incendiary Ammo",
+"type": "extended_mag",
+"desc": "Aluminium thermal incendiaries filled warheads. \nCapable of igniting the target.",
+"sort": 1000
+},
+{
+"id": "ammo_mod_overpressure_recoil",
+"item": "tacz:attachment/ammo_mod_overpressure_recoil",
+"name": "Overpressure Recoil Shell",
+"type": "extended_mag",
+"desc": "Shotgun shells packed with illegal overpressure propellant. \nDon't ask what is in the chamber; just pull the trigger \nand launch yourself and the target skyward.",
+"sort": 1002
+},
+{
+"id": "ammo_mod_slug",
+"item": "tacz:attachment/ammo_mod_slug",
+"name": "Shotgun Slug",
+"type": "extended_mag",
+"desc": "Single warhead per shell \nSuitable for hunting large targets.",
+"sort": 1000
+},
+{
+"id": "bayonet_6h3",
+"item": "tacz:attachment/bayonet_6h3",
+"name": "6H3 Bayonet",
+"type": "muzzle",
+"desc": "",
+"sort": 5
+},
+{
+"id": "bayonet_m9",
+"item": "tacz:attachment/bayonet_m9",
+"name": "M9 Bayonet",
+"type": "muzzle",
+"desc": "",
+"sort": 6
+},
+{
+"id": "deagle_golden_long_barrel",
+"item": "tacz:attachment/deagle_golden_long_barrel",
+"name": ".357 Golden Deagle Long Barrel",
+"type": "muzzle",
+"desc": "",
+"sort": 4
+},
+{
+"id": "extended_mag_1",
+"item": "tacz:attachment/extended_mag_1",
+"name": "Heavy Ammo Extended Mag",
+"type": "extended_mag",
+"desc": "",
+"sort": 1
+},
+{
+"id": "extended_mag_2",
+"item": "tacz:attachment/extended_mag_2",
+"name": "Heavy Ammo Extended Mag",
+"type": "extended_mag",
+"desc": "",
+"sort": 2
+},
+{
+"id": "extended_mag_3",
+"item": "tacz:attachment/extended_mag_3",
+"name": "Heavy Ammo Extended Mag",
+"type": "extended_mag",
+"desc": "",
+"sort": 3
+},
+{
+"id": "grip_cobra",
+"item": "tacz:attachment/grip_cobra",
+"name": "SI Grip",
+"type": "grip",
+"desc": "",
+"sort": 5
+},
+{
+"id": "grip_cqr",
+"item": "tacz:attachment/grip_cqr",
+"name": "Hera Arms CQR Grip",
+"type": "grip",
+"desc": "",
+"sort": 0
+},
+{
+"id": "grip_magpul_afg",
+"item": "tacz:attachment/grip_magpul_afg",
+"name": "Magpul AFG Angled Grip",
+"type": "grip",
+"desc": "",
+"sort": 2
+},
+{
+"id": "grip_magpul_afg_2",
+"item": "tacz:attachment/grip_magpul_afg_2",
+"name": "Talon AFG1 Handstop",
+"type": "grip",
+"desc": "",
+"sort": 3
+},
+{
+"id": "grip_osovets_black",
+"item": "tacz:attachment/grip_osovets_black",
+"name": "P-2 Grip",
+"type": "grip",
+"desc": "",
+"sort": 8
+},
+{
+"id": "grip_rk0",
+"item": "tacz:attachment/grip_rk0",
+"name": "RK-0 Grip",
+"type": "grip",
+"desc": "",
+"sort": 10
+},
+{
+"id": "grip_rk1_b25u",
+"item": "tacz:attachment/grip_rk1_b25u",
+"name": "RK-1 B25U Grip",
+"type": "grip",
+"desc": "",
+"sort": 12
+},
+{
+"id": "grip_rk6",
+"item": "tacz:attachment/grip_rk6",
+"name": "RK-6 Grip",
+"type": "grip",
+"desc": "",
+"sort": 6
+},
+{
+"id": "grip_se_5",
+"item": "tacz:attachment/grip_se_5",
+"name": "SE-5 Express Grip",
+"type": "grip",
+"desc": "",
+"sort": 4
+},
+{
+"id": "grip_td",
+"item": "tacz:attachment/grip_td",
+"name": "TD Grip",
+"type": "grip",
+"desc": "",
+"sort": 7
+},
+{
+"id": "grip_troy",
+"item": "tacz:attachment/grip_troy",
+"name": "TROY Modular Angled Grip",
+"type": "grip",
+"desc": "",
+"sort": 1
+},
+{
+"id": "grip_vertical_military",
+"item": "tacz:attachment/grip_vertical_military",
+"name": "Nagoma Military Standard Grip",
+"type": "grip",
+"desc": "",
+"sort": 11
+},
+{
+"id": "grip_vertical_ranger",
+"item": "tacz:attachment/grip_vertical_ranger",
+"name": "Koch Ranger Heavy Grip",
+"type": "grip",
+"desc": "",
+"sort": 13
+},
+{
+"id": "grip_vertical_talon",
+"item": "tacz:attachment/grip_vertical_talon",
+"name": "Talon SG2 Grip",
+"type": "grip",
+"desc": "",
+"sort": 9
+},
+{
+"id": "laser_compact",
+"item": "tacz:attachment/laser_compact",
+"name": "Militech Compact Laser",
+"type": "laser",
+"desc": "",
+"sort": 1
+},
+{
+"id": "laser_lopro",
+"item": "tacz:attachment/laser_lopro",
+"name": "Lopro Tactical Laser",
+"type": "laser",
+"desc": "",
+"sort": 10
+},
+{
+"id": "laser_ngal",
+"item": "tacz:attachment/laser_ngal",
+"name": "NGAL Laser",
+"type": "laser",
+"desc": "",
+"sort": 10
+},
+{
+"id": "laser_nightstick",
+"item": "tacz:attachment/laser_nightstick",
+"name": "Nightstick Compact laser",
+"type": "laser",
+"desc": "",
+"sort": 1
+},
+{
+"id": "laser_peq15",
+"item": "tacz:attachment/laser_peq15",
+"name": "laser_peq15",
+"type": "laser",
+"desc": "",
+"sort": 10
+},
+{
+"id": "laser_peq6",
+"item": "tacz:attachment/laser_peq6",
+"name": "PEQ6 ILLM",
+"type": "laser",
+"desc": "",
+"sort": 1
+},
+{
+"id": "light_extended_mag_1",
+"item": "tacz:attachment/light_extended_mag_1",
+"name": "Light Ammo Extended mag",
+"type": "extended_mag",
+"desc": "",
+"sort": 5
+},
+{
+"id": "light_extended_mag_2",
+"item": "tacz:attachment/light_extended_mag_2",
+"name": "Light Ammo Extended mag",
+"type": "extended_mag",
+"desc": "",
+"sort": 5
+},
+{
+"id": "light_extended_mag_3",
+"item": "tacz:attachment/light_extended_mag_3",
+"name": "Light Ammo Extended mag",
+"type": "extended_mag",
+"desc": "",
+"sort": 5
+},
+{
+"id": "muzzle_brake_cthulhu",
+"item": "tacz:attachment/muzzle_brake_cthulhu",
+"name": "Cthulhu K7 Brake",
+"type": "muzzle",
+"desc": "",
+"sort": 10
+},
+{
+"id": "muzzle_brake_cyclone_d2",
+"item": "tacz:attachment/muzzle_brake_cyclone_d2",
+"name": "Cyclone D2 Brake",
+"type": "muzzle",
+"desc": "",
+"sort": 7
+},
+{
+"id": "muzzle_brake_mastiff_sg",
+"item": "tacz:attachment/muzzle_brake_mastiff_sg",
+"name": "Mastiff Shotgun Muzzle Brake",
+"type": "muzzle",
+"desc": "",
+"sort": 16
+},
+{
+"id": "muzzle_brake_pioneer",
+"item": "tacz:attachment/muzzle_brake_pioneer",
+"name": "Pioneer A3 Brake",
+"type": "muzzle",
+"desc": "",
+"sort": 9
+},
+{
+"id": "muzzle_brake_timeless50",
+"item": "tacz:attachment/muzzle_brake_timeless50",
+"name": "Timeless .50 Cal Brake",
+"type": "muzzle",
+"desc": "",
+"sort": 19
+},
+{
+"id": "muzzle_brake_trex",
+"item": "tacz:attachment/muzzle_brake_trex",
+"name": "T-Rex Heavy Brake",
+"type": "muzzle",
+"desc": "",
+"sort": 15
+},
+{
+"id": "muzzle_choke_sg",
+"item": "tacz:attachment/muzzle_choke_sg",
+"name": "Shotgun Choke",
+"type": "muzzle",
+"desc": "",
+"sort": 18
+},
+{
+"id": "muzzle_compensator_trident",
+"item": "tacz:attachment/muzzle_compensator_trident",
+"name": "Tempest Trident Compensator",
+"type": "muzzle",
+"desc": "",
+"sort": 8
+},
+{
+"id": "muzzle_silencer_knight_qd",
+"item": "tacz:attachment/muzzle_silencer_knight_qd",
+"name": "Knight QD Silencer",
+"type": "muzzle",
+"desc": "",
+"sort": 13
+},
+{
+"id": "muzzle_silencer_mirage",
+"item": "tacz:attachment/muzzle_silencer_mirage",
+"name": "Mirage Silencer",
+"type": "muzzle",
+"desc": "",
+"sort": 1
+},
+{
+"id": "muzzle_silencer_phantom_s1",
+"item": "tacz:attachment/muzzle_silencer_phantom_s1",
+"name": "Phantom S1 Silencer",
+"type": "muzzle",
+"desc": "",
+"sort": 11
+},
+{
+"id": "muzzle_silencer_ptilopsis",
+"item": "tacz:attachment/muzzle_silencer_ptilopsis",
+"name": "PO-2 \"Ptilopsis\" Silencer",
+"type": "muzzle",
+"desc": "",
+"sort": 2
+},
+{
+"id": "muzzle_silencer_sg",
+"item": "tacz:attachment/muzzle_silencer_sg",
+"name": "12 Gauge Silencer",
+"type": "muzzle",
+"desc": "",
+"sort": 17
+},
+{
+"id": "muzzle_silencer_socom_rc1",
+"item": "tacz:attachment/muzzle_silencer_socom_rc1",
+"name": "SOCOM RC1 Suppressor",
+"type": "muzzle",
+"desc": "",
+"sort": 14
+},
+{
+"id": "muzzle_silencer_ursus",
+"item": "tacz:attachment/muzzle_silencer_ursus",
+"name": "Ursus Military Standard Silencer",
+"type": "muzzle",
+"desc": "",
+"sort": 12
+},
+{
+"id": "muzzle_silencer_vulture",
+"item": "tacz:attachment/muzzle_silencer_vulture",
+"name": "Vulture .50 Cal Suppressor",
+"type": "muzzle",
+"desc": "",
+"sort": 20
+},
+{
+"id": "muzzle_silencer_wraith",
+"item": "tacz:attachment/muzzle_silencer_wraith",
+"name": "Wraith Silencer",
+"type": "muzzle",
+"desc": "",
+"sort": 3
+},
+{
+"id": "oem_barrel_cannon",
+"item": "tacz:attachment/oem_barrel_cannon",
+"name": "Factory Issued Artillery Barrel",
+"type": "muzzle",
+"desc": "",
+"sort": 1
+},
+{
+"id": "oem_grip_cover",
+"item": "tacz:attachment/oem_grip_cover",
+"name": "Factory Handguard Cover 2",
+"type": "grip",
+"desc": "",
+"sort": 1
+},
+{
+"id": "oem_m16a1_handguard_a2",
+"item": "tacz:attachment/oem_m16a1_handguard_a2",
+"name": "Assault Handguard",
+"type": "grip",
+"desc": "",
+"sort": 2
+},
+{
+"id": "oem_m1897_bayonet",
+"item": "tacz:attachment/oem_m1897_bayonet",
+"name": "M1897 Factory Bayonet",
+"type": "muzzle",
+"desc": "",
+"sort": 6
+},
+{
+"id": "oem_side_cover",
+"item": "tacz:attachment/oem_side_cover",
+"name": "Factory Handguard Cover 1",
+"type": "laser",
+"desc": "",
+"sort": 1
+},
+{
+"id": "oem_sight_1",
+"item": "tacz:attachment/oem_sight_1",
+"name": "Factory Tactical Iron Sight",
+"type": "scope",
+"desc": "",
+"sort": 1
+},
+{
+"id": "oem_sight_2",
+"item": "tacz:attachment/oem_sight_2",
+"name": "Factory Combat Iron Sight",
+"type": "scope",
+"desc": "",
+"sort": 1
+},
+{
+"id": "oem_sight_aug",
+"item": "tacz:attachment/oem_sight_aug",
+"name": "AUG Factory Iron Sight",
+"type": "scope",
+"desc": "",
+"sort": 1
+},
+{
+"id": "oem_sight_hk",
+"item": "tacz:attachment/oem_sight_hk",
+"name": "HK416 Factory Iron Sight",
+"type": "scope",
+"desc": "",
+"sort": 1
+},
+{
+"id": "oem_stock_heavy",
+"item": "tacz:attachment/oem_stock_heavy",
+"name": "Factory Issued Heavy Stock",
+"type": "stock",
+"desc": "",
+"sort": 1
+},
+{
+"id": "oem_stock_light",
+"item": "tacz:attachment/oem_stock_light",
+"name": "Factory Issued light Stock",
+"type": "stock",
+"desc": "",
+"sort": 1
+},
+{
+"id": "oem_stock_removed",
+"item": "tacz:attachment/oem_stock_removed",
+"name": "Removed Factory Stock",
+"type": "stock",
+"desc": "",
+"sort": 1
+},
+{
+"id": "oem_stock_tactical",
+"item": "tacz:attachment/oem_stock_tactical",
+"name": "Factory Issued Tactical Stock",
+"type": "stock",
+"desc": "",
+"sort": 1
+},
+{
+"id": "oem_stock_unfolded",
+"item": "tacz:attachment/oem_stock_unfolded",
+"name": "Factory Issued Unfolded Stock",
+"type": "stock",
+"desc": "",
+"sort": 1
+},
+{
+"id": "scope_1866_4x",
+"item": "tacz:attachment/scope_1866_4x",
+"name": "Vintage Winchester Sharpshooter Scope",
+"type": "scope",
+"desc": "",
+"sort": 33
+},
+{
+"id": "scope_1873_6x",
+"item": "tacz:attachment/scope_1873_6x",
+"name": "Vintage Springfield Scope",
+"type": "scope",
+"desc": "",
+"sort": 33
+},
+{
+"id": "scope_98k",
+"item": "tacz:attachment/scope_98k",
+"name": "Mauser 4x Scope",
+"type": "scope",
+"desc": "",
+"sort": 27
+},
+{
+"id": "scope_acog_ta31",
+"item": "tacz:attachment/scope_acog_ta31",
+"name": "TA31 2x ACOG",
+"type": "scope",
+"desc": "",
+"sort": 22
+},
+{
+"id": "scope_amg_10",
+"item": "tacz:attachment/scope_amg_10",
+"name": "Vortex AMG 10 Scope",
+"type": "scope",
+"desc": "",
+"sort": 37
+},
+{
+"id": "scope_aug_default",
+"item": "tacz:attachment/scope_aug_default",
+"name": "AUG Builtin Scope",
+"type": "scope",
+"desc": "",
+"sort": 31
+},
+{
+"id": "scope_c79",
+"item": "tacz:attachment/scope_c79",
+"name": "C79 Heavy Duty Optical Sight",
+"type": "scope",
+"desc": "",
+"sort": 26
+},
+{
+"id": "scope_contender",
+"item": "tacz:attachment/scope_contender",
+"name": "Contender 4x Scope",
+"type": "scope",
+"desc": "",
+"sort": 28
+},
+{
+"id": "scope_elcan_4x",
+"item": "tacz:attachment/scope_elcan_4x",
+"name": "Elcan 4x Scope",
+"type": "scope",
+"desc": "",
+"sort": 29
+},
+{
+"id": "scope_hamr",
+"item": "tacz:attachment/scope_hamr",
+"name": "HAMR 3x Scope",
+"type": "scope",
+"desc": "",
+"sort": 25
+},
+{
+"id": "scope_lpvo_1_6",
+"item": "tacz:attachment/scope_lpvo_1_6",
+"name": "LPVO 1-6x Scope",
+"type": "scope",
+"desc": "",
+"sort": 34
+},
+{
+"id": "scope_mk4ert",
+"item": "tacz:attachment/scope_mk4ert",
+"name": "Mark 4 ER/T 8x Scope",
+"type": "scope",
+"desc": "",
+"sort": 36
+},
+{
+"id": "scope_mk5hd",
+"item": "tacz:attachment/scope_mk5hd",
+"name": "Mark 5 HD 5-25x Scope",
+"type": "scope",
+"desc": "",
+"sort": 41
+},
+{
+"id": "scope_pso_1",
+"item": "tacz:attachment/scope_pso_1",
+"name": "PSO-1 Optical Scope",
+"type": "scope",
+"desc": "",
+"sort": 32
+},
+{
+"id": "scope_qmk152",
+"item": "tacz:attachment/scope_qmk152",
+"name": "QMK-152 3x Scope",
+"type": "scope",
+"desc": "",
+"sort": 24
+},
+{
+"id": "scope_reap_ir",
+"item": "tacz:attachment/scope_reap_ir",
+"name": "REAP-IR 2-4x Thermal Scope",
+"type": "scope",
+"desc": "",
+"sort": 30
+},
+{
+"id": "scope_retro_2x",
+"item": "tacz:attachment/scope_retro_2x",
+"name": "Retro 3x Scope",
+"type": "scope",
+"desc": "",
+"sort": 23
+},
+{
+"id": "scope_standard_8x",
+"item": "tacz:attachment/scope_standard_8x",
+"name": "Scout 4-10x Scope",
+"type": "scope",
+"desc": "",
+"sort": 40
+},
+{
+"id": "scope_vudu",
+"item": "tacz:attachment/scope_vudu",
+"name": "Vudu 1-6x Scope",
+"type": "scope",
+"desc": "",
+"sort": 38
+},
+{
+"id": "scope_xl50",
+"item": "tacz:attachment/scope_xl50",
+"name": "Pulsar XL50 6-10x Thermal Scope",
+"type": "scope",
+"desc": "",
+"sort": 40
+},
+{
+"id": "scope_xm157",
+"item": "tacz:attachment/scope_xm157",
+"name": "XM157 4-8x Fire Control Optic",
+"type": "scope",
+"desc": "Advanced rangefinding fire-control optic jointly developed by RDSL & U.C.O\nProvides precise ballistic impact prediction",
+"sort": 39
+},
+{
+"id": "shotgun_extended_mag_1",
+"item": "tacz:attachment/shotgun_extended_mag_1",
+"name": "Shotgun Ammo Extended Mag",
+"type": "extended_mag",
+"desc": "",
+"sort": 10
+},
+{
+"id": "shotgun_extended_mag_2",
+"item": "tacz:attachment/shotgun_extended_mag_2",
+"name": "Shotgun Ammo Extended Mag",
+"type": "extended_mag",
+"desc": "",
+"sort": 10
+},
+{
+"id": "shotgun_extended_mag_3",
+"item": "tacz:attachment/shotgun_extended_mag_3",
+"name": "Shotgun Ammo Extended Mag",
+"type": "extended_mag",
+"desc": "",
+"sort": 10
+},
+{
+"id": "sight_1p87",
+"item": "tacz:attachment/sight_1p87",
+"name": "1P87 Reflex Sight",
+"type": "scope",
+"desc": "",
+"sort": 16
+},
+{
+"id": "sight_552",
+"item": "tacz:attachment/sight_552",
+"name": "Militech 552 HCOG",
+"type": "scope",
+"desc": "",
+"sort": 17
+},
+{
+"id": "sight_acro_pistol",
+"item": "tacz:attachment/sight_acro_pistol",
+"name": "Aimpoint ACRO P-1 Sight",
+"type": "scope",
+"desc": "",
+"sort": 5
+},
+{
+"id": "sight_acro_rifle",
+"item": "tacz:attachment/sight_acro_rifle",
+"name": "Aimpoint ACRO P-1 Sight Rised",
+"type": "scope",
+"desc": "",
+"sort": 20
+},
+{
+"id": "sight_apm4s",
+"item": "tacz:attachment/sight_apm4s",
+"name": "APM4s Red Dot Reflex Sight",
+"type": "scope",
+"desc": "",
+"sort": 22
+},
+{
+"id": "sight_coyote",
+"item": "tacz:attachment/sight_coyote",
+"name": "Coyote Sight",
+"type": "scope",
+"desc": "",
+"sort": 15
+},
+{
+"id": "sight_deltapoint_pistol",
+"item": "tacz:attachment/sight_deltapoint_pistol",
+"name": "DeltaPoint Sight",
+"type": "scope",
+"desc": "",
+"sort": 1
+},
+{
+"id": "sight_deltapoint_rifle",
+"item": "tacz:attachment/sight_deltapoint_rifle",
+"name": "DeltaPoint Sight Rised",
+"type": "scope",
+"desc": "",
+"sort": 10
+},
+{
+"id": "sight_exp3",
+"item": "tacz:attachment/sight_exp3",
+"name": "EXP3 HCOG",
+"type": "scope",
+"desc": "",
+"sort": 18
+},
+{
+"id": "sight_fastfire_pistol",
+"item": "tacz:attachment/sight_fastfire_pistol",
+"name": "FastFire Sight",
+"type": "scope",
+"desc": "",
+"sort": 2
+},
+{
+"id": "sight_fastfire_rifle",
+"item": "tacz:attachment/sight_fastfire_rifle",
+"name": "FastFire Sight Rised",
+"type": "scope",
+"desc": "",
+"sort": 11
+},
+{
+"id": "sight_infitac_fmp13",
+"item": "tacz:attachment/sight_infitac_fmp13",
+"name": "FMP13 Mini Thermal Sight",
+"type": "scope",
+"desc": "",
+"sort": 9
+},
+{
+"id": "sight_okp7",
+"item": "tacz:attachment/sight_okp7",
+"name": "OKP-7 Sight",
+"type": "scope",
+"desc": "",
+"sort": 13
+},
+{
+"id": "sight_p90",
+"item": "tacz:attachment/sight_p90",
+"name": "sight_p90",
+"type": "scope",
+"desc": "",
+"sort": 7
+},
+{
+"id": "sight_pk06_pistol",
+"item": "tacz:attachment/sight_pk06_pistol",
+"name": "PK06 Sight",
+"type": "scope",
+"desc": "",
+"sort": 6
+},
+{
+"id": "sight_pk06_rifle",
+"item": "tacz:attachment/sight_pk06_rifle",
+"name": "PK06 Sight Rised",
+"type": "scope",
+"desc": "",
+"sort": 21
+},
+{
+"id": "sight_rmr_dot",
+"item": "tacz:attachment/sight_rmr_dot",
+"name": "RMR Mini Red Dot",
+"type": "scope",
+"desc": "",
+"sort": 3
+},
+{
+"id": "sight_sro_dot",
+"item": "tacz:attachment/sight_sro_dot",
+"name": "SRO Mini Red Dot",
+"type": "scope",
+"desc": "",
+"sort": 4
+},
+{
+"id": "sight_srs_02",
+"item": "tacz:attachment/sight_srs_02",
+"name": "Trijicon SRS-02 Reflex Sight",
+"type": "scope",
+"desc": "",
+"sort": 14
+},
+{
+"id": "sight_t1",
+"item": "tacz:attachment/sight_t1",
+"name": "T1 red dot",
+"type": "scope",
+"desc": "",
+"sort": 8
+},
+{
+"id": "sight_t2",
+"item": "tacz:attachment/sight_t2",
+"name": "T2 red dot",
+"type": "scope",
+"desc": "",
+"sort": 12
+},
+{
+"id": "sight_uh1",
+"item": "tacz:attachment/sight_uh1",
+"name": "UH-1 Smart Digital Sight",
+"type": "scope",
+"desc": "",
+"sort": 19
+},
+{
+"id": "sniper_extended_mag_1",
+"item": "tacz:attachment/sniper_extended_mag_1",
+"name": "Sniper Ammo Extended mag",
+"type": "extended_mag",
+"desc": "",
+"sort": 100
+},
+{
+"id": "sniper_extended_mag_2",
+"item": "tacz:attachment/sniper_extended_mag_2",
+"name": "Sniper Ammo Extended mag",
+"type": "extended_mag",
+"desc": "",
+"sort": 100
+},
+{
+"id": "sniper_extended_mag_3",
+"item": "tacz:attachment/sniper_extended_mag_3",
+"name": "Sniper Ammo Extended Mag",
+"type": "extended_mag",
+"desc": "",
+"sort": 100
+},
+{
+"id": "stock_ak12",
+"item": "tacz:attachment/stock_ak12",
+"name": "AK-12 Regular Stock",
+"type": "stock",
+"desc": "",
+"sort": 10
+},
+{
+"id": "stock_carbon_bone_c5",
+"item": "tacz:attachment/stock_carbon_bone_c5",
+"name": "Carbon bone C5 Stock",
+"type": "stock",
+"desc": "",
+"sort": 10
+},
+{
+"id": "stock_heavy_ctr",
+"item": "tacz:attachment/stock_heavy_ctr",
+"name": "CTR Heavy Stock",
+"type": "stock",
+"desc": "",
+"sort": 10
+},
+{
+"id": "stock_heavy_spas_12",
+"item": "tacz:attachment/stock_heavy_spas_12",
+"name": "Franchi Heavy Stock",
+"type": "stock",
+"desc": "",
+"sort": 11
+},
+{
+"id": "stock_hk_slim_line",
+"item": "tacz:attachment/stock_hk_slim_line",
+"name": "HK Slim Line Stock",
+"type": "stock",
+"desc": "",
+"sort": 10
+},
+{
+"id": "stock_m4ss",
+"item": "tacz:attachment/stock_m4ss",
+"name": "M4SS Stock",
+"type": "stock",
+"desc": "",
+"sort": 10
+},
+{
+"id": "stock_militech_b5",
+"item": "tacz:attachment/stock_militech_b5",
+"name": "Militech B5 Stock",
+"type": "stock",
+"desc": "",
+"sort": 10
+},
+{
+"id": "stock_moe",
+"item": "tacz:attachment/stock_moe",
+"name": "Magpul MOE Stock",
+"type": "stock",
+"desc": "",
+"sort": 10
+},
+{
+"id": "stock_psg",
+"item": "tacz:attachment/stock_psg",
+"name": "PSG Marksman Stock",
+"type": "stock",
+"desc": "",
+"sort": 11
+},
+{
+"id": "stock_ripstock",
+"item": "tacz:attachment/stock_ripstock",
+"name": "CMMG RipStock Stock",
+"type": "stock",
+"desc": "",
+"sort": 10
+},
+{
+"id": "stock_sba3",
+"item": "tacz:attachment/stock_sba3",
+"name": "SBA3 Stock",
+"type": "stock",
+"desc": "",
+"sort": 10
+},
+{
+"id": "stock_tactical_ar",
+"item": "tacz:attachment/stock_tactical_ar",
+"name": "Magpul CTR stock",
+"type": "stock",
+"desc": "",
+"sort": 10
+},
+{
+"id": "stock_tactical_spas_12",
+"item": "tacz:attachment/stock_tactical_spas_12",
+"name": "Franchi Tactical Stock",
+"type": "stock",
+"desc": "",
+"sort": 12
+}
+],
+"types": {
+"ammo": "Ammo",
+"pd_cartridges": "Personal Defense Cartridges",
+"ifp_rifle_cartridges": "Intermediate & Full-Power Rifle Cartridges",
+"lc_specialized": "Large-Caliber Specialized",
+"explosives": "Explosives & Projectiles",
+"shotgun_shells": "Shotgun Shells",
+"alternative_proj": "Alternative Projectiles",
+"pistol": "Pistol",
+"rifle": "Rifle",
+"rpg": "Heavy Weapon",
+"mg": "Machine Gun",
+"sniper": "Sniper",
+"dmr": "Marksman Rifle",
+"shotgun": "Shotgun",
+"smg": "SMG",
+"scope": "Scope",
+"muzzle": "Muzzle",
+"stock": "Stock",
+"grip": "Grip",
+"extended_mag": "Extended Mag",
+"laser": "Laser",
+"misc": "Misc",
+"unknown": "Unnamed"
+}
+}

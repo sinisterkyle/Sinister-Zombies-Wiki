@@ -1,0 +1,4835 @@
+[
+ {
+  "id": "arctic_cat",
+  "theme": "ice",
+  "rarity": "uncommon",
+  "health": 12.0,
+  "speed": 0.3,
+  "width": 0.5,
+  "height": 0.8,
+  "swim": 0.8,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": false,
+  "foods": [
+   "petmod:frostbloom"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:snow_block",
+    "weight": 25,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:ice",
+    "weight": 20,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:packed_ice",
+    "weight": 15,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:snowball",
+    "weight": 15,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "minecraft:coal",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:iron_nugget",
+    "weight": 8,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:raw_copper",
+    "weight": 7,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Arctic Cat"
+ },
+ {
+  "id": "arctic_fox",
+  "theme": "ice",
+  "rarity": "rare",
+  "health": 12.0,
+  "speed": 0.3,
+  "width": 0.5,
+  "height": 0.8,
+  "swim": 0.8,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": false,
+  "foods": [
+   "petmod:frostbloom"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:snow_block",
+    "weight": 18,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:packed_ice",
+    "weight": 18,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:blue_ice",
+    "weight": 12,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "weight": 12,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:lapis_lazuli",
+    "weight": 10,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:amethyst_shard",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "weight": 10,
+    "min": 1,
+    "max": 3
+   }
+  ],
+  "lured": true,
+  "name": "Arctic Fox"
+ },
+ {
+  "id": "armordillo",
+  "theme": "leaf",
+  "rarity": "rare",
+  "health": 20.0,
+  "speed": 0.22,
+  "width": 0.6,
+  "height": 0.6,
+  "swim": 0.8,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": false,
+  "foods": [
+   "petmod:sunleaf"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:coarse_dirt",
+    "weight": 18,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:sand",
+    "weight": 15,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:terracotta",
+    "weight": 12,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:red_sand",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "weight": 12,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:raw_gold",
+    "weight": 8,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:flint",
+    "weight": 8,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:lapis_lazuli",
+    "weight": 8,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:amethyst_shard",
+    "weight": 7,
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "lured": true,
+  "name": "Armordillo"
+ },
+ {
+  "id": "baby_zombie",
+  "theme": "death",
+  "rarity": "common",
+  "health": 14.0,
+  "speed": 0.26,
+  "width": 0.5,
+  "height": 1.0,
+  "swim": 0.8,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": false,
+  "foods": [
+   "petmod:soulcap"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:coarse_dirt",
+    "weight": 20,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:rotten_flesh",
+    "weight": 18,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:soul_soil",
+    "weight": 12,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:bone",
+    "weight": 15,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:gravel",
+    "weight": 15,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:flint",
+    "weight": 8,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:potato",
+    "weight": 6,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:carrot",
+    "weight": 6,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Baby Zombie"
+ },
+ {
+  "id": "babydactyl",
+  "theme": "air",
+  "rarity": "rare",
+  "health": 12.0,
+  "speed": 0.27,
+  "width": 0.5,
+  "height": 1.0,
+  "swim": 0.8,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": true,
+  "foods": [
+   "petmod:cloudpuff"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:gravel",
+    "weight": 15,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:calcite",
+    "weight": 15,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:bone",
+    "weight": 12,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:bone_block",
+    "weight": 8,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "weight": 12,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "weight": 10,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:amethyst_shard",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:lapis_lazuli",
+    "weight": 8,
+    "min": 1,
+    "max": 3
+   }
+  ],
+  "lured": true,
+  "name": "Babydactyl"
+ },
+ {
+  "id": "bat",
+  "theme": "air",
+  "rarity": "uncommon",
+  "health": 10.0,
+  "speed": 0.28,
+  "width": 0.5,
+  "height": 1.0,
+  "swim": 0.8,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": true,
+  "foods": [
+   "petmod:cloudpuff"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:gravel",
+    "weight": 20,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:tuff",
+    "weight": 18,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:cobblestone",
+    "weight": 15,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:cobweb",
+    "weight": 8,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:coal",
+    "weight": 12,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:raw_copper",
+    "weight": 8,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:iron_nugget",
+    "weight": 8,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:amethyst_shard",
+    "weight": 6,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Bat"
+ },
+ {
+  "id": "bee",
+  "theme": "air",
+  "rarity": "common",
+  "health": 10.0,
+  "speed": 0.28,
+  "width": 0.5,
+  "height": 0.7,
+  "swim": 0.8,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": true,
+  "foods": [
+   "petmod:cloudpuff"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:calcite",
+    "weight": 20,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:sand",
+    "weight": 15,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:gravel",
+    "weight": 15,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:honeycomb",
+    "weight": 15,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:dandelion",
+    "weight": 12,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:flint",
+    "weight": 10,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:sweet_berries",
+    "weight": 8,
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "lured": true,
+  "name": "Bee"
+ },
+ {
+  "id": "black_cat",
+  "theme": "house",
+  "rarity": "common",
+  "health": 12.0,
+  "speed": 0.3,
+  "width": 0.5,
+  "height": 0.8,
+  "swim": 0.8,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": false,
+  "foods": [
+   "petmod:hearthberry"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:string",
+    "weight": 20,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:cobblestone",
+    "weight": 20,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:gravel",
+    "weight": 15,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:clay_ball",
+    "weight": 15,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "minecraft:coal",
+    "weight": 12,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:flint",
+    "weight": 10,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:brick",
+    "weight": 8,
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "lured": true,
+  "name": "Black Cat"
+ },
+ {
+  "id": "black_wolf",
+  "theme": "house",
+  "rarity": "rare",
+  "health": 16.0,
+  "speed": 0.31,
+  "width": 0.6,
+  "height": 0.9,
+  "swim": 0.8,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": false,
+  "foods": [
+   "petmod:hearthberry"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:bone",
+    "weight": 18,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:coarse_dirt",
+    "weight": 14,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:podzol",
+    "weight": 12,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:gravel",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:rooted_dirt",
+    "weight": 8,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "weight": 12,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "weight": 9,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:lapis_lazuli",
+    "weight": 8,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:amethyst_shard",
+    "weight": 6,
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "lured": true,
+  "name": "Black Wolf"
+ },
+ {
+  "id": "bloomstag",
+  "theme": "leaf",
+  "rarity": "legendary",
+  "health": 36.0,
+  "speed": 0.32,
+  "width": 0.9,
+  "height": 1.9,
+  "swim": 0.9,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": false,
+  "foods": [
+   "petmod:sunleaf"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:moss_block",
+    "weight": 10,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:pink_petals",
+    "weight": 12,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:flowering_azalea",
+    "weight": 6,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:glow_berries",
+    "weight": 10,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "minecraft:honeycomb",
+    "weight": 6,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:raw_copper",
+    "weight": 10,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:raw_gold",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:amethyst_shard",
+    "weight": 8,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:emerald",
+    "weight": 5,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:diamond",
+    "weight": 4,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:spore_blossom",
+    "weight": 2,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Bloomstag"
+ },
+ {
+  "id": "bluebird",
+  "theme": "air",
+  "rarity": "common",
+  "health": 8.0,
+  "speed": 0.25,
+  "width": 0.4,
+  "height": 0.8,
+  "swim": 0.8,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": false,
+  "foods": [
+   "petmod:cloudpuff"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:gravel",
+    "weight": 25,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:calcite",
+    "weight": 20,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:feather",
+    "weight": 20,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:wheat_seeds",
+    "weight": 12,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:flint",
+    "weight": 10,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:white_wool",
+    "weight": 8,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Bluebird"
+ },
+ {
+  "id": "bone_dragon",
+  "theme": "house",
+  "rarity": "legendary",
+  "health": 34.0,
+  "speed": 0.3,
+  "width": 1.0,
+  "height": 1.3,
+  "swim": 0.9,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": true,
+  "foods": [
+   "petmod:hearthberry"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:bone",
+    "weight": 15,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "minecraft:bone_block",
+    "weight": 8,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:brick",
+    "weight": 10,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "minecraft:string",
+    "weight": 8,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "weight": 12,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "weight": 10,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "minecraft:lapis_lazuli",
+    "weight": 8,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "minecraft:emerald",
+    "weight": 5,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:diamond",
+    "weight": 4,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:echo_shard",
+    "weight": 1,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Bone Dragon"
+ },
+ {
+  "id": "bunny",
+  "theme": "leaf",
+  "rarity": "common",
+  "health": 10.0,
+  "speed": 0.3,
+  "width": 0.45,
+  "height": 0.9,
+  "swim": 0.8,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": false,
+  "foods": [
+   "petmod:sunleaf"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:dirt",
+    "weight": 35,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:coarse_dirt",
+    "weight": 20,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:moss_block",
+    "weight": 15,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:rooted_dirt",
+    "weight": 10,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:clay_ball",
+    "weight": 10,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:flint",
+    "weight": 10,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Bunny"
+ },
+ {
+  "id": "cat",
+  "theme": "house",
+  "rarity": "common",
+  "health": 12.0,
+  "speed": 0.3,
+  "width": 0.5,
+  "height": 0.8,
+  "swim": 0.8,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": false,
+  "foods": [
+   "petmod:hearthberry"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:clay_ball",
+    "weight": 25,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "minecraft:cobblestone",
+    "weight": 20,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:gravel",
+    "weight": 15,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:string",
+    "weight": 15,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:brick",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:flint",
+    "weight": 8,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Cat"
+ },
+ {
+  "id": "chameleon",
+  "theme": "leaf",
+  "rarity": "uncommon",
+  "health": 12.0,
+  "speed": 0.24,
+  "width": 0.5,
+  "height": 0.6,
+  "swim": 0.8,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": false,
+  "foods": [
+   "petmod:sunleaf"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:moss_block",
+    "weight": 18,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:vine",
+    "weight": 12,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:dirt",
+    "weight": 12,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:podzol",
+    "weight": 10,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:mossy_cobblestone",
+    "weight": 8,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:coal",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:raw_copper",
+    "weight": 10,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:iron_nugget",
+    "weight": 8,
+    "min": 1,
+    "max": 3
+   }
+  ],
+  "lured": true,
+  "name": "Chameleon"
+ },
+ {
+  "id": "chick",
+  "theme": "leaf",
+  "rarity": "common",
+  "health": 8.0,
+  "speed": 0.25,
+  "width": 0.4,
+  "height": 0.8,
+  "swim": 0.8,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": false,
+  "foods": [
+   "petmod:sunleaf"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:dirt",
+    "weight": 30,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:gravel",
+    "weight": 25,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:coarse_dirt",
+    "weight": 15,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:moss_block",
+    "weight": 10,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:flint",
+    "weight": 12,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:feather",
+    "weight": 8,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Chick"
+ },
+ {
+  "id": "chimera",
+  "theme": "house",
+  "rarity": "epic",
+  "health": 28.0,
+  "speed": 0.3,
+  "width": 1.0,
+  "height": 1.6,
+  "swim": 0.8,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": false,
+  "foods": [
+   "petmod:hearthberry"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:bone",
+    "weight": 15,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:coarse_dirt",
+    "weight": 12,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:brick",
+    "weight": 10,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:blackstone",
+    "weight": 8,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:bone_block",
+    "weight": 8,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "weight": 12,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "weight": 10,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:lapis_lazuli",
+    "weight": 8,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:amethyst_shard",
+    "weight": 7,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:emerald",
+    "weight": 3,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Chimera"
+ },
+ {
+  "id": "chocolate_bunny",
+  "theme": "house",
+  "rarity": "uncommon",
+  "health": 10.0,
+  "speed": 0.3,
+  "width": 0.45,
+  "height": 0.9,
+  "swim": 0.8,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": false,
+  "foods": [
+   "petmod:hearthberry"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:dirt",
+    "weight": 18,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:coarse_dirt",
+    "weight": 15,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:clay_ball",
+    "weight": 15,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "minecraft:brick",
+    "weight": 12,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:terracotta",
+    "weight": 8,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:coal",
+    "weight": 12,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:raw_copper",
+    "weight": 10,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:iron_nugget",
+    "weight": 10,
+    "min": 1,
+    "max": 3
+   }
+  ],
+  "lured": true,
+  "name": "Chocolate Bunny"
+ },
+ {
+  "id": "crab",
+  "theme": "water",
+  "rarity": "common",
+  "health": 10.0,
+  "speed": 0.24,
+  "width": 0.6,
+  "height": 0.5,
+  "swim": 0.95,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": false,
+  "foods": [
+   "petmod:tidebulb"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:sand",
+    "weight": 30,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:gravel",
+    "weight": 18,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:clay_ball",
+    "weight": 15,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "minecraft:sandstone",
+    "weight": 10,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:flint",
+    "weight": 10,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:dead_tube_coral",
+    "weight": 5,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Crab"
+ },
+ {
+  "id": "crow",
+  "theme": "air",
+  "rarity": "uncommon",
+  "health": 10.0,
+  "speed": 0.28,
+  "width": 0.5,
+  "height": 0.7,
+  "swim": 0.8,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": true,
+  "foods": [
+   "petmod:cloudpuff"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:gravel",
+    "weight": 18,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:flint",
+    "weight": 14,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:feather",
+    "weight": 12,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:coal",
+    "weight": 12,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:raw_copper",
+    "weight": 10,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:iron_nugget",
+    "weight": 10,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "weight": 10,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:amethyst_shard",
+    "weight": 5,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Crow"
+ },
+ {
+  "id": "crystal_butterfly",
+  "theme": "air",
+  "rarity": "rare",
+  "health": 8.0,
+  "speed": 0.28,
+  "width": 0.5,
+  "height": 0.6,
+  "swim": 0.8,
+  "scale": 1.0,
+  "translucent": true,
+  "glow": true,
+  "flying": true,
+  "foods": [
+   "petmod:cloudpuff"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:calcite",
+    "weight": 15,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:amethyst_shard",
+    "weight": 16,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:quartz",
+    "weight": 12,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:glass",
+    "weight": 10,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:tuff",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "weight": 10,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:lapis_lazuli",
+    "weight": 10,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "weight": 8,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:amethyst_cluster",
+    "weight": 2,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Crystal Butterfly"
+ },
+ {
+  "id": "cyclops",
+  "theme": "house",
+  "rarity": "rare",
+  "health": 22.0,
+  "speed": 0.27,
+  "width": 0.7,
+  "height": 1.3,
+  "swim": 0.8,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": false,
+  "foods": [
+   "petmod:hearthberry"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:podzol",
+    "weight": 14,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:coarse_dirt",
+    "weight": 12,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:mossy_cobblestone",
+    "weight": 12,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:cobblestone",
+    "weight": 10,
+    "min": 2,
+    "max": 3
+   },
+   {
+    "item": "minecraft:bone",
+    "weight": 8,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "weight": 12,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:raw_gold",
+    "weight": 8,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:lapis_lazuli",
+    "weight": 8,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "minecraft:amethyst_shard",
+    "weight": 6,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "weight": 3,
+    "min": 1,
+    "max": 3
+   }
+  ],
+  "lured": true,
+  "name": "Cyclops"
+ },
+ {
+  "id": "dalmatian",
+  "theme": "house",
+  "rarity": "uncommon",
+  "health": 12.0,
+  "speed": 0.3,
+  "width": 0.5,
+  "height": 0.8,
+  "swim": 0.8,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": false,
+  "foods": [
+   "petmod:hearthberry"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:bone",
+    "weight": 20,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:brick",
+    "weight": 15,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:clay_ball",
+    "weight": 15,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "minecraft:cobblestone",
+    "weight": 12,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:coal",
+    "weight": 12,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:raw_copper",
+    "weight": 9,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:iron_nugget",
+    "weight": 9,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:flint",
+    "weight": 8,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Dalmatian"
+ },
+ {
+  "id": "dragon",
+  "theme": "fire",
+  "rarity": "epic",
+  "health": 18.0,
+  "speed": 0.27,
+  "width": 0.55,
+  "height": 1.0,
+  "swim": 0.8,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": true,
+  "foods": [
+   "petmod:blazepepper"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:netherrack",
+    "weight": 15,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:magma_block",
+    "weight": 12,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:blackstone",
+    "weight": 12,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:basalt",
+    "weight": 8,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:quartz",
+    "weight": 12,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "weight": 12,
+    "min": 2,
+    "max": 5
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "weight": 10,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:raw_gold",
+    "weight": 6,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:obsidian",
+    "weight": 5,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:blaze_powder",
+    "weight": 5,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:emerald",
+    "weight": 3,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Baby Dragon"
+ },
+ {
+  "id": "dryad",
+  "theme": "leaf",
+  "rarity": "epic",
+  "health": 26.0,
+  "speed": 0.27,
+  "width": 0.55,
+  "height": 1.5,
+  "swim": 0.8,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": false,
+  "foods": [
+   "petmod:sunleaf"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:moss_block",
+    "weight": 14,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:rooted_dirt",
+    "weight": 12,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:podzol",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:mossy_cobblestone",
+    "weight": 8,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:glow_lichen",
+    "weight": 8,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:raw_gold",
+    "weight": 10,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:lapis_lazuli",
+    "weight": 10,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "minecraft:amethyst_shard",
+    "weight": 10,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:emerald",
+    "weight": 4,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:spore_blossom",
+    "weight": 3,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Dryad"
+ },
+ {
+  "id": "ember_bee",
+  "theme": "fire",
+  "rarity": "common",
+  "health": 10.0,
+  "speed": 0.28,
+  "width": 0.5,
+  "height": 0.7,
+  "swim": 0.8,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": true,
+  "foods": [
+   "petmod:blazepepper"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:netherrack",
+    "weight": 28,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:basalt",
+    "weight": 16,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:honeycomb",
+    "weight": 15,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:glowstone_dust",
+    "weight": 15,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:magma_block",
+    "weight": 10,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:coal",
+    "weight": 12,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:flint",
+    "weight": 8,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Ember Bee"
+ },
+ {
+  "id": "emperor_penguin",
+  "theme": "ice",
+  "rarity": "uncommon",
+  "health": 12.0,
+  "speed": 0.25,
+  "width": 0.5,
+  "height": 0.9,
+  "swim": 0.95,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": false,
+  "foods": [
+   "petmod:frostbloom"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:snow_block",
+    "weight": 20,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:packed_ice",
+    "weight": 20,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:ice",
+    "weight": 15,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:blue_ice",
+    "weight": 8,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:snowball",
+    "weight": 12,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "minecraft:coal",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:iron_nugget",
+    "weight": 8,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:prismarine_shard",
+    "weight": 7,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Emperor Penguin"
+ },
+ {
+  "id": "fire_beetle",
+  "theme": "fire",
+  "rarity": "rare",
+  "health": 14.0,
+  "speed": 0.24,
+  "width": 0.6,
+  "height": 0.5,
+  "swim": 0.8,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": false,
+  "foods": [
+   "petmod:blazepepper"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:netherrack",
+    "weight": 18,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:magma_block",
+    "weight": 15,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:blackstone",
+    "weight": 15,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:basalt",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:quartz",
+    "weight": 12,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "weight": 12,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "weight": 10,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:obsidian",
+    "weight": 5,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:blaze_powder",
+    "weight": 3,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Fire Beetle"
+ },
+ {
+  "id": "flame_dragon",
+  "theme": "fire",
+  "rarity": "legendary",
+  "health": 36.0,
+  "speed": 0.3,
+  "width": 1.0,
+  "height": 1.3,
+  "swim": 0.9,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": true,
+  "foods": [
+   "petmod:blazepepper"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:magma_block",
+    "weight": 12,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:netherrack",
+    "weight": 10,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:blackstone",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:quartz",
+    "weight": 10,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "minecraft:raw_gold",
+    "weight": 12,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:blaze_powder",
+    "weight": 8,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:fire_charge",
+    "weight": 6,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:emerald",
+    "weight": 4,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:diamond",
+    "weight": 4,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:ancient_debris",
+    "weight": 1,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Flame Dragon"
+ },
+ {
+  "id": "forest_dragon",
+  "theme": "leaf",
+  "rarity": "legendary",
+  "health": 36.0,
+  "speed": 0.3,
+  "width": 1.0,
+  "height": 1.3,
+  "swim": 0.9,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": true,
+  "foods": [
+   "petmod:sunleaf"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:moss_block",
+    "weight": 12,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:rooted_dirt",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:podzol",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:glow_berries",
+    "weight": 10,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "minecraft:honeycomb",
+    "weight": 6,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:raw_copper",
+    "weight": 10,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:raw_gold",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:amethyst_shard",
+    "weight": 8,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:emerald",
+    "weight": 5,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:diamond",
+    "weight": 4,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Forest Dragon"
+ },
+ {
+  "id": "fox",
+  "theme": "leaf",
+  "rarity": "uncommon",
+  "health": 12.0,
+  "speed": 0.3,
+  "width": 0.5,
+  "height": 0.8,
+  "swim": 0.8,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": false,
+  "foods": [
+   "petmod:sunleaf"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:dirt",
+    "weight": 20,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:podzol",
+    "weight": 15,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:coarse_dirt",
+    "weight": 15,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:moss_block",
+    "weight": 12,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:coal",
+    "weight": 12,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:raw_copper",
+    "weight": 10,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:iron_nugget",
+    "weight": 8,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:flint",
+    "weight": 8,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Fox"
+ },
+ {
+  "id": "frankenbunny",
+  "theme": "death",
+  "rarity": "common",
+  "health": 12.0,
+  "speed": 0.3,
+  "width": 0.45,
+  "height": 0.9,
+  "swim": 0.8,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": false,
+  "foods": [
+   "petmod:soulcap"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:soul_soil",
+    "weight": 22,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:soul_sand",
+    "weight": 18,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:bone",
+    "weight": 18,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:string",
+    "weight": 12,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:coal",
+    "weight": 12,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:flint",
+    "weight": 10,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:redstone",
+    "weight": 5,
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "lured": true,
+  "name": "Frankenbunny"
+ },
+ {
+  "id": "frog",
+  "theme": "water",
+  "rarity": "common",
+  "health": 10.0,
+  "speed": 0.25,
+  "width": 0.5,
+  "height": 0.6,
+  "swim": 0.95,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": false,
+  "foods": [
+   "petmod:tidebulb"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:mud",
+    "weight": 25,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:clay_ball",
+    "weight": 25,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "minecraft:sand",
+    "weight": 20,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:gravel",
+    "weight": 15,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:flint",
+    "weight": 8,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:clay",
+    "weight": 7,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Frog"
+ },
+ {
+  "id": "gearworks",
+  "theme": "tech",
+  "rarity": "epic",
+  "health": 34.0,
+  "speed": 0.27,
+  "width": 0.8,
+  "height": 1.1,
+  "swim": 0.8,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": true,
+  "foods": [
+   "petmod:gearbloom"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:raw_copper",
+    "weight": 14,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "minecraft:redstone",
+    "weight": 14,
+    "min": 2,
+    "max": 5
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "weight": 12,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:copper_ingot",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:quartz",
+    "weight": 10,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:chain",
+    "weight": 8,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "weight": 10,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "minecraft:raw_gold",
+    "weight": 6,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:emerald",
+    "weight": 3,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Gearworks"
+ },
+ {
+  "id": "ghost_dragon",
+  "theme": "death",
+  "rarity": "legendary",
+  "health": 32.0,
+  "speed": 0.3,
+  "width": 1.0,
+  "height": 1.3,
+  "swim": 0.8,
+  "scale": 1.0,
+  "translucent": true,
+  "glow": true,
+  "flying": true,
+  "foods": [
+   "petmod:soulcap"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:soul_soil",
+    "weight": 12,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:soul_sand",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:crying_obsidian",
+    "weight": 10,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:bone_block",
+    "weight": 10,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:end_stone",
+    "weight": 8,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:phantom_membrane",
+    "weight": 8,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:raw_gold",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:ender_pearl",
+    "weight": 6,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:emerald",
+    "weight": 4,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:diamond",
+    "weight": 4,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:echo_shard",
+    "weight": 2,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:dragon_breath",
+    "weight": 1,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Ghost Dragon"
+ },
+ {
+  "id": "ghost_spirit",
+  "theme": "death",
+  "rarity": "epic",
+  "health": 24.0,
+  "speed": 0.3,
+  "width": 0.6,
+  "height": 1.3,
+  "swim": 0.8,
+  "scale": 1.0,
+  "translucent": true,
+  "glow": true,
+  "flying": true,
+  "foods": [
+   "petmod:soulcap"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:soul_sand",
+    "weight": 14,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:soul_soil",
+    "weight": 12,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:sculk",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:glow_ink_sac",
+    "weight": 8,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:soul_lantern",
+    "weight": 4,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:amethyst_shard",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "weight": 10,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:lapis_lazuli",
+    "weight": 8,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:ender_pearl",
+    "weight": 4,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:emerald",
+    "weight": 3,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Ghost Spirit"
+ },
+ {
+  "id": "ghosthound",
+  "theme": "death",
+  "rarity": "legendary",
+  "health": 32.0,
+  "speed": 0.32,
+  "width": 0.8,
+  "height": 1.2,
+  "swim": 0.8,
+  "scale": 1.0,
+  "translucent": true,
+  "glow": true,
+  "flying": false,
+  "foods": [
+   "petmod:soulcap"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:soul_sand",
+    "weight": 14,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:soul_soil",
+    "weight": 12,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:bone",
+    "weight": 10,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "minecraft:chain",
+    "weight": 8,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:bone_block",
+    "weight": 8,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:crying_obsidian",
+    "weight": 8,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:raw_gold",
+    "weight": 12,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:ender_pearl",
+    "weight": 6,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:emerald",
+    "weight": 4,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:diamond",
+    "weight": 4,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:echo_shard",
+    "weight": 2,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Ghosthound"
+ },
+ {
+  "id": "gloomy_eye",
+  "theme": "death",
+  "rarity": "rare",
+  "health": 14.0,
+  "speed": 0.24,
+  "width": 0.55,
+  "height": 0.6,
+  "swim": 0.8,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": true,
+  "foods": [
+   "petmod:soulcap"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:soul_sand",
+    "weight": 30,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:soul_soil",
+    "weight": 15,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:bone",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:coal",
+    "weight": 8,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "weight": 10,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:lapis_lazuli",
+    "weight": 8,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:amethyst_shard",
+    "weight": 8,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "weight": 7,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:soul_lantern",
+    "weight": 2,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Gloomy Eye"
+ },
+ {
+  "id": "hell_hound",
+  "theme": "fire",
+  "rarity": "legendary",
+  "health": 34.0,
+  "speed": 0.32,
+  "width": 0.9,
+  "height": 1.3,
+  "swim": 0.8,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": false,
+  "foods": [
+   "petmod:blazepepper"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:magma_block",
+    "weight": 14,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:blackstone",
+    "weight": 12,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:basalt",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:obsidian",
+    "weight": 10,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:quartz",
+    "weight": 10,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "minecraft:bone",
+    "weight": 8,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:raw_gold",
+    "weight": 12,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:blaze_rod",
+    "weight": 6,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:emerald",
+    "weight": 4,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:diamond",
+    "weight": 4,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:ancient_debris",
+    "weight": 1,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Hell Hound"
+ },
+ {
+  "id": "hippo",
+  "theme": "water",
+  "rarity": "rare",
+  "health": 16.0,
+  "speed": 0.22,
+  "width": 0.9,
+  "height": 1.2,
+  "swim": 0.8,
+  "scale": 1.5,
+  "translucent": false,
+  "glow": false,
+  "flying": false,
+  "foods": [
+   "petmod:tidebulb"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:moss_block",
+    "weight": 18,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:podzol",
+    "weight": 15,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:mud",
+    "weight": 12,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:rooted_dirt",
+    "weight": 10,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "weight": 12,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:lapis_lazuli",
+    "weight": 10,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:amethyst_shard",
+    "weight": 8,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "weight": 7,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:emerald",
+    "weight": 2,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Baby Hippo"
+ },
+ {
+  "id": "ice_wyvern",
+  "theme": "ice",
+  "rarity": "legendary",
+  "health": 36.0,
+  "speed": 0.28,
+  "width": 1.0,
+  "height": 1.3,
+  "swim": 0.9,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": true,
+  "foods": [
+   "petmod:frostbloom"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:packed_ice",
+    "weight": 15,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:blue_ice",
+    "weight": 12,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:snow_block",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:prismarine_shard",
+    "weight": 10,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:prismarine_crystals",
+    "weight": 6,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:raw_gold",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:amethyst_shard",
+    "weight": 10,
+    "min": 2,
+    "max": 3
+   },
+   {
+    "item": "minecraft:lapis_lazuli",
+    "weight": 10,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "minecraft:emerald",
+    "weight": 4,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:diamond",
+    "weight": 4,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:nautilus_shell",
+    "weight": 2,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Ice Wyvern"
+ },
+ {
+  "id": "imp",
+  "theme": "fire",
+  "rarity": "legendary",
+  "health": 26.0,
+  "speed": 0.28,
+  "width": 0.6,
+  "height": 1.4,
+  "swim": 0.8,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": false,
+  "foods": [
+   "petmod:blazepepper"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:netherrack",
+    "weight": 12,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:magma_block",
+    "weight": 10,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:blackstone",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:glowstone_dust",
+    "weight": 10,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "minecraft:quartz",
+    "weight": 10,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "minecraft:raw_gold",
+    "weight": 12,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:blaze_powder",
+    "weight": 8,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:gilded_blackstone",
+    "weight": 5,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:gold_ingot",
+    "weight": 3,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:emerald",
+    "weight": 4,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:diamond",
+    "weight": 3,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:ancient_debris",
+    "weight": 1,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Imp"
+ },
+ {
+  "id": "jellyfish",
+  "theme": "water",
+  "rarity": "legendary",
+  "health": 30.0,
+  "speed": 0.28,
+  "width": 0.9,
+  "height": 1.1,
+  "swim": 0.95,
+  "scale": 1.0,
+  "translucent": true,
+  "glow": true,
+  "flying": true,
+  "foods": [
+   "petmod:tidebulb"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:sand",
+    "weight": 12,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:prismarine_shard",
+    "weight": 12,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:prismarine_crystals",
+    "weight": 10,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:sea_lantern",
+    "weight": 6,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:raw_gold",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:lapis_lazuli",
+    "weight": 10,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "minecraft:nautilus_shell",
+    "weight": 4,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:emerald",
+    "weight": 4,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:diamond",
+    "weight": 4,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:heart_of_the_sea",
+    "weight": 1,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Jellyfish"
+ },
+ {
+  "id": "leprechaun",
+  "theme": "leaf",
+  "rarity": "rare",
+  "health": 12.0,
+  "speed": 0.3,
+  "width": 0.45,
+  "height": 0.9,
+  "swim": 0.8,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": false,
+  "foods": [
+   "petmod:sunleaf"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:gold_nugget",
+    "weight": 20,
+    "min": 2,
+    "max": 5
+   },
+   {
+    "item": "minecraft:moss_block",
+    "weight": 14,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:rooted_dirt",
+    "weight": 10,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:raw_gold",
+    "weight": 10,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:mossy_cobblestone",
+    "weight": 8,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:lapis_lazuli",
+    "weight": 8,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:amethyst_shard",
+    "weight": 6,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:gold_ingot",
+    "weight": 3,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:emerald",
+    "weight": 2,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Leprechaun"
+ },
+ {
+  "id": "mech_dragon",
+  "theme": "tech",
+  "rarity": "legendary",
+  "health": 38.0,
+  "speed": 0.3,
+  "width": 1.0,
+  "height": 1.3,
+  "swim": 0.9,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": true,
+  "foods": [
+   "petmod:gearbloom"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:raw_copper",
+    "weight": 12,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "minecraft:redstone",
+    "weight": 12,
+    "min": 3,
+    "max": 6
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:copper_ingot",
+    "weight": 8,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:chain",
+    "weight": 8,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:quartz",
+    "weight": 10,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "minecraft:raw_gold",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:emerald",
+    "weight": 4,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:diamond",
+    "weight": 4,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:netherite_scrap",
+    "weight": 1,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Mech Dragon"
+ },
+ {
+  "id": "mechanical_fox",
+  "theme": "tech",
+  "rarity": "common",
+  "health": 14.0,
+  "speed": 0.31,
+  "width": 0.5,
+  "height": 0.8,
+  "swim": 0.8,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": false,
+  "foods": [
+   "petmod:gearbloom"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:cobblestone",
+    "weight": 22,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:cobbled_deepslate",
+    "weight": 18,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:iron_nugget",
+    "weight": 18,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:coal",
+    "weight": 12,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:gravel",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:flint",
+    "weight": 10,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:redstone",
+    "weight": 6,
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "lured": true,
+  "name": "Mechanical Fox"
+ },
+ {
+  "id": "mechanical_owl",
+  "theme": "tech",
+  "rarity": "common",
+  "health": 14.0,
+  "speed": 0.26,
+  "width": 0.5,
+  "height": 0.9,
+  "swim": 0.8,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": true,
+  "foods": [
+   "petmod:gearbloom"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:calcite",
+    "weight": 18,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:tuff",
+    "weight": 18,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:iron_nugget",
+    "weight": 18,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:feather",
+    "weight": 12,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:coal",
+    "weight": 12,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:cobbled_deepslate",
+    "weight": 10,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:redstone",
+    "weight": 6,
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "lured": true,
+  "name": "Mechanical Owl"
+ },
+ {
+  "id": "orrery_sentinel",
+  "theme": "tech",
+  "rarity": "legendary",
+  "health": 38.0,
+  "speed": 0.3,
+  "width": 0.9,
+  "height": 1.1,
+  "swim": 0.9,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": true,
+  "foods": [
+   "petmod:gearbloom"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:redstone",
+    "weight": 12,
+    "min": 2,
+    "max": 5
+   },
+   {
+    "item": "minecraft:raw_copper",
+    "weight": 10,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:gold_ingot",
+    "weight": 8,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:quartz",
+    "weight": 10,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "minecraft:amethyst_shard",
+    "weight": 8,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:ender_pearl",
+    "weight": 5,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:emerald",
+    "weight": 5,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:diamond",
+    "weight": 4,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:netherite_scrap",
+    "weight": 1,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Orrery Sentinel"
+ },
+ {
+  "id": "owl",
+  "theme": "air",
+  "rarity": "rare",
+  "health": 12.0,
+  "speed": 0.25,
+  "width": 0.5,
+  "height": 1.0,
+  "swim": 0.8,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": true,
+  "foods": [
+   "petmod:cloudpuff"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:calcite",
+    "weight": 15,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:tuff",
+    "weight": 15,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:feather",
+    "weight": 12,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:bone",
+    "weight": 10,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "weight": 12,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:lapis_lazuli",
+    "weight": 10,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:amethyst_shard",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "weight": 10,
+    "min": 1,
+    "max": 3
+   }
+  ],
+  "lured": true,
+  "name": "Owl"
+ },
+ {
+  "id": "panda",
+  "theme": "leaf",
+  "rarity": "rare",
+  "health": 16.0,
+  "speed": 0.22,
+  "width": 0.6,
+  "height": 0.9,
+  "swim": 0.8,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": false,
+  "foods": [
+   "petmod:sunleaf"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:moss_block",
+    "weight": 18,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:podzol",
+    "weight": 15,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:mud",
+    "weight": 12,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:rooted_dirt",
+    "weight": 10,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "weight": 12,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:lapis_lazuli",
+    "weight": 10,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:amethyst_shard",
+    "weight": 8,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "weight": 7,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:emerald",
+    "weight": 2,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Panda"
+ },
+ {
+  "id": "penguin",
+  "theme": "ice",
+  "rarity": "common",
+  "health": 12.0,
+  "speed": 0.25,
+  "width": 0.5,
+  "height": 0.9,
+  "swim": 0.95,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": false,
+  "foods": [
+   "petmod:frostbloom"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:snow_block",
+    "weight": 30,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:ice",
+    "weight": 25,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:snowball",
+    "weight": 20,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "minecraft:packed_ice",
+    "weight": 10,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:gravel",
+    "weight": 7,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:flint",
+    "weight": 8,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Penguin"
+ },
+ {
+  "id": "poison_dart_frog",
+  "theme": "water",
+  "rarity": "rare",
+  "health": 10.0,
+  "speed": 0.25,
+  "width": 0.5,
+  "height": 0.6,
+  "swim": 0.95,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": false,
+  "foods": [
+   "petmod:tidebulb"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:mud",
+    "weight": 15,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:clay",
+    "weight": 15,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:prismarine_shard",
+    "weight": 12,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:prismarine_crystals",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "weight": 12,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:lapis_lazuli",
+    "weight": 10,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:amethyst_shard",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "weight": 8,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:nautilus_shell",
+    "weight": 3,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Poison Dart Frog"
+ },
+ {
+  "id": "puppy",
+  "theme": "house",
+  "rarity": "common",
+  "health": 12.0,
+  "speed": 0.3,
+  "width": 0.5,
+  "height": 0.8,
+  "swim": 0.8,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": false,
+  "foods": [
+   "petmod:hearthberry"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:bone",
+    "weight": 25,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:dirt",
+    "weight": 20,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:gravel",
+    "weight": 15,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:clay_ball",
+    "weight": 15,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "minecraft:stick",
+    "weight": 15,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:flint",
+    "weight": 10,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Puppy"
+ },
+ {
+  "id": "red_panda",
+  "theme": "leaf",
+  "rarity": "rare",
+  "health": 16.0,
+  "speed": 0.22,
+  "width": 0.6,
+  "height": 0.9,
+  "swim": 0.8,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": false,
+  "foods": [
+   "petmod:sunleaf"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:podzol",
+    "weight": 18,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:moss_block",
+    "weight": 15,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:coarse_dirt",
+    "weight": 12,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:mud",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "weight": 12,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "weight": 10,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:amethyst_shard",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:lapis_lazuli",
+    "weight": 8,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:emerald",
+    "weight": 2,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Black Bear"
+ },
+ {
+  "id": "robot",
+  "theme": "tech",
+  "rarity": "uncommon",
+  "health": 14.0,
+  "speed": 0.25,
+  "width": 0.5,
+  "height": 1.0,
+  "swim": 0.8,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": false,
+  "foods": [
+   "petmod:gearbloom"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:cobblestone",
+    "weight": 20,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:cobbled_deepslate",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:raw_copper",
+    "weight": 18,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:iron_nugget",
+    "weight": 15,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "minecraft:redstone",
+    "weight": 15,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "minecraft:coal",
+    "weight": 12,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:flint",
+    "weight": 10,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Robot"
+ },
+ {
+  "id": "rusty_robot",
+  "theme": "tech",
+  "rarity": "rare",
+  "health": 14.0,
+  "speed": 0.25,
+  "width": 0.5,
+  "height": 1.0,
+  "swim": 0.8,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": false,
+  "foods": [
+   "petmod:gearbloom"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:cobbled_deepslate",
+    "weight": 15,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:raw_copper",
+    "weight": 18,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "weight": 14,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:redstone",
+    "weight": 14,
+    "min": 2,
+    "max": 5
+   },
+   {
+    "item": "minecraft:quartz",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:lapis_lazuli",
+    "weight": 10,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "weight": 8,
+    "min": 1,
+    "max": 3
+   }
+  ],
+  "lured": true,
+  "name": "Rusty Robot"
+ },
+ {
+  "id": "sea_turtle",
+  "theme": "water",
+  "rarity": "uncommon",
+  "health": 16.0,
+  "speed": 0.18,
+  "width": 0.6,
+  "height": 0.5,
+  "swim": 0.95,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": false,
+  "foods": [
+   "petmod:tidebulb"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:sand",
+    "weight": 25,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:gravel",
+    "weight": 15,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:clay_ball",
+    "weight": 12,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "minecraft:sandstone",
+    "weight": 7,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:prismarine_shard",
+    "weight": 12,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:coal",
+    "weight": 8,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:raw_copper",
+    "weight": 8,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:iron_nugget",
+    "weight": 8,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:scute",
+    "weight": 5,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Sea Turtle"
+ },
+ {
+  "id": "silverveil",
+  "theme": "tech",
+  "rarity": "legendary",
+  "health": 26.0,
+  "speed": 0.28,
+  "width": 0.6,
+  "height": 1.4,
+  "swim": 0.9,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": false,
+  "foods": [
+   "petmod:gearbloom"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:redstone",
+    "weight": 12,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "minecraft:quartz",
+    "weight": 12,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "minecraft:glowstone_dust",
+    "weight": 10,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "minecraft:iron_nugget",
+    "weight": 10,
+    "min": 2,
+    "max": 5
+   },
+   {
+    "item": "minecraft:amethyst_shard",
+    "weight": 10,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:lapis_lazuli",
+    "weight": 8,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "minecraft:raw_gold",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:emerald",
+    "weight": 4,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:diamond",
+    "weight": 4,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:echo_shard",
+    "weight": 1,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Silverveil"
+ },
+ {
+  "id": "skeleton",
+  "theme": "death",
+  "rarity": "common",
+  "health": 12.0,
+  "speed": 0.27,
+  "width": 0.5,
+  "height": 1.1,
+  "swim": 0.8,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": false,
+  "foods": [
+   "petmod:soulcap"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:bone",
+    "weight": 28,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:arrow",
+    "weight": 18,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:bone_meal",
+    "weight": 12,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "minecraft:gravel",
+    "weight": 15,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:soul_sand",
+    "weight": 12,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:flint",
+    "weight": 15,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Skeleton"
+ },
+ {
+  "id": "snowy_owl",
+  "theme": "ice",
+  "rarity": "rare",
+  "health": 12.0,
+  "speed": 0.25,
+  "width": 0.5,
+  "height": 1.0,
+  "swim": 0.8,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": true,
+  "foods": [
+   "petmod:frostbloom"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:packed_ice",
+    "weight": 18,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:snow_block",
+    "weight": 15,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:blue_ice",
+    "weight": 12,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:calcite",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "weight": 12,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:lapis_lazuli",
+    "weight": 10,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:amethyst_shard",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:feather",
+    "weight": 8,
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "lured": true,
+  "name": "Snowy Owl"
+ },
+ {
+  "id": "starlight_manta",
+  "theme": "water",
+  "rarity": "legendary",
+  "health": 34.0,
+  "speed": 0.3,
+  "width": 1.2,
+  "height": 0.6,
+  "swim": 1.3,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": true,
+  "foods": [
+   "petmod:tidebulb"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:sand",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:prismarine_shard",
+    "weight": 12,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:prismarine_crystals",
+    "weight": 10,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:glow_ink_sac",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:sea_lantern",
+    "weight": 4,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:lapis_lazuli",
+    "weight": 10,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "minecraft:raw_gold",
+    "weight": 8,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:nautilus_shell",
+    "weight": 4,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:emerald",
+    "weight": 5,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:diamond",
+    "weight": 4,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:heart_of_the_sea",
+    "weight": 1,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Starlight Manta"
+ },
+ {
+  "id": "sword",
+  "theme": "tech",
+  "rarity": "common",
+  "health": 10.0,
+  "speed": 0.3,
+  "width": 0.4,
+  "height": 1.0,
+  "swim": 0.8,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": true,
+  "foods": [
+   "petmod:gearbloom"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:cobblestone",
+    "weight": 30,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:gravel",
+    "weight": 20,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:flint",
+    "weight": 18,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:iron_nugget",
+    "weight": 15,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:coal",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:stick",
+    "weight": 7,
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "lured": true,
+  "name": "Sword"
+ },
+ {
+  "id": "sylph",
+  "theme": "air",
+  "rarity": "epic",
+  "health": 26.0,
+  "speed": 0.28,
+  "width": 0.55,
+  "height": 1.4,
+  "swim": 0.8,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": false,
+  "foods": [
+   "petmod:cloudpuff"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:calcite",
+    "weight": 14,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:tuff",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:feather",
+    "weight": 12,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:phantom_membrane",
+    "weight": 6,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:glass",
+    "weight": 6,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:amethyst_shard",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "weight": 10,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:lapis_lazuli",
+    "weight": 8,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "weight": 10,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "minecraft:emerald",
+    "weight": 3,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Sylph"
+ },
+ {
+  "id": "tempest_griffin",
+  "theme": "air",
+  "rarity": "legendary",
+  "health": 36.0,
+  "speed": 0.3,
+  "width": 0.9,
+  "height": 1.2,
+  "swim": 0.9,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": true,
+  "foods": [
+   "petmod:cloudpuff"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:calcite",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:feather",
+    "weight": 12,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "minecraft:phantom_membrane",
+    "weight": 8,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:amethyst_shard",
+    "weight": 10,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:lapis_lazuli",
+    "weight": 8,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "minecraft:raw_gold",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:ender_pearl",
+    "weight": 6,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:emerald",
+    "weight": 5,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:diamond",
+    "weight": 4,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:shulker_shell",
+    "weight": 1,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Tempest Griffin"
+ },
+ {
+  "id": "turtle",
+  "theme": "water",
+  "rarity": "common",
+  "health": 16.0,
+  "speed": 0.18,
+  "width": 0.6,
+  "height": 0.5,
+  "swim": 0.95,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": false,
+  "foods": [
+   "petmod:tidebulb"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:sand",
+    "weight": 35,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:gravel",
+    "weight": 20,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:clay_ball",
+    "weight": 15,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "minecraft:sandstone",
+    "weight": 10,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:flint",
+    "weight": 10,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:scute",
+    "weight": 2,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Turtle"
+ },
+ {
+  "id": "vampire_bat",
+  "theme": "death",
+  "rarity": "rare",
+  "health": 10.0,
+  "speed": 0.28,
+  "width": 0.5,
+  "height": 1.0,
+  "swim": 0.8,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": true,
+  "foods": [
+   "petmod:soulcap"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:soul_sand",
+    "weight": 15,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:soul_soil",
+    "weight": 12,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:cobweb",
+    "weight": 10,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:bone",
+    "weight": 12,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:coal",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "weight": 12,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "weight": 10,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:redstone",
+    "weight": 9,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "minecraft:amethyst_shard",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "lured": true,
+  "name": "Vampire Bat"
+ },
+ {
+  "id": "water_dragon",
+  "theme": "water",
+  "rarity": "legendary",
+  "health": 36.0,
+  "speed": 0.3,
+  "width": 1.0,
+  "height": 1.3,
+  "swim": 1.2,
+  "scale": 1.0,
+  "translucent": false,
+  "glow": false,
+  "flying": true,
+  "foods": [
+   "petmod:tidebulb"
+  ],
+  "dig": [
+   {
+    "item": "minecraft:sand",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:clay_ball",
+    "weight": 10,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "minecraft:prismarine_shard",
+    "weight": 12,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:prismarine_crystals",
+    "weight": 10,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "item": "minecraft:lapis_lazuli",
+    "weight": 10,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "item": "minecraft:raw_gold",
+    "weight": 10,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "item": "minecraft:nautilus_shell",
+    "weight": 4,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:emerald",
+    "weight": 4,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:diamond",
+    "weight": 4,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "item": "minecraft:heart_of_the_sea",
+    "weight": 1,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "lured": true,
+  "name": "Water Dragon"
+ }
+]

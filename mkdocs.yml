@@ -1,0 +1,122 @@
+site_name: Sinister Zombies Wiki
+site_description: Player guide for the Sinister Zombies Minecraft 1.20.1 Forge modpack — pets, BankaiMC, hordes, infection, Create and more.
+site_url: https://sinisterkyle.github.io/Sinister-Zombies-Wiki/
+repo_url: https://github.com/sinisterkyle/Sinister-Zombies-Wiki
+repo_name: Sinister-Zombies-Wiki
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: en
+  logo: assets/logo-header.png
+  favicon: assets/favicon.png
+  font:
+    text: Inter
+    code: JetBrains Mono
+  palette:
+    - scheme: slate
+      primary: custom
+      accent: custom
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.indexes
+    - navigation.footer
+    - navigation.instant
+    - navigation.tracking
+    - content.code.copy
+    - search.suggest
+    - search.highlight
+    - toc.follow
+
+hooks:
+  - hooks/sz_hooks.py
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.keys
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+extra_css:
+  - stylesheets/extra.css
+
+extra_javascript:
+  - javascripts/sz.js
+
+nav:
+  - Home: index.md
+  - Getting Started:
+      - getting-started/index.md
+      - Installation & Joining: getting-started/installation.md
+      - Your First Nights: getting-started/first-nights.md
+  - Insane Pets:
+      - insane-pets/index.md
+      - Pet List: insane-pets/pet-list.md
+      - Crops, Lures & Toys: insane-pets/crops-and-lures.md
+      - Care, Homes & Trading: insane-pets/care.md
+      - Alex's Mobs Pets: alexs-mobs/index.md
+  - BankaiMC:
+      - bankaimc/index.md
+      - Blades: bankaimc/blades.md
+      - Zanpakuto Spirits: bankaimc/spirits.md
+      - Outfits: bankaimc/outfits.md
+      - Hollows: bankaimc/hollows.md
+  - Hordes & Infection:
+      - hordes-infection/index.md
+      - Horde Nights: hordes-infection/hordes.md
+      - Infection: hordes-infection/infection.md
+      - Zombie Players: hordes-infection/zombie-players.md
+  - TaCZ Guns:
+      - tacz/index.md
+      - Weapons: tacz/weapons.md
+      - Ammo: tacz/ammo.md
+      - Attachments: tacz/attachments.md
+  - Military Gear:
+      - marbleds-arsenal/index.md
+      - Armor: marbleds-arsenal/armor.md
+      - Melee Weapons: marbleds-arsenal/weapons.md
+  - Create:
+      - create/index.md
+      - Kinetics & Components: create/components.md
+      - Processing: create/processing.md
+      - Crafting Recipes: create/crafting.md
+      - Stonecutting: create/stonecutting.md
+  - World:
+      - Exploration: exploration.md
+      - Hostile Mobs: hostile-mobs.md
+      - Serene Seasons: serene-seasons.md
+      - Gameplay Mechanics: gameplay-mechanics.md
+      - Resource Packs: resource-packs.md
+  - Items & Recipes:
+      - Crafting Recipes: crafting-recipes.md
+      - Items & Blocks:
+          - items-and-blocks/index.md
+          - Insane Pets: items-and-blocks/insane-pets.md
+          - BankaiMC: items-and-blocks/bankaimc.md
+          - Create: items-and-blocks/create.md
+          - TaCZ: items-and-blocks/tacz.md
+          - Marbled's Arsenal: items-and-blocks/marbleds-arsenal.md
+  - About:
+      - about/index.md
+      - How This Wiki Is Made: about/sources.md
+      - Credits: about/credits.md
+
+copyright: "Sinister Zombies community wiki · Minecraft is © Mojang Studios. Not an official Minecraft product."
+
+extra:
+  generator: false

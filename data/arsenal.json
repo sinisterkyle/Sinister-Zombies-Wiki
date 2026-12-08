@@ -1,0 +1,1051 @@
+{
+ "materials": {
+  "LEATHER1": {
+   "durability_mult": 5,
+   "protection": {
+    "boots": 1,
+    "leggings": 2,
+    "chestplate": 3,
+    "helmet": 1
+   },
+   "toughness": 0.0,
+   "knockback_resistance": 0.0
+  },
+  "LEATHER2": {
+   "durability_mult": 6,
+   "protection": {
+    "boots": 2,
+    "leggings": 3,
+    "chestplate": 4,
+    "helmet": 2
+   },
+   "toughness": 0.0,
+   "knockback_resistance": 0.0
+  },
+  "LEATHER3": {
+   "durability_mult": 7,
+   "protection": {
+    "boots": 3,
+    "leggings": 4,
+    "chestplate": 5,
+    "helmet": 3
+   },
+   "toughness": 0.0,
+   "knockback_resistance": 0.0
+  },
+  "LEATHER4": {
+   "durability_mult": 7,
+   "protection": {
+    "boots": 4,
+    "leggings": 5,
+    "chestplate": 6,
+    "helmet": 4
+   },
+   "toughness": 0.0,
+   "knockback_resistance": 0.1
+  },
+  "CHAIN1": {
+   "durability_mult": 15,
+   "protection": {
+    "boots": 1,
+    "leggings": 4,
+    "chestplate": 5,
+    "helmet": 2
+   },
+   "toughness": 0.0,
+   "knockback_resistance": 0.0
+  },
+  "IRON1": {
+   "durability_mult": 15,
+   "protection": {
+    "boots": 2,
+    "leggings": 5,
+    "chestplate": 6,
+    "helmet": 2
+   },
+   "toughness": 0.0,
+   "knockback_resistance": 0.0
+  },
+  "IRON2": {
+   "durability_mult": 15,
+   "protection": {
+    "boots": 3,
+    "leggings": 6,
+    "chestplate": 7,
+    "helmet": 3
+   },
+   "toughness": 0.1,
+   "knockback_resistance": 0.0
+  },
+  "IRON3": {
+   "durability_mult": 15,
+   "protection": {
+    "boots": 4,
+    "leggings": 7,
+    "chestplate": 8,
+    "helmet": 4
+   },
+   "toughness": 0.1,
+   "knockback_resistance": 0.1
+  },
+  "IRON4": {
+   "durability_mult": 15,
+   "protection": {
+    "boots": 5,
+    "leggings": 7,
+    "chestplate": 8,
+    "helmet": 4
+   },
+   "toughness": 0.2,
+   "knockback_resistance": 0.1
+  },
+  "IRON5": {
+   "durability_mult": 15,
+   "protection": {
+    "boots": 6,
+    "leggings": 8,
+    "chestplate": 9,
+    "helmet": 5
+   },
+   "toughness": 0.2,
+   "knockback_resistance": 0.1
+  },
+  "GOLD1": {
+   "durability_mult": 7,
+   "protection": {
+    "boots": 1,
+    "leggings": 3,
+    "chestplate": 5,
+    "helmet": 2
+   },
+   "toughness": 0.0,
+   "knockback_resistance": 0.0
+  },
+  "DIAMOND1": {
+   "durability_mult": 33,
+   "protection": {
+    "boots": 3,
+    "leggings": 6,
+    "chestplate": 8,
+    "helmet": 3
+   },
+   "toughness": 2.0,
+   "knockback_resistance": 0.0
+  },
+  "DIAMOND2": {
+   "durability_mult": 33,
+   "protection": {
+    "boots": 4,
+    "leggings": 7,
+    "chestplate": 9,
+    "helmet": 4
+   },
+   "toughness": 2.0,
+   "knockback_resistance": 0.0
+  },
+  "DIAMOND3": {
+   "durability_mult": 33,
+   "protection": {
+    "boots": 5,
+    "leggings": 8,
+    "chestplate": 10,
+    "helmet": 5
+   },
+   "toughness": 2.0,
+   "knockback_resistance": 0.1
+  },
+  "DIAMOND4": {
+   "durability_mult": 33,
+   "protection": {
+    "boots": 6,
+    "leggings": 9,
+    "chestplate": 11,
+    "helmet": 6
+   },
+   "toughness": 3.0,
+   "knockback_resistance": 0.2
+  },
+  "DIAMOND5": {
+   "durability_mult": 33,
+   "protection": {
+    "boots": 7,
+    "leggings": 9,
+    "chestplate": 11,
+    "helmet": 7
+   },
+   "toughness": 3.0,
+   "knockback_resistance": 0.3
+  },
+  "TURTLE1": {
+   "durability_mult": 25,
+   "protection": {
+    "boots": 2,
+    "leggings": 5,
+    "chestplate": 6,
+    "helmet": 2
+   },
+   "toughness": 0.0,
+   "knockback_resistance": 0.0
+  },
+  "NETHERITE1": {
+   "durability_mult": 37,
+   "protection": {
+    "boots": 3,
+    "leggings": 6,
+    "chestplate": 6,
+    "helmet": 3
+   },
+   "toughness": 3.0,
+   "knockback_resistance": 0.1
+  },
+  "NETHERITE2": {
+   "durability_mult": 37,
+   "protection": {
+    "boots": 4,
+    "leggings": 7,
+    "chestplate": 8,
+    "helmet": 4
+   },
+   "toughness": 3.0,
+   "knockback_resistance": 0.1
+  },
+  "NETHERITE3": {
+   "durability_mult": 37,
+   "protection": {
+    "boots": 5,
+    "leggings": 8,
+    "chestplate": 9,
+    "helmet": 5
+   },
+   "toughness": 3.0,
+   "knockback_resistance": 0.2
+  },
+  "NETHERITE4": {
+   "durability_mult": 37,
+   "protection": {
+    "boots": 6,
+    "leggings": 9,
+    "chestplate": 10,
+    "helmet": 6
+   },
+   "toughness": 4.0,
+   "knockback_resistance": 0.3
+  },
+  "NETHERITE5": {
+   "durability_mult": 37,
+   "protection": {
+    "boots": 7,
+    "leggings": 10,
+    "chestplate": 11,
+    "helmet": 7
+   },
+   "toughness": 5.0,
+   "knockback_resistance": 0.4
+  }
+ },
+ "items": {
+  "marbledsarsenal:crowbar": {
+   "class": "SwordItem",
+   "kind": "weapon",
+   "damage": 6.0,
+   "attack_speed": 1.6,
+   "durability": 500,
+   "tool": "SwordItem",
+   "bettercombat": "sword"
+  },
+  "marbledsarsenal:fire_axe": {
+   "class": "AxeItem",
+   "kind": "weapon",
+   "damage": 8.0,
+   "attack_speed": 0.9,
+   "durability": 500,
+   "tool": "AxeItem",
+   "bettercombat": "axe"
+  },
+  "marbledsarsenal:modern_axe": {
+   "class": "AxeItem",
+   "kind": "weapon",
+   "damage": 9.0,
+   "attack_speed": 1.0,
+   "durability": 750,
+   "tool": "AxeItem",
+   "bettercombat": "axe"
+  },
+  "marbledsarsenal:tomahawk": {
+   "class": "AxeItem",
+   "kind": "weapon",
+   "damage": 7.0,
+   "attack_speed": 1.4,
+   "durability": 250,
+   "tool": "AxeItem",
+   "bettercombat": "axe"
+  },
+  "marbledsarsenal:pipe_wrench": {
+   "class": "SwordItem",
+   "kind": "weapon",
+   "damage": 5.0,
+   "attack_speed": 1.7,
+   "durability": 500,
+   "tool": "SwordItem",
+   "bettercombat": "sword"
+  },
+  "marbledsarsenal:sledgehammer": {
+   "class": "SwordItem",
+   "kind": "weapon",
+   "damage": 12.0,
+   "attack_speed": 0.6,
+   "durability": 1000,
+   "tool": "SwordItem",
+   "bettercombat": "hammer"
+  },
+  "marbledsarsenal:bone_saw": {
+   "class": "SwordItem",
+   "kind": "weapon",
+   "damage": 7.0,
+   "attack_speed": 1.6,
+   "durability": 250,
+   "tool": "SwordItem",
+   "bettercombat": "sword"
+  },
+  "marbledsarsenal:police_baton": {
+   "class": "SwordItem",
+   "kind": "weapon",
+   "damage": 5.0,
+   "attack_speed": 1.6,
+   "durability": 500,
+   "tool": "SwordItem",
+   "bettercombat": "sword"
+  },
+  "marbledsarsenal:machete": {
+   "class": "SwordItem",
+   "kind": "weapon",
+   "damage": 8.0,
+   "attack_speed": 1.6,
+   "durability": 500,
+   "tool": "SwordItem",
+   "bettercombat": "sword"
+  },
+  "marbledsarsenal:stop_sign": {
+   "class": "SwordItem",
+   "kind": "weapon",
+   "damage": 10.0,
+   "attack_speed": 0.6,
+   "durability": 1000,
+   "tool": "SwordItem",
+   "bettercombat": "hammer"
+  },
+  "marbledsarsenal:katana": {
+   "class": "SwordItem",
+   "kind": "weapon",
+   "damage": 8.0,
+   "attack_speed": 1.3,
+   "durability": 750,
+   "tool": "SwordItem",
+   "bettercombat": "katana"
+  },
+  "marbledsarsenal:tanto": {
+   "class": "SwordItem",
+   "kind": "weapon",
+   "damage": 6.0,
+   "attack_speed": 1.7,
+   "durability": 250,
+   "tool": "SwordItem",
+   "bettercombat": "dagger"
+  },
+  "marbledsarsenal:baseball_bat": {
+   "class": "SwordItem",
+   "kind": "weapon",
+   "damage": 4.0,
+   "attack_speed": 1.6,
+   "durability": 500,
+   "tool": "SwordItem",
+   "bettercombat": "sword"
+  },
+  "marbledsarsenal:barbed_baseball_bat": {
+   "class": "SwordItem",
+   "kind": "weapon",
+   "damage": 6.0,
+   "attack_speed": 1.6,
+   "durability": 500,
+   "tool": "SwordItem",
+   "bettercombat": "sword"
+  },
+  "marbledsarsenal:steel_baseball_bat": {
+   "class": "SwordItem",
+   "kind": "weapon",
+   "damage": 8.0,
+   "attack_speed": 1.3,
+   "durability": 750,
+   "tool": "SwordItem",
+   "bettercombat": "sword"
+  },
+  "marbledsarsenal:cm6m_gas_mask": {
+   "class": "CM6MArmorItem",
+   "kind": "armor",
+   "slot": "helmet",
+   "material": "IRON1",
+   "armor": 2,
+   "toughness": 0.0,
+   "knockback_resistance": 0.0,
+   "durability": 165
+  },
+  "marbledsarsenal:helmet_cm6m_gas_mask": {
+   "class": "HelmetCM6MArmorItem",
+   "kind": "armor",
+   "slot": "helmet",
+   "material": "IRON3",
+   "armor": 4,
+   "toughness": 0.1,
+   "knockback_resistance": 0.1,
+   "durability": 165
+  },
+  "marbledsarsenal:un_helmet_cm6m_gas_mask": {
+   "class": "UNHelmetCM6MArmorItem",
+   "kind": "armor",
+   "slot": "helmet",
+   "material": "IRON3",
+   "armor": 4,
+   "toughness": 0.1,
+   "knockback_resistance": 0.1,
+   "durability": 165
+  },
+  "marbledsarsenal:olive_helmet_cm6m_gas_mask": {
+   "class": "OliveHelmetCM6MArmorItem",
+   "kind": "armor",
+   "slot": "helmet",
+   "material": "IRON3",
+   "armor": 4,
+   "toughness": 0.1,
+   "knockback_resistance": 0.1,
+   "durability": 165
+  },
+  "marbledsarsenal:medical_helmet_cm6m_gas_mask": {
+   "class": "MedicalHelmetCM6MArmorItem",
+   "kind": "armor",
+   "slot": "helmet",
+   "material": "IRON3",
+   "armor": 4,
+   "toughness": 0.1,
+   "knockback_resistance": 0.1,
+   "durability": 165
+  },
+  "marbledsarsenal:medical_un_helmet_cm6m_gas_mask": {
+   "class": "MedicalUNHelmetCM6MArmorItem",
+   "kind": "armor",
+   "slot": "helmet",
+   "material": "IRON3",
+   "armor": 4,
+   "toughness": 0.1,
+   "knockback_resistance": 0.1,
+   "durability": 165
+  },
+  "marbledsarsenal:medical_olive_helmet_cm6m_gas_mask": {
+   "class": "MedicalOliveHelmetCM6MArmorItem",
+   "kind": "armor",
+   "slot": "helmet",
+   "material": "IRON3",
+   "armor": 4,
+   "toughness": 0.1,
+   "knockback_resistance": 0.1,
+   "durability": 165
+  },
+  "marbledsarsenal:cm7m_gas_mask": {
+   "class": "CM7MArmorItem",
+   "kind": "armor",
+   "slot": "helmet",
+   "material": "IRON1",
+   "armor": 2,
+   "toughness": 0.0,
+   "knockback_resistance": 0.0,
+   "durability": 165
+  },
+  "marbledsarsenal:helmet_cm7m_gas_mask": {
+   "class": "HelmetCM7MArmorItem",
+   "kind": "armor",
+   "slot": "helmet",
+   "material": "IRON3",
+   "armor": 4,
+   "toughness": 0.1,
+   "knockback_resistance": 0.1,
+   "durability": 165
+  },
+  "marbledsarsenal:un_helmet_cm7m_gas_mask": {
+   "class": "UNHelmetCM7MArmorItem",
+   "kind": "armor",
+   "slot": "helmet",
+   "material": "IRON3",
+   "armor": 4,
+   "toughness": 0.1,
+   "knockback_resistance": 0.1,
+   "durability": 165
+  },
+  "marbledsarsenal:olive_helmet_cm7m_gas_mask": {
+   "class": "OliveHelmetCM7MArmorItem",
+   "kind": "armor",
+   "slot": "helmet",
+   "material": "IRON3",
+   "armor": 4,
+   "toughness": 0.1,
+   "knockback_resistance": 0.1,
+   "durability": 165
+  },
+  "marbledsarsenal:medical_helmet_cm7m_gas_mask": {
+   "class": "MedicalHelmetCM7MArmorItem",
+   "kind": "armor",
+   "slot": "helmet",
+   "material": "IRON3",
+   "armor": 4,
+   "toughness": 0.1,
+   "knockback_resistance": 0.1,
+   "durability": 165
+  },
+  "marbledsarsenal:medical_un_helmet_cm7m_gas_mask": {
+   "class": "MedicalUNHelmetCM7MArmorItem",
+   "kind": "armor",
+   "slot": "helmet",
+   "material": "IRON3",
+   "armor": 4,
+   "toughness": 0.1,
+   "knockback_resistance": 0.1,
+   "durability": 165
+  },
+  "marbledsarsenal:medical_olive_helmet_cm7m_gas_mask": {
+   "class": "MedicalOliveHelmetCM7MArmorItem",
+   "kind": "armor",
+   "slot": "helmet",
+   "material": "IRON3",
+   "armor": 4,
+   "toughness": 0.1,
+   "knockback_resistance": 0.1,
+   "durability": 165
+  },
+  "marbledsarsenal:cm8m_gas_mask": {
+   "class": "CM8MArmorItem",
+   "kind": "armor",
+   "slot": "helmet",
+   "material": "IRON1",
+   "armor": 2,
+   "toughness": 0.0,
+   "knockback_resistance": 0.0,
+   "durability": 165
+  },
+  "marbledsarsenal:helmet_cm8m_gas_mask": {
+   "class": "HelmetCM8MArmorItem",
+   "kind": "armor",
+   "slot": "helmet",
+   "material": "IRON3",
+   "armor": 4,
+   "toughness": 0.1,
+   "knockback_resistance": 0.1,
+   "durability": 165
+  },
+  "marbledsarsenal:un_helmet_cm8m_gas_mask": {
+   "class": "UNHelmetCM8MArmorItem",
+   "kind": "armor",
+   "slot": "helmet",
+   "material": "IRON3",
+   "armor": 4,
+   "toughness": 0.1,
+   "knockback_resistance": 0.1,
+   "durability": 165
+  },
+  "marbledsarsenal:olive_helmet_cm8m_gas_mask": {
+   "class": "OliveHelmetCM8MArmorItem",
+   "kind": "armor",
+   "slot": "helmet",
+   "material": "IRON3",
+   "armor": 4,
+   "toughness": 0.1,
+   "knockback_resistance": 0.1,
+   "durability": 165
+  },
+  "marbledsarsenal:medical_helmet_cm8m_gas_mask": {
+   "class": "MedicalHelmetCM8MArmorItem",
+   "kind": "armor",
+   "slot": "helmet",
+   "material": "IRON3",
+   "armor": 4,
+   "toughness": 0.1,
+   "knockback_resistance": 0.1,
+   "durability": 165
+  },
+  "marbledsarsenal:medical_un_helmet_cm8m_gas_mask": {
+   "class": "MedicalUNHelmetCM8MArmorItem",
+   "kind": "armor",
+   "slot": "helmet",
+   "material": "IRON3",
+   "armor": 4,
+   "toughness": 0.1,
+   "knockback_resistance": 0.1,
+   "durability": 165
+  },
+  "marbledsarsenal:medical_olive_helmet_cm8m_gas_mask": {
+   "class": "MedicalOliveHelmetCM8MArmorItem",
+   "kind": "armor",
+   "slot": "helmet",
+   "material": "IRON3",
+   "armor": 4,
+   "toughness": 0.1,
+   "knockback_resistance": 0.1,
+   "durability": 165
+  },
+  "marbledsarsenal:white_gp5_gas_mask": {
+   "class": "WhiteGP5ArmorItem",
+   "kind": "armor",
+   "slot": "helmet",
+   "material": "IRON1",
+   "armor": 2,
+   "toughness": 0.0,
+   "knockback_resistance": 0.0,
+   "durability": 165
+  },
+  "marbledsarsenal:black_gp5_gas_mask": {
+   "class": "BlackGP5ArmorItem",
+   "kind": "armor",
+   "slot": "helmet",
+   "material": "IRON1",
+   "armor": 2,
+   "toughness": 0.0,
+   "knockback_resistance": 0.0,
+   "durability": 165
+  },
+  "marbledsarsenal:combat_helmet": {
+   "class": "CombatHelmetArmorItem",
+   "kind": "armor",
+   "slot": "helmet",
+   "material": "IRON3",
+   "armor": 4,
+   "toughness": 0.1,
+   "knockback_resistance": 0.1,
+   "durability": 165
+  },
+  "marbledsarsenal:un_combat_helmet": {
+   "class": "UNCombatHelmetArmorItem",
+   "kind": "armor",
+   "slot": "helmet",
+   "material": "IRON3",
+   "armor": 4,
+   "toughness": 0.1,
+   "knockback_resistance": 0.1,
+   "durability": 165
+  },
+  "marbledsarsenal:olive_combat_helmet": {
+   "class": "OliveCombatHelmetArmorItem",
+   "kind": "armor",
+   "slot": "helmet",
+   "material": "IRON3",
+   "armor": 4,
+   "toughness": 0.1,
+   "knockback_resistance": 0.1,
+   "durability": 165
+  },
+  "marbledsarsenal:medical_combat_helmet": {
+   "class": "MedicalCombatHelmetArmorItem",
+   "kind": "armor",
+   "slot": "helmet",
+   "material": "IRON3",
+   "armor": 4,
+   "toughness": 0.1,
+   "knockback_resistance": 0.1,
+   "durability": 165
+  },
+  "marbledsarsenal:medical_un_combat_helmet": {
+   "class": "MedicalUNCombatHelmetArmorItem",
+   "kind": "armor",
+   "slot": "helmet",
+   "material": "IRON3",
+   "armor": 4,
+   "toughness": 0.1,
+   "knockback_resistance": 0.1,
+   "durability": 165
+  },
+  "marbledsarsenal:medical_olive_combat_helmet": {
+   "class": "MedicalOliveCombatHelmetArmorItem",
+   "kind": "armor",
+   "slot": "helmet",
+   "material": "IRON3",
+   "armor": 4,
+   "toughness": 0.1,
+   "knockback_resistance": 0.1,
+   "durability": 165
+  },
+  "marbledsarsenal:black_military_beret": {
+   "class": "BlackMilitaryBeretArmorItem",
+   "kind": "armor",
+   "slot": "helmet",
+   "material": "LEATHER3",
+   "armor": 3,
+   "toughness": 0.0,
+   "knockback_resistance": 0.0,
+   "durability": 77
+  },
+  "marbledsarsenal:red_military_beret": {
+   "class": "RedMilitaryBeretArmorItem",
+   "kind": "armor",
+   "slot": "helmet",
+   "material": "LEATHER3",
+   "armor": 3,
+   "toughness": 0.0,
+   "knockback_resistance": 0.0,
+   "durability": 77
+  },
+  "marbledsarsenal:un_military_beret": {
+   "class": "UNMilitaryBeretArmorItem",
+   "kind": "armor",
+   "slot": "helmet",
+   "material": "LEATHER3",
+   "armor": 3,
+   "toughness": 0.0,
+   "knockback_resistance": 0.0,
+   "durability": 77
+  },
+  "marbledsarsenal:black_plate_carrier_t1": {
+   "class": "BlackPlateCarrierArmorItem",
+   "kind": "armor",
+   "slot": "chestplate",
+   "material": "IRON3",
+   "armor": 8,
+   "toughness": 0.1,
+   "knockback_resistance": 0.1,
+   "durability": 240
+  },
+  "marbledsarsenal:black_plate_carrier_t2": {
+   "class": "BlackPlateCarrierArmorItem",
+   "kind": "armor",
+   "slot": "chestplate",
+   "material": "IRON4",
+   "armor": 8,
+   "toughness": 0.2,
+   "knockback_resistance": 0.1,
+   "durability": 240
+  },
+  "marbledsarsenal:black_plate_carrier_t3": {
+   "class": "BlackPlateCarrierArmorItem",
+   "kind": "armor",
+   "slot": "chestplate",
+   "material": "IRON5",
+   "armor": 9,
+   "toughness": 0.2,
+   "knockback_resistance": 0.1,
+   "durability": 240
+  },
+  "marbledsarsenal:olive_plate_carrier_t1": {
+   "class": "OlivePlateCarrierArmorItem",
+   "kind": "armor",
+   "slot": "chestplate",
+   "material": "IRON3",
+   "armor": 8,
+   "toughness": 0.1,
+   "knockback_resistance": 0.1,
+   "durability": 240
+  },
+  "marbledsarsenal:olive_plate_carrier_t2": {
+   "class": "OlivePlateCarrierArmorItem",
+   "kind": "armor",
+   "slot": "chestplate",
+   "material": "IRON4",
+   "armor": 8,
+   "toughness": 0.2,
+   "knockback_resistance": 0.1,
+   "durability": 240
+  },
+  "marbledsarsenal:olive_plate_carrier_t3": {
+   "class": "OlivePlateCarrierArmorItem",
+   "kind": "armor",
+   "slot": "chestplate",
+   "material": "IRON5",
+   "armor": 9,
+   "toughness": 0.2,
+   "knockback_resistance": 0.1,
+   "durability": 240
+  },
+  "marbledsarsenal:riot_armor_helmet": {
+   "class": "RiotArmorItem",
+   "kind": "armor",
+   "slot": "helmet",
+   "material": "DIAMOND4",
+   "armor": 6,
+   "toughness": 3.0,
+   "knockback_resistance": 0.2,
+   "durability": 363
+  },
+  "marbledsarsenal:riot_armor_chestplate": {
+   "class": "RiotArmorItem",
+   "kind": "armor",
+   "slot": "chestplate",
+   "material": "DIAMOND4",
+   "armor": 11,
+   "toughness": 3.0,
+   "knockback_resistance": 0.2,
+   "durability": 528
+  },
+  "marbledsarsenal:riot_armor_leggings": {
+   "class": "RiotArmorItem",
+   "kind": "armor",
+   "slot": "leggings",
+   "material": "DIAMOND4",
+   "armor": 9,
+   "toughness": 3.0,
+   "knockback_resistance": 0.2,
+   "durability": 495
+  },
+  "marbledsarsenal:riot_armor_boots": {
+   "class": "RiotArmorItem",
+   "kind": "armor",
+   "slot": "boots",
+   "material": "DIAMOND4",
+   "armor": 6,
+   "toughness": 3.0,
+   "knockback_resistance": 0.2,
+   "durability": 429
+  },
+  "marbledsarsenal:winter_military_armor_helmet": {
+   "class": "WinterMilitaryArmorItem",
+   "kind": "armor",
+   "slot": "helmet",
+   "material": "DIAMOND5",
+   "armor": 7,
+   "toughness": 3.0,
+   "knockback_resistance": 0.3,
+   "durability": 363
+  },
+  "marbledsarsenal:winter_military_armor_chestplate": {
+   "class": "WinterMilitaryArmorItem",
+   "kind": "armor",
+   "slot": "chestplate",
+   "material": "DIAMOND5",
+   "armor": 11,
+   "toughness": 3.0,
+   "knockback_resistance": 0.3,
+   "durability": 528
+  },
+  "marbledsarsenal:winter_military_armor_leggings": {
+   "class": "WinterMilitaryArmorItem",
+   "kind": "armor",
+   "slot": "leggings",
+   "material": "DIAMOND5",
+   "armor": 9,
+   "toughness": 3.0,
+   "knockback_resistance": 0.3,
+   "durability": 495
+  },
+  "marbledsarsenal:winter_military_armor_boots": {
+   "class": "WinterMilitaryArmorItem",
+   "kind": "armor",
+   "slot": "boots",
+   "material": "DIAMOND5",
+   "armor": 7,
+   "toughness": 3.0,
+   "knockback_resistance": 0.3,
+   "durability": 429
+  },
+  "marbledsarsenal:desert_military_armor_helmet": {
+   "class": "DesertMilitaryArmorItem",
+   "kind": "armor",
+   "slot": "helmet",
+   "material": "DIAMOND5",
+   "armor": 7,
+   "toughness": 3.0,
+   "knockback_resistance": 0.3,
+   "durability": 363
+  },
+  "marbledsarsenal:desert_military_armor_chestplate": {
+   "class": "DesertMilitaryArmorItem",
+   "kind": "armor",
+   "slot": "chestplate",
+   "material": "DIAMOND5",
+   "armor": 11,
+   "toughness": 3.0,
+   "knockback_resistance": 0.3,
+   "durability": 528
+  },
+  "marbledsarsenal:desert_military_armor_leggings": {
+   "class": "DesertMilitaryArmorItem",
+   "kind": "armor",
+   "slot": "leggings",
+   "material": "DIAMOND5",
+   "armor": 9,
+   "toughness": 3.0,
+   "knockback_resistance": 0.3,
+   "durability": 495
+  },
+  "marbledsarsenal:desert_military_armor_boots": {
+   "class": "DesertMilitaryArmorItem",
+   "kind": "armor",
+   "slot": "boots",
+   "material": "DIAMOND5",
+   "armor": 7,
+   "toughness": 3.0,
+   "knockback_resistance": 0.3,
+   "durability": 429
+  },
+  "marbledsarsenal:swat_armor_helmet": {
+   "class": "SwatArmorItem",
+   "kind": "armor",
+   "slot": "helmet",
+   "material": "DIAMOND4",
+   "armor": 6,
+   "toughness": 3.0,
+   "knockback_resistance": 0.2,
+   "durability": 363
+  },
+  "marbledsarsenal:swat_armor_chestplate": {
+   "class": "SwatArmorItem",
+   "kind": "armor",
+   "slot": "chestplate",
+   "material": "DIAMOND4",
+   "armor": 11,
+   "toughness": 3.0,
+   "knockback_resistance": 0.2,
+   "durability": 528
+  },
+  "marbledsarsenal:swat_armor_leggings": {
+   "class": "SwatArmorItem",
+   "kind": "armor",
+   "slot": "leggings",
+   "material": "DIAMOND4",
+   "armor": 9,
+   "toughness": 3.0,
+   "knockback_resistance": 0.2,
+   "durability": 495
+  },
+  "marbledsarsenal:swat_armor_boots": {
+   "class": "SwatArmorItem",
+   "kind": "armor",
+   "slot": "boots",
+   "material": "DIAMOND4",
+   "armor": 6,
+   "toughness": 3.0,
+   "knockback_resistance": 0.2,
+   "durability": 429
+  },
+  "marbledsarsenal:hazmat_armor_helmet": {
+   "class": "HazmatArmorItem",
+   "kind": "armor",
+   "slot": "helmet",
+   "material": "LEATHER4",
+   "armor": 4,
+   "toughness": 0.0,
+   "knockback_resistance": 0.1,
+   "durability": 77
+  },
+  "marbledsarsenal:hazmat_armor_chestplate": {
+   "class": "HazmatArmorItem",
+   "kind": "armor",
+   "slot": "chestplate",
+   "material": "LEATHER4",
+   "armor": 6,
+   "toughness": 0.0,
+   "knockback_resistance": 0.1,
+   "durability": 112
+  },
+  "marbledsarsenal:hazmat_armor_leggings": {
+   "class": "HazmatArmorItem",
+   "kind": "armor",
+   "slot": "leggings",
+   "material": "LEATHER4",
+   "armor": 5,
+   "toughness": 0.0,
+   "knockback_resistance": 0.1,
+   "durability": 105
+  },
+  "marbledsarsenal:hazmat_armor_boots": {
+   "class": "HazmatArmorItem",
+   "kind": "armor",
+   "slot": "boots",
+   "material": "LEATHER4",
+   "armor": 4,
+   "toughness": 0.0,
+   "knockback_resistance": 0.1,
+   "durability": 91
+  },
+  "marbledsarsenal:olive_juggernaut_armor_helmet": {
+   "class": "OliveJuggernautArmorItem",
+   "kind": "armor",
+   "slot": "helmet",
+   "material": "NETHERITE4",
+   "armor": 6,
+   "toughness": 4.0,
+   "knockback_resistance": 0.3,
+   "durability": 407
+  },
+  "marbledsarsenal:olive_juggernaut_armor_chestplate": {
+   "class": "OliveJuggernautArmorItem",
+   "kind": "armor",
+   "slot": "chestplate",
+   "material": "NETHERITE4",
+   "armor": 10,
+   "toughness": 4.0,
+   "knockback_resistance": 0.3,
+   "durability": 592
+  },
+  "marbledsarsenal:olive_juggernaut_armor_leggings": {
+   "class": "OliveJuggernautArmorItem",
+   "kind": "armor",
+   "slot": "leggings",
+   "material": "NETHERITE4",
+   "armor": 9,
+   "toughness": 4.0,
+   "knockback_resistance": 0.3,
+   "durability": 555
+  },
+  "marbledsarsenal:olive_juggernaut_armor_boots": {
+   "class": "OliveJuggernautArmorItem",
+   "kind": "armor",
+   "slot": "boots",
+   "material": "NETHERITE4",
+   "armor": 6,
+   "toughness": 4.0,
+   "knockback_resistance": 0.3,
+   "durability": 481
+  },
+  "marbledsarsenal:black_juggernaut_armor_helmet": {
+   "class": "BlackJuggernautArmorItem",
+   "kind": "armor",
+   "slot": "helmet",
+   "material": "NETHERITE4",
+   "armor": 6,
+   "toughness": 4.0,
+   "knockback_resistance": 0.3,
+   "durability": 407
+  },
+  "marbledsarsenal:black_juggernaut_armor_chestplate": {
+   "class": "BlackJuggernautArmorItem",
+   "kind": "armor",
+   "slot": "chestplate",
+   "material": "NETHERITE4",
+   "armor": 10,
+   "toughness": 4.0,
+   "knockback_resistance": 0.3,
+   "durability": 592
+  },
+  "marbledsarsenal:black_juggernaut_armor_leggings": {
+   "class": "BlackJuggernautArmorItem",
+   "kind": "armor",
+   "slot": "leggings",
+   "material": "NETHERITE4",
+   "armor": 9,
+   "toughness": 4.0,
+   "knockback_resistance": 0.3,
+   "durability": 555
+  },
+  "marbledsarsenal:black_juggernaut_armor_boots": {
+   "class": "BlackJuggernautArmorItem",
+   "kind": "armor",
+   "slot": "boots",
+   "material": "NETHERITE4",
+   "armor": 6,
+   "toughness": 4.0,
+   "knockback_resistance": 0.3,
+   "durability": 481
+  },
+  "marbledsarsenal:gas_mask_filter": {
+   "class": "Item",
+   "kind": "other"
+  },
+  "marbledsarsenal:armor_plate": {
+   "class": "Item",
+   "kind": "other"
+  }
+ }
+}
