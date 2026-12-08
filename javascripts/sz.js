@@ -105,6 +105,83 @@
     }
   }
 
+  // Mob pictures that cycle through resource-pack skins (data-cycle="url,url,..."). Each starts at a random
+  // skin so cards side by side don't change in step, and only images on screen advance.
+  var cycleTimer = null;
+  function bindCycles() {
+    var imgs = document.querySelectorAll("img[data-cycle]");
+    for (var i = 0; i < imgs.length; i++) {
+      var im = imgs[i];
+      if (im._cyc) continue;
+      im._cyc = { list: im.dataset.cycle.split(","), n: 0 };
+      im._cyc.n = Math.floor(Math.random() * im._cyc.list.length);
+      im.src = im._cyc.list[im._cyc.n];
+      new Image().src = im._cyc.list[(im._cyc.n + 1) % im._cyc.list.length];
+    }
+    if (cycleTimer) return;
+    cycleTimer = setInterval(function () {
+      var all = document.querySelectorAll("img[data-cycle]");
+      for (var j = 0; j < all.length; j++) {
+        var im = all[j], c = im._cyc;
+        if (!c) continue;
+        var r = im.getBoundingClientRect();
+        if (r.bottom < 0 || r.top > window.innerHeight) continue;
+        c.n = (c.n + 1) % c.list.length;
+        im.src = c.list[c.n];
+        new Image().src = c.list[(c.n + 1) % c.list.length];
+      }
+    }, 1500);
+  }
+
+  // Tissou's Zombie Pack browser: one <img> per mob, src swapped on demand, neighbours preloaded.
+  function bindZombieSkins() {
+    var gs = document.querySelectorAll(".zskins");
+    for (var i = 0; i < gs.length; i++) {
+      var g = gs[i];
+      if (g.dataset.bound) continue;
+      g.dataset.bound = "1";
+      (function (g) {
+        var tabs = g.querySelectorAll(".zs-tabs button");
+        var panes = g.querySelectorAll(".zs-pane");
+        var timer = null;
+        function stop() { if (timer) { clearInterval(timer); timer = null; } var b = g.querySelectorAll('[data-z="play"]'); for (var k = 0; k < b.length; k++) b[k].textContent = "Play"; }
+        for (var p = 0; p < panes.length; p++) (function (pane) {
+          var keys = pane.dataset.keys.split(","), base = pane.dataset.base, title = pane.dataset.title;
+          var img = pane.querySelector(".zs-stage img"), label = pane.querySelector(".zs-label");
+          var range = pane.querySelector('input[type="range"]'), playBtn = pane.querySelector('[data-z="play"]');
+          var n = 0;
+          function src(k) { return base + keys[(k + keys.length) % keys.length] + ".webp"; }
+          function show(k) {
+            n = (k + keys.length) % keys.length;
+            img.src = src(n);
+            var key = keys[n];
+            img.alt = title + (key === "main" ? " with the pack's main skin" : " with alternate skin " + key);
+            label.textContent = (key === "main" ? "Main skin" : title + " " + key) + " \u00b7 " + (n + 1).toLocaleString() + " of " + keys.length.toLocaleString();
+            range.value = n;
+            new Image().src = src(n + 1);
+          }
+          pane._show = function () { show(n); };
+          pane.querySelector('[data-z="prev"]').addEventListener("click", function () { stop(); show(n - 1); });
+          pane.querySelector('[data-z="next"]').addEventListener("click", function () { stop(); show(n + 1); });
+          pane.querySelector('[data-z="rand"]').addEventListener("click", function () { stop(); show(Math.floor(Math.random() * keys.length)); });
+          range.addEventListener("input", function () { stop(); show(parseInt(range.value, 10)); });
+          playBtn.addEventListener("click", function () {
+            if (timer) { stop(); return; }
+            playBtn.textContent = "Pause";
+            timer = setInterval(function () { if (!document.body.contains(g)) return stop(); show(n + 1); }, 1400);
+          });
+          show(0);
+        })(panes[p]);
+        for (var t = 0; t < tabs.length; t++) tabs[t].addEventListener("click", function () {
+          stop();
+          var mob = this.dataset.zmob;
+          for (var a = 0; a < tabs.length; a++) tabs[a].classList.toggle("on", tabs[a].dataset.zmob === mob);
+          for (var b = 0; b < panes.length; b++) panes[b].classList.toggle("on", panes[b].dataset.zmob === mob);
+        });
+      })(g);
+    }
+  }
+
   // A link to something inside a closed <details> (e.g. a recipe) opens it first.
   function openTarget() {
     var id = decodeURIComponent(location.hash.slice(1));
@@ -118,7 +195,7 @@
   }
   window.addEventListener("hashchange", openTarget);
 
-  function bindAll() { bindFilters(); bindSets(); bindSkins(); openTarget(); }
+  function bindAll() { bindFilters(); bindSets(); bindSkins(); bindZombieSkins(); bindCycles(); openTarget(); }
   if (window.document$ && typeof window.document$.subscribe === "function") {
     window.document$.subscribe(bindAll);
   } else {
