@@ -389,7 +389,7 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../exploration/" class="md-tabs__link">
+        <a href="../../world-generation/" class="md-tabs__link">
           
   
   
@@ -1470,6 +1470,14 @@
       
         
       
+        
+      
+        
+      
+        
+      
+        
+      
     
     
     
@@ -1531,14 +1539,126 @@
   
   
     <li class="md-nav__item">
-      <a href="../../marbleds-arsenal/armor/" class="md-nav__link">
+      <a href="../../marbleds-arsenal/steel/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Armor
+    Steel & Materials
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../marbleds-arsenal/suits/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Full Suits
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../marbleds-arsenal/plate-carriers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Plate Carriers
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../marbleds-arsenal/helmets/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Helmets & Gas Masks
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../marbleds-arsenal/sinister-armory/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sinister Armory
   
 
     
@@ -1800,6 +1920,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1852,6 +1976,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../../world-generation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    World Generation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../exploration/" class="md-nav__link">
         
   
@@ -1888,6 +2040,34 @@
     
   
     Hostile Mobs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mob-drops/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Mob Drops
   
 
     
@@ -2524,7 +2704,7 @@
 
 
 <h1 id="your-first-nights">Your First Nights<a class="headerlink" href="#your-first-nights" title="Permanent link">&para;</a></h1>
-<p>Sinister Zombies changes several vanilla rules. The numbers below are the mods' <strong>default</strong> settings; the server may tune them.</p>
+<p>Sinister Zombies changes several vanilla rules. The numbers below are the server's own settings.</p>
 <h2 id="what-is-different-from-vanilla">What is different from vanilla<a class="headerlink" href="#what-is-different-from-vanilla" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -2542,18 +2722,28 @@
 </tr>
 <tr>
 <td><strong>Zombie bites can infect you</strong></td>
-<td>An untreated infection kills you after four stages and leaves a zombie copy of you behind.</td>
+<td>An untreated <a class="sz-autolink" href="../../hordes-infection/infection/">infection</a> kills you after four stages and leaves a zombie copy of you behind.</td>
 <td><a href="../../hordes-infection/infection/">Infection</a></td>
 </tr>
 <tr>
-<td><strong>Horde nights</strong></td>
-<td>Every 10 in-game days of your playtime a horde hunts you from midnight to dawn, in waves.</td>
+<td><strong><a class="sz-autolink" href="../../hordes-infection/hordes/">Horde nights</a></strong></td>
+<td>Every 3 days of your playtime a horde hunts you from nightfall, in six growing waves.</td>
 <td><a href="../../hordes-infection/hordes/">Horde Nights</a></td>
 </tr>
 <tr>
 <td><strong>No sleeping through a horde</strong></td>
-<td>Beds are disabled during your horde event.</td>
-<td>The Hordes (<code>canSleepDuringHorde = false</code>)</td>
+<td>Beds don't work on a horde night, or during a <a class="sz-autolink" href="../../world-generation/#night-events">Blood Moon</a>.</td>
+<td><a href="../../hordes-infection/hordes/">Horde Nights</a>, <a href="../../world-generation/#night-events">Night events</a></td>
+</tr>
+<tr>
+<td><strong>Mobs get stronger every day</strong></td>
+<td>Health and damage rise every day the world has existed, and some mobs break glass and doors or raid chests.</td>
+<td><a href="../../hostile-mobs/#smarter-mobs">Smarter mobs</a></td>
+</tr>
+<tr>
+<td><strong>Gunfire attracts mobs</strong></td>
+<td>Every shot angers hostile mobs within 32 blocks.</td>
+<td><a href="../../tacz/">TaCZ</a></td>
 </tr>
 <tr>
 <td><strong>Zombie horses are hostile</strong></td>
@@ -2561,12 +2751,7 @@
 <td>The Hordes (<code>aggressiveZombieHorses = true</code>)</td>
 </tr>
 <tr>
-<td><strong>Zombie villagers cannot be cured</strong></td>
-<td>Infected villagers are lost for good.</td>
-<td>The Hordes (<code>zombieVillagersCanBeCured = false</code>)</td>
-</tr>
-<tr>
-<td><strong>Hollows hunt Bankai users</strong></td>
+<td><strong><a class="sz-autolink" href="../../bankaimc/hollows/">Hollows</a> hunt <a class="sz-autolink" href="../../bankaimc/">Bankai</a> users</strong></td>
 <td>Once you unlock a Bankai, huge Hollow bosses can spawn near you at night.</td>
 <td><a href="../../bankaimc/hollows/">Hollows</a></td>
 </tr>
@@ -2575,11 +2760,11 @@
 <h2 id="a-safe-first-week">A safe first week<a class="headerlink" href="#a-safe-first-week" title="Permanent link">&para;</a></h2>
 <ol>
 <li><strong>Get off the street before the first night.</strong> Wood, a crafting table and a door are still the fastest shelter. Zombies won't burn at sunrise, so wall in your base rather than waiting them out.</li>
-<li><strong>Wear armour early.</strong> Every vanilla armour piece also raises your infection resistance. With no armour a zombie hit has a 56% chance to infect you; full iron lowers that to about 47%, full netherite to about 36%. See the <a href="../../hordes-infection/infection/#armour-and-infection">table on the Infection page</a>.</li>
-<li><strong>Find gold.</strong> One golden apple cures an infection. Keep at least one on you at all times.</li>
-<li><strong>Pick up a sword or katana and keep it.</strong> Kills are counted on the weapon itself. After 500 kills with the same blade it may start to awaken. See <a href="../../bankaimc/">BankaiMC</a>.</li>
-<li><strong>Grow your first pet crop.</strong> Four snowballs and wheat seeds make Frostbloom Seeds, the first step to an Ice Lure and a penguin. See <a href="../../insane-pets/crops-and-lures/">Crops, Lures &amp; Toys</a>.</li>
-<li><strong>Mark day 10.</strong> By default the first horde comes after 10 days of play, at midnight. Have walls, light and a fallback room ready.</li>
+<li><strong>Wear armour early, and avoid getting hit.</strong> Armour stops damage but not infection: every zombie-type hit has a 10% chance to infect you, whatever you wear. See <a href="../../hordes-infection/infection/">Infection</a>.</li>
+<li><strong>Find gold.</strong> One <a class="sz-autolink" href="../../hordes-infection/infection/#curing-it">golden apple</a> cures an infection. Keep at least one on you at all times.</li>
+<li><strong>Pick up a sword or <a class="sz-autolink" href="../../bankaimc/blades/#blade-patterns">katana</a> and keep it.</strong> Kills are counted on the weapon itself. After 500 kills with the same blade it may start to awaken. See <a href="../../bankaimc/">BankaiMC</a>.</li>
+<li><strong>Grow your first <a class="sz-autolink" href="../../insane-pets/crops-and-lures/">pet crop</a>.</strong> Four snowballs and wheat seeds make Frostbloom Seeds, the first step to an Ice Lure and a penguin. See <a href="../../insane-pets/crops-and-lures/">Crops, Lures &amp; Toys</a>.</li>
+<li><strong>Be ready by day 3.</strong> Your first horde comes at nightfall on day 3 of your playtime, then every 3 days after. Have walls, light and a fallback room ready.</li>
 </ol>
 <div class="mc-recipes-wrap"><div class="mc-recipes "><div class="mc-recipe" id="recipe-petmod-frostbloom_seeds" data-search="frostbloom seeds wheat seeds snowball snowball snowball snowball frostbloom seeds"><div class="mc-recipe-head"><span class="mc-recipe-name">Frostbloom Seeds</span><span class="mc-recipe-kind">Shapeless crafting</span></div><div class="mc-gui mc-gui-crafting"><span class="mc-slot mc-slot-abs mc-in" style="left:12px;top:12px" title="Wheat Seeds"><img class="mc-icon" src="../../assets/icons/minecraft/wheat_seeds.png" width="32" height="32" alt="Wheat Seeds" loading="lazy" decoding="async"></span><span class="mc-slot mc-slot-abs mc-in" style="left:48px;top:12px" title="Snowball"><img class="mc-icon" src="../../assets/icons/minecraft/snowball.png" width="32" height="32" alt="Snowball" loading="lazy" decoding="async"></span><span class="mc-slot mc-slot-abs mc-in" style="left:84px;top:12px" title="Snowball"><img class="mc-icon" src="../../assets/icons/minecraft/snowball.png" width="32" height="32" alt="Snowball" loading="lazy" decoding="async"></span><span class="mc-slot mc-slot-abs mc-in" style="left:12px;top:48px" title="Snowball"><img class="mc-icon" src="../../assets/icons/minecraft/snowball.png" width="32" height="32" alt="Snowball" loading="lazy" decoding="async"></span><span class="mc-slot mc-slot-abs mc-in" style="left:48px;top:48px" title="Snowball"><img class="mc-icon" src="../../assets/icons/minecraft/snowball.png" width="32" height="32" alt="Snowball" loading="lazy" decoding="async"></span><a class="mc-slot mc-slot-abs mc-out" style="left:200px;top:48px" href="../../items-and-blocks/insane-pets/#petmod-frostbloom_seeds" title="Frostbloom Seeds"><img class="mc-icon" src="../../assets/icons/petmod/frostbloom_seeds.png" width="32" height="32" alt="Frostbloom Seeds" loading="lazy" decoding="async"></a><span class="mc-shapeless" title="Shapeless: ingredients can go in any slot">⇄</span></div><div class="mc-recipe-src" title="Recipe file inside the mod JAR">petmod:frostbloom_seeds</div></div><div class="mc-recipe" id="recipe-petmod-ice_lure" data-search="ice lure frostbloom snow block frostbloom snow block raw cod cooked cod raw salmon snow block frostbloom snow block frostbloom ice lure"><div class="mc-recipe-head"><span class="mc-recipe-name">Ice Lure</span><span class="mc-recipe-kind">Crafting</span></div><div class="mc-gui mc-gui-crafting"><a class="mc-slot mc-slot-abs mc-in" style="left:12px;top:12px" href="../../items-and-blocks/insane-pets/#petmod-frostbloom" title="Frostbloom"><img class="mc-icon" src="../../assets/icons/petmod/frostbloom.png" width="32" height="32" alt="Frostbloom" loading="lazy" decoding="async"></a><span class="mc-slot mc-slot-abs mc-in" style="left:48px;top:12px" title="Snow Block"><img class="mc-icon" src="../../assets/icons/minecraft/snow_block.png" width="32" height="32" alt="Snow Block" loading="lazy" decoding="async"></span><a class="mc-slot mc-slot-abs mc-in" style="left:84px;top:12px" href="../../items-and-blocks/insane-pets/#petmod-frostbloom" title="Frostbloom"><img class="mc-icon" src="../../assets/icons/petmod/frostbloom.png" width="32" height="32" alt="Frostbloom" loading="lazy" decoding="async"></a><span class="mc-slot mc-slot-abs mc-in" style="left:12px;top:48px" title="Snow Block"><img class="mc-icon" src="../../assets/icons/minecraft/snow_block.png" width="32" height="32" alt="Snow Block" loading="lazy" decoding="async"></span><span class="mc-slot mc-slot-abs mc-in mc-multi" style="left:48px;top:48px" title="Any #minecraft:fishes: Raw Cod / Cooked Cod / Raw Salmon / Cooked Salmon / Pufferfish / Tropical Fish …"><span class="mc-cycle"><img class="mc-icon" src="../../assets/icons/minecraft/cod.png" width="32" height="32" alt="Raw Cod" loading="lazy" decoding="async"><img class="mc-icon" src="../../assets/icons/minecraft/cooked_cod.png" width="32" height="32" alt="Cooked Cod" loading="lazy" decoding="async"><img class="mc-icon" src="../../assets/icons/minecraft/salmon.png" width="32" height="32" alt="Raw Salmon" loading="lazy" decoding="async"><img class="mc-icon" src="../../assets/icons/minecraft/cooked_salmon.png" width="32" height="32" alt="Cooked Salmon" loading="lazy" decoding="async"><img class="mc-icon" src="../../assets/icons/minecraft/pufferfish.png" width="32" height="32" alt="Pufferfish" loading="lazy" decoding="async"><img class="mc-icon" src="../../assets/icons/minecraft/tropical_fish.png" width="32" height="32" alt="Tropical Fish" loading="lazy" decoding="async"><img class="mc-icon" src="../../assets/icons/alexsmobs/blobfish.png" width="32" height="32" alt="Blobfish" loading="lazy" decoding="async"><img class="mc-icon" src="../../assets/icons/alexsmobs/flying_fish.png" width="32" height="32" alt="Flying Fish" loading="lazy" decoding="async"><img class="mc-icon" src="../../assets/icons/alexsmobs/raw_catfish.png" width="32" height="32" alt="Raw Catfish" loading="lazy" decoding="async"><img class="mc-icon" src="../../assets/icons/alexsmobs/cooked_catfish.png" width="32" height="32" alt="Cooked Catfish" loading="lazy" decoding="async"></span></span><span class="mc-slot mc-slot-abs mc-in" style="left:84px;top:48px" title="Snow Block"><img class="mc-icon" src="../../assets/icons/minecraft/snow_block.png" width="32" height="32" alt="Snow Block" loading="lazy" decoding="async"></span><a class="mc-slot mc-slot-abs mc-in" style="left:12px;top:84px" href="../../items-and-blocks/insane-pets/#petmod-frostbloom" title="Frostbloom"><img class="mc-icon" src="../../assets/icons/petmod/frostbloom.png" width="32" height="32" alt="Frostbloom" loading="lazy" decoding="async"></a><span class="mc-slot mc-slot-abs mc-in" style="left:48px;top:84px" title="Snow Block"><img class="mc-icon" src="../../assets/icons/minecraft/snow_block.png" width="32" height="32" alt="Snow Block" loading="lazy" decoding="async"></span><a class="mc-slot mc-slot-abs mc-in" style="left:84px;top:84px" href="../../items-and-blocks/insane-pets/#petmod-frostbloom" title="Frostbloom"><img class="mc-icon" src="../../assets/icons/petmod/frostbloom.png" width="32" height="32" alt="Frostbloom" loading="lazy" decoding="async"></a><a class="mc-slot mc-slot-abs mc-out" style="left:200px;top:48px" href="../../items-and-blocks/insane-pets/#petmod-ice_lure" title="Ice Lure"><img class="mc-icon" src="../../assets/icons/petmod/ice_lure.png" width="32" height="32" alt="Ice Lure" loading="lazy" decoding="async"></a></div><div class="mc-recipe-src" title="Recipe file inside the mod JAR">petmod:ice_lure</div></div></div></div>
 

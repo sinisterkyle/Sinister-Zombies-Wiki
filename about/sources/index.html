@@ -387,7 +387,7 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../exploration/" class="md-tabs__link">
+        <a href="../../world-generation/" class="md-tabs__link">
           
   
   
@@ -1385,6 +1385,14 @@
       
         
       
+        
+      
+        
+      
+        
+      
+        
+      
     
     
     
@@ -1446,14 +1454,126 @@
   
   
     <li class="md-nav__item">
-      <a href="../../marbleds-arsenal/armor/" class="md-nav__link">
+      <a href="../../marbleds-arsenal/steel/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Armor
+    Steel & Materials
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../marbleds-arsenal/suits/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Full Suits
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../marbleds-arsenal/plate-carriers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Plate Carriers
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../marbleds-arsenal/helmets/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Helmets & Gas Masks
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../marbleds-arsenal/sinister-armory/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sinister Armory
   
 
     
@@ -1715,6 +1835,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1767,6 +1891,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../../world-generation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    World Generation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../exploration/" class="md-nav__link">
         
   
@@ -1803,6 +1955,34 @@
     
   
     Hostile Mobs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mob-drops/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Mob Drops
   
 
     
@@ -2650,8 +2830,8 @@
 </tr>
 <tr>
 <td>The Hordes</td>
-<td>1.20.1-1.6.3</td>
-<td>Modrinth (latest 1.20.1 Forge build)</td>
+<td>1.20.1-1.4.0</td>
+<td>The pack's own copy (pack instance supplied by the pack team)</td>
 </tr>
 <tr>
 <td>Atlas Lib</td>
@@ -2664,7 +2844,7 @@
 <td>JAR supplied by the pack team</td>
 </tr>
 <tr>
-<td>Serene Seasons</td>
+<td><a class="sz-autolink" href="../../serene-seasons/">Serene Seasons</a></td>
 <td>9.0.0.46</td>
 <td>JAR supplied by the pack team</td>
 </tr>
@@ -2679,6 +2859,11 @@
 <td>JARs supplied by the pack team; rendered with GeckoLib 4.8.6</td>
 </tr>
 <tr>
+<td>Sinister Armory</td>
+<td>1.0.0</td>
+<td>JAR supplied by the pack team</td>
+</tr>
+<tr>
 <td>Tissou's Mutants Addon Pack</td>
 <td>1.3</td>
 <td>ZIP supplied by the pack team; rendered with Mutant Monsters 8.0.8</td>
@@ -2688,16 +2873,16 @@
 <h2 id="item-and-block-icons">Item and block icons<a class="headerlink" href="#item-and-block-icons" title="Permanent link">&para;</a></h2>
 <p>Icons were rendered by <strong>Minecraft itself</strong>: the 1.20.1 Forge client was started with the mods above plus the Icon Exporter mod, and <code>/iconexporter export 128</code> saved every item in the creative menu as a 128 × 128 transparent PNG using the game's own item renderer. Blocks therefore appear exactly as they do in your inventory or in JEI: 3D, with the game's lighting and model rotation. The wiki uses those renders scaled to 64 × 64.</p>
 <p>TaCZ guns, ammo and attachments are each one item told apart by NBT data; Icon Exporter renders one icon per variant, and the wiki matches them up by their <code>GunId</code>, <code>AmmoId</code> and <code>AttachmentId</code>. Guns are shown with the attachments they come with.</p>
-<p>Icon Exporter only covers items in the creative menu, so the 38 items Create hides from it (dyed seats and valve handles, contraption items and sequenced-assembly intermediates) were given to a player in the same client and exported from the inventory with the <a href="https://modrinth.com/mod/item-icon-exporter">Item Icon Exporter</a> mod at the same size and camera angle. Rendering one visible item both ways gave the same image. Marbled's Arsenal and Marbled's API items were all exported this way. Twenty TaCZ items missing from the creative menu (the SCAR-H, SCAR-L and MCX Spear LT, and 17 attachments, mostly the factory parts that come fitted to guns) were exported the same way; those three guns are shown without attachments.</p>
+<p>Icon Exporter only covers items in the creative menu, so the 38 items Create hides from it (dyed seats and valve handles, contraption items and sequenced-assembly intermediates) were given to a player in the same client and exported from the inventory with the <a href="https://modrinth.com/mod/item-icon-exporter">Item Icon Exporter</a> mod at the same size and camera angle. Rendering one visible item both ways gave the same image. Marbled's Arsenal, Marbled's API and Sinister Armory items were all exported this way. Twenty TaCZ items missing from the creative menu (the SCAR-H, SCAR-L and <a class="sz-autolink" href="../../tacz/weapons/#recipe-tacz-gun-mcx_spear_lt">MCX Spear LT</a>, and 17 attachments, mostly the factory parts that come fitted to guns) were exported the same way; those three guns are shown without attachments.</p>
 <h2 id="mob-images">Mob images<a class="headerlink" href="#mob-images" title="Permanent link">&para;</a></h2>
-<p>Mobs were photographed in the same game client: each one was summoned with its AI switched off in an empty, evenly lit room, screenshotted, and cut out against a screenshot of the empty room taken from the same spot. Pets were summoned without hats. The Mutant Zombie was photographed twice, with Tissou's Mutants Addon Pack off and then on.</p>
+<p>Mobs were photographed in the same game client: each one was summoned with its AI switched off in an empty, evenly lit room, screenshotted, and cut out against a screenshot of the empty room taken from the same spot. Pets were summoned without hats. The <a class="sz-autolink" href="../../hostile-mobs/#mutants">Mutant Zombie</a> was photographed with Tissou's Mutants Addon Pack off, on, and once for each of the pack's 29 alternate skins (each loaded through a small test resource pack followed by a resource reload).</p>
 <h2 id="recipes">Recipes<a class="headerlink" href="#recipes" title="Permanent link">&para;</a></h2>
 <p>Recipes are read from the <code>data/&lt;mod&gt;/recipes/</code> JSON files inside each JAR, including Create's processing recipes. Tag ingredients (such as <code>#minecraft:planks</code>) are resolved with the item tags from vanilla, Forge and the mods. Recipes that only switch on when another mod is installed (Create has many) are left out unless that mod is part of this documentation. Each panel shows the recipe id it came from. TaCZ workbench recipes (<code>tacz:gun_smith_table_crafting</code>) come from the default gun pack's <code>data/tacz/recipes/</code> files; their material counts are shown on the slots. Gun stats come from the gun pack's <code>data/tacz/data/guns/</code> files (TaCZ's JSON with comments).</p>
 <h2 id="mechanics-and-numbers">Mechanics and numbers<a class="headerlink" href="#mechanics-and-numbers" title="Permanent link">&para;</a></h2>
 <ul>
-<li><strong>Config values</strong> come from the default config files each mod writes on first launch (<code>petmod-server.toml</code>, <code>bankaimc-common.toml</code>, <code>hordes-common.toml</code> and The Hordes' data files).</li>
-<li><strong>Behaviour that isn't in a data file</strong> (spirit abilities, Hollow attacks, pet taming, infection stages, Alex's Mobs taming chances, Serene Seasons crop fertility) was read from the mods' compiled code.</li>
-<li><strong>Marbled's Arsenal</strong> armour and weapon stats come from its item registrations and Marbled's API armour materials (<code>tools/arsenal_stats.py</code> writes <code>data/arsenal.json</code>); armour durability is the material multiplier × vanilla's per-slot base. Better Combat movesets come from the mod's <code>weapon_attributes</code> files.</li>
+<li><strong>Config values</strong> come from the <strong>pack's own config folder</strong> where the pack ships one (<code>hordes-common.toml</code> and The Hordes' data files, In Control! rules, Improved Mobs, We Got <a class="sz-autolink" href="../../hostile-mobs/#runners-and-grounders">Runners</a>, Mutant Monsters, TaCZ, <a class="sz-autolink" href="../../world-generation/#lost-cities">Lost Cities</a>, Serene Seasons, the <a class="sz-autolink" href="../../getting-started/#what-you-start-with">starter kit</a>), and otherwise from the defaults each mod writes on first launch (for example <code>petmod-server.toml</code>, which lives in the world folder).</li>
+<li><strong>Behaviour that isn't in a data file</strong> (spirit abilities, <a class="sz-autolink" href="../../bankaimc/hollows/">Hollow</a> attacks, pet taming, <a class="sz-autolink" href="../../hordes-infection/infection/">infection</a> stages, Alex's Mobs taming chances, Serene Seasons crop fertility) was read from the mods' compiled code.</li>
+<li><strong>Marbled's Arsenal</strong> armour and weapon stats come from its item registrations and Marbled's API armour materials (<code>tools/arsenal_stats.py</code> writes <code>data/arsenal.json</code>); armour durability is the material multiplier × vanilla's per-slot base. Better Combat movesets come from the mod's <code>weapon_attributes</code> files. Sinister Armory stats come from its <code>ArmorTier</code> and <code>ArmorSet</code> classes.</li>
 <li><strong>Serene Seasons</strong> values come from its default <code>seasons.toml</code>, <code>fertility.toml</code> and <code>sereneseasons-server.toml</code>.</li>
 <li>Names come from each mod's <code>en_us.json</code> language file.</li>
 </ul>
@@ -2711,28 +2896,20 @@
 </thead>
 <tbody>
 <tr>
-<td>The server's own config values</td>
-<td>The wiki uses <strong>mod defaults</strong>. If the server changed horde timing, infection chances, Bankai thresholds or pet settings, those pages need updating.</td>
-</tr>
-<tr>
-<td>The Hordes version in the current pack</td>
-<td>The wiki documents 1.20.1-1.6.3, the newest 1.20.1 build at the time of writing.</td>
-</tr>
-<tr>
-<td>The Lost Cities generation settings</td>
-<td>Not documented yet (see <a href="../../exploration/">Exploration</a>).</td>
+<td>World-specific config</td>
+<td>Settings stored in the server's world folder (<code>serverconfig/</code>, such as Insane Pets' server config and Serene Seasons' season length) weren't in the pack and use the mods' defaults.</td>
 </tr>
 <tr>
 <td>Other mods in the pack</td>
-<td>Improved Mobs, Better Combat, SecurityCraft, K-Turrets, Cadmus, SeasonTracker, SportsMC and others aren't documented yet. Some of them may change mobs, combat or recipes described here.</td>
+<td>Improved Mobs, Better Combat, SecurityCraft, K-Turrets, Cadmus, <a class="sz-autolink" href="../../serene-seasons/#the-calendar">SeasonTracker</a>, SportsMC and others aren't documented yet. Some of them may change mobs, combat or recipes described here.</td>
 </tr>
 <tr>
-<td>Lost Cities loot</td>
-<td>That guns appear in Lost Cities loot chests comes from the pack team. TaCZ's default pack only adds a pistol to the spawn bonus chest, so gun loot depends on the server's own loot setup and wasn't checked here.</td>
+<td>Lost Cities</td>
+<td>The server overworld uses the Lost Cities <strong>Default</strong> profile (confirmed by the pack team; the world folder itself wasn't available). Chest loot chances assume Lost Cities picks a chest's table by weight among the tables whose conditions match.</td>
 </tr>
 <tr>
 <td>Marbled's Arsenal riot shields</td>
-<td>The mod ships recipes for a Riot Shield, a Heavy Riot Shield and a Hardened Steel Sheet press recipe that point at items this version doesn't register. The game rejects them, so they aren't shown.</td>
+<td>The mod ships recipes for a Riot Shield, a Heavy Riot Shield and a <a class="sz-autolink" href="../../items-and-blocks/marbleds-arsenal/#marbledsapi-hardened_steel_sheet">Hardened Steel Sheet</a> press recipe that point at items this version doesn't register. The game rejects them, so they aren't shown.</td>
 </tr>
 <tr>
 <td>Extra TaCZ gun packs</td>
@@ -2740,7 +2917,7 @@
 </tr>
 <tr>
 <td>TZP alternative skins</td>
-<td>The 29 random Mutant Zombie skins need OptiFine or Entity Texture Features and weren't rendered.</td>
+<td>The 29 alternate Mutant Zombie skins were rendered one at a time by loading each into Mutant Monsters' texture slot. Whether OptiFine or Entity Texture Features actually pick them up from the pack's Minecraft-namespace path, and their glow layers, wasn't checked.</td>
 </tr>
 </tbody>
 </table>

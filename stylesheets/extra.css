@@ -284,3 +284,92 @@ a.mc-slot:hover { background-color: rgba(255,255,255,.45); }
   .md-typeset table.gear-table code { display: none; }
   .md-typeset table.gear-table td, .md-typeset table.gear-table th { padding: 6px 8px; }
 }
+
+/* Sinister Armory set gallery + dialog */
+.sa-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; margin: 1em 0; }
+.md-typeset .sa-card { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 10px 8px; cursor: pointer;
+  background: var(--sz-bg-2); border: 1px solid var(--sz-line); border-radius: 8px; color: #e6e6ea; font: inherit; text-align: center;
+  transition: border-color .15s, background .15s; }
+.md-typeset .sa-card:hover, .md-typeset .sa-card:focus-visible { border-color: var(--sz-red); background: #1c1c20; outline: none; }
+.sa-img { height: 170px; display: flex; align-items: flex-end; justify-content: center; }
+.sa-img img { max-height: 170px; width: auto; }
+.sa-name { font-weight: 700; font-size: .72rem; }
+.sa-meta { font-size: .6rem; color: var(--sz-text-dim); display: flex; align-items: center; gap: 4px; justify-content: center; flex-wrap: wrap; }
+.sa-meta img { width: 20px; height: 20px; }
+.sa-dialog { overflow: auto; overscroll-behavior: contain; max-width: min(980px, 94vw); width: 100%; max-height: 90vh; padding: 18px 18px 12px; background: var(--sz-bg-1, #141417);
+  color: #e6e6ea; border: 1px solid var(--sz-red); border-radius: 10px; }
+.sa-dialog::backdrop { background: rgba(0, 0, 0, .7); }
+.sa-close { position: sticky; top: 0; float: right; font-size: 1.4rem; line-height: 1; background: none; border: 0; color: #fff; cursor: pointer; }
+.sa-dialog-body h3 { margin-top: 0; }
+.sa-block-top { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+.sa-block-img { max-height: 220px; width: auto; }
+.sa-block-top .gear-table { flex: 1 1 380px; }
+.md-typeset details.sa-all { margin-top: 1em; }
+.sa-block { border-top: 1px solid var(--sz-line); padding-top: .6em; margin-top: .6em; }
+
+/* Mutant Zombie skin gallery */
+.skin-cycler { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.skin-cycler .skin-stage { position: relative; height: 340px; width: 100%; display: flex; justify-content: center; }
+.skin-cycler .skin-stage img { position: absolute; bottom: 0; max-height: 340px; width: auto; opacity: 0; transition: opacity .25s; }
+.skin-cycler .skin-stage img.on { opacity: 1; }
+.skin-cycler .skin-ctrl { display: flex; align-items: center; gap: 10px; font-size: .68rem; }
+.skin-cycler button { background: var(--sz-bg-2); border: 1px solid var(--sz-line); color: #e6e6ea; border-radius: 6px; padding: 4px 10px; cursor: pointer; font: inherit; }
+.skin-cycler button:hover { border-color: var(--sz-red); }
+.skin-thumbs { display: grid; grid-template-columns: repeat(auto-fill, minmax(70px, 1fr)); gap: 6px; width: 100%; margin-top: 6px; }
+.md-typeset .skin-thumbs button { padding: 4px; display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: .55rem; color: var(--sz-text-dim); }
+.skin-thumbs button.on { border-color: var(--sz-red); color: #fff; }
+.skin-thumbs img { height: 60px; width: auto; }
+.sa-strip { display: flex; gap: 8px; overflow-x: auto; padding: 6px 0; }
+.sa-strip a { flex: 0 0 auto; background: var(--sz-bg-2); border: 1px solid var(--sz-line); border-radius: 8px; padding: 6px; }
+.sa-strip a:hover { border-color: var(--sz-red); }
+.sa-strip img { height: 150px; width: auto; display: block; }
+
+/* Military Gear: one layout for every armour family */
+.setblock { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 18px; align-items: center; margin: .8em 0 .4em;
+  background: var(--sz-bg-2); border: 1px solid var(--sz-line); border-radius: 10px; padding: 12px 14px; }
+.setblock.no-img { grid-template-columns: minmax(0, 1fr); }
+.setblock-img { margin: 0; text-align: center; }
+.setblock-img img { max-height: 260px; width: auto; }
+.setblock-img figcaption { font-size: .6rem; color: var(--sz-text-dim); margin-top: 4px; }
+.md-typeset .setblock .gear-table { margin: 0; }
+.md-typeset details.setblock-recipes { margin: -.2em 0 1.8em; border: 0; background: none; box-shadow: none; padding: 0; font-size: inherit; }
+.md-typeset details.setblock-recipes > summary { background: transparent; border: 1px solid var(--sz-line); border-top: 0; border-radius: 0 0 10px 10px;
+  padding: .45em 2.2em .45em 1em; margin: 0; font-size: .66rem; font-weight: 600; color: #e6e6ea; cursor: pointer; }
+.md-typeset details.setblock-recipes > summary:hover { color: #fff; border-color: var(--sz-red); }
+.md-typeset details.setblock-recipes > summary::before { display: none; }
+.md-typeset details.setblock-recipes > summary::after { background-color: var(--sz-red); top: .5em; }
+.md-typeset details.setblock-recipes[open] > summary { border-radius: 0; }
+.md-typeset details.setblock-recipes > .mc-recipes-wrap { padding-top: .6em; }
+.setblock:has(+ details.setblock-recipes) { border-radius: 10px 10px 0 0; margin-bottom: 0; }
+.md-typeset table.gear-table.compact { display: table; width: 100%; }
+.md-typeset .gear-table.compact td.gear-name { white-space: normal; }
+.setblock-img { min-width: 0; }
+.setblock-img figcaption { overflow-wrap: anywhere; }
+.md-typeset .gear-table.compact th, .md-typeset .gear-table.compact td { padding: 5px 8px; }
+@media (max-width: 760px) { .setblock { grid-template-columns: 1fr; } .setblock-img img { max-height: 220px; }
+  .md-typeset table.gear-table.compact { display: block; overflow-x: auto; } }
+
+/* Military Gear hub */
+.hub-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 1em 0 1.4em; }
+.md-typeset a.hub-card { display: grid; grid-template-rows: 190px auto auto; background: var(--sz-bg-2); border: 1px solid var(--sz-line);
+  border-radius: 10px; padding: 12px; color: #e6e6ea; transition: border-color .15s, background .15s; }
+.md-typeset a.hub-card:hover { border-color: var(--sz-red); background: #1c1c20; color: #fff; }
+.hub-card .hub-pic { display: flex; align-items: flex-end; justify-content: center; gap: 4px; overflow: hidden; }
+.hub-card .hub-pic img { max-height: 185px; width: auto; }
+.hub-card .hub-pic img.hub-icon { height: 72px; width: 72px; align-self: center; image-rendering: pixelated; }
+.hub-card strong { font-size: .8rem; margin-top: 8px; }
+.hub-card span { font-size: .64rem; color: #b9b9c0; line-height: 1.45; }
+@media (max-width: 960px) { .hub-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .hub-grid { grid-template-columns: 1fr; } }
+.md-typeset img.tbl-mob { height: 44px; width: auto; vertical-align: middle; }
+/* starter kit + drop tables */
+.kit-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 8px; margin: .8em 0 1.2em; }
+.kit-slot { display: flex; align-items: center; gap: 10px; background: var(--sz-bg-2); border: 1px solid var(--sz-line); border-radius: 8px; padding: 8px 10px; }
+.kit-slot img { width: 40px; height: 40px; flex: none; image-rendering: pixelated; }
+.kit-slot span { display: flex; flex-direction: column; font-size: .68rem; line-height: 1.3; }
+.kit-slot small { color: var(--sz-text-dim); font-size: .6rem; }
+.md-typeset table.drops-table td { padding: 4px 10px; }
+.md-typeset table.drops-table .ammo-icon img { width: 32px; height: 32px; }
+/* links added automatically to item/topic mentions */
+.md-typeset a.sz-autolink { text-decoration: underline dotted; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.md-typeset a.sz-autolink:hover { text-decoration-style: solid; }

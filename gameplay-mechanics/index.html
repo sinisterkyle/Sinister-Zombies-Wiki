@@ -389,7 +389,7 @@
     
     
       <li class="md-tabs__item md-tabs__item--active">
-        <a href="../exploration/" class="md-tabs__link">
+        <a href="../world-generation/" class="md-tabs__link">
           
   
   
@@ -1385,6 +1385,14 @@
       
         
       
+        
+      
+        
+      
+        
+      
+        
+      
     
     
     
@@ -1446,14 +1454,126 @@
   
   
     <li class="md-nav__item">
-      <a href="../marbleds-arsenal/armor/" class="md-nav__link">
+      <a href="../marbleds-arsenal/steel/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Armor
+    Steel & Materials
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../marbleds-arsenal/suits/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Full Suits
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../marbleds-arsenal/plate-carriers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Plate Carriers
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../marbleds-arsenal/helmets/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Helmets & Gas Masks
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../marbleds-arsenal/sinister-armory/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sinister Armory
   
 
     
@@ -1717,6 +1837,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1772,6 +1896,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../world-generation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    World Generation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../exploration/" class="md-nav__link">
         
   
@@ -1808,6 +1960,34 @@
     
   
     Hostile Mobs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mob-drops/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Mob Drops
   
 
     
@@ -1931,6 +2111,28 @@
     <span class="md-ellipsis">
       
         Infection
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#mob-difficulty" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Mob difficulty
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#night-events" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Night events
       
     </span>
   </a>
@@ -2537,6 +2739,28 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#mob-difficulty" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Mob difficulty
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#night-events" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Night events
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#bankaimc" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2612,47 +2836,47 @@
 
 
 <h1 id="gameplay-mechanics">Gameplay Mechanics<a class="headerlink" href="#gameplay-mechanics" title="Permanent link">&para;</a></h1>
-<p>The numbers behind Sinister Zombies' systems in one place. These are the <strong>default</strong> values shipped with each mod's config; the server may tune them. Each section links to the full explanation.</p>
+<p>The numbers behind Sinister Zombies' systems in one place, from the pack's own configs where it changes them. Each section links to the full explanation.</p>
 <h2 id="hordes">Hordes<a class="headerlink" href="#hordes" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
 <tr>
 <th>Mechanic</th>
-<th>Value</th>
+<th>Sinister Zombies</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>Horde schedule</td>
-<td>Every <strong>10</strong> days of a player's own playtime (not on day 0)</td>
+<td>Every <strong>3</strong> days of a player's own playtime (day 3, 6, 9…)</td>
 </tr>
 <tr>
-<td>Start / end</td>
-<td><strong>Midnight</strong> (tick 18000) until sunrise (lasts 6000 ticks)</td>
+<td>Start / length</td>
+<td><strong>Nightfall</strong> (tick 13000), lasts <strong>5000 ticks</strong> (~4 min)</td>
 </tr>
 <tr>
 <td>Waves</td>
-<td>Every <strong>1000 ticks</strong> (~50 s) → 6 waves per night</td>
+<td>Every <strong>800 ticks</strong> (40 s) → 6 waves per horde</td>
 </tr>
 <tr>
 <td>Mobs per wave</td>
-<td><strong>25</strong>, ×<strong>1.05</strong> after every natural horde</td>
+<td><strong>30 × (1 + 0.5 × horde number)</strong>: 45, 60, 75…</td>
 </tr>
 <tr>
 <td>Max horde mobs alive</td>
-<td><strong>160</strong></td>
+<td><strong>350</strong></td>
 </tr>
 <tr>
 <td>Spawn distance</td>
 <td>~<strong>75</strong> blocks</td>
 </tr>
 <tr>
-<td>Several players close together</td>
-<td>Each horde scaled to <strong>80%</strong></td>
+<td>Other players within 25 blocks with their own horde</td>
+<td>Each wave ×<strong>0.8</strong> per player</td>
 </tr>
 <tr>
 <td>Sleeping</td>
-<td>Not possible on a horde night</td>
+<td>Not possible on a <a class="sz-autolink" href="../hordes-infection/hordes/">horde night</a></td>
 </tr>
 <tr>
 <td>Timer when nobody is online</td>
@@ -2666,25 +2890,17 @@
 <thead>
 <tr>
 <th>Mechanic</th>
-<th>Value</th>
+<th>Sinister Zombies</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Chance per hit</td>
-<td>Mob infectivity × (1 − resistance)</td>
+<td>Chance per hit (players)</td>
+<td><strong>10%</strong>, from any zombie-type mob; armour doesn't change it</td>
 </tr>
 <tr>
-<td>Infectivity</td>
-<td>Husk 80% · Zombie 75% · Drowned 70% · Zombified Piglin 70% · Zoglin 50%</td>
-</tr>
-<tr>
-<td>Player base resistance</td>
+<td>Chance per hit (villagers)</td>
 <td><strong>25%</strong></td>
-</tr>
-<tr>
-<td>Armour</td>
-<td>×1.05 (leather, chainmail) to ×1.20 (netherite) resistance per piece</td>
 </tr>
 <tr>
 <td>Stages</td>
@@ -2696,7 +2912,7 @@
 </tr>
 <tr>
 <td>Cures</td>
-<td>Golden Apple, Enchanted Golden Apple</td>
+<td><a class="sz-autolink" href="../hordes-infection/infection/#curing-it">Golden Apple</a>, Enchanted Golden Apple</td>
 </tr>
 <tr>
 <td>Immunity</td>
@@ -2704,11 +2920,83 @@
 </tr>
 <tr>
 <td>Repeat infections</td>
-<td>Each previous cure makes stages 5% shorter (resets on death)</td>
+<td>Each previous cure makes stages 5% shorter</td>
 </tr>
 </tbody>
 </table>
 <p>→ <a href="../hordes-infection/infection/">Infection</a></p>
+<h2 id="mob-difficulty">Mob difficulty<a class="headerlink" href="#mob-difficulty" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Mechanic</th>
+<th>Sinister Zombies</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Difficulty</td>
+<td>+1 per Minecraft day, server-wide, up to <strong>250</strong></td>
+</tr>
+<tr>
+<td>Health</td>
+<td>×(1 + 0.016 × difficulty), max ×5</td>
+</tr>
+<tr>
+<td>Damage</td>
+<td>×(1 + 0.008 × difficulty), max ×3</td>
+</tr>
+<tr>
+<td>Block breakers / thieves</td>
+<td>30% / 30% of mobs</td>
+</tr>
+<tr>
+<td><a class="sz-autolink" href="../hostile-mobs/#runners-and-grounders">Runners</a></td>
+<td>35% of zombies</td>
+</tr>
+<tr>
+<td>Mutant spawn weight</td>
+<td>5% of the normal mob's</td>
+</tr>
+<tr>
+<td>Monster XP</td>
+<td>×0.3</td>
+</tr>
+<tr>
+<td>Gunfire anger range</td>
+<td>32 blocks (hostile), 24 (neutral)</td>
+</tr>
+</tbody>
+</table>
+<p>→ <a href="../hostile-mobs/">Hostile Mobs</a>, <a href="../mob-drops/">Mob Drops</a></p>
+<h2 id="night-events">Night events<a class="headerlink" href="#night-events" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Moon</th>
+<th>Chance</th>
+<th>Effect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a class="sz-autolink" href="../world-generation/#night-events">Blood Moon</a></td>
+<td>10% (4+ nights apart)</td>
+<td>Monster spawns ×2.25, no sleeping</td>
+</tr>
+<tr>
+<td>Super Blood Moon</td>
+<td>5%, full moon</td>
+<td>Monster spawns ×4.5, no sleeping</td>
+</tr>
+<tr>
+<td>Harvest / Super Harvest Moon</td>
+<td>10% / 5%</td>
+<td>Crop drops ×2 / ×4</td>
+</tr>
+</tbody>
+</table>
+<p>→ <a href="../world-generation/#night-events">World Generation</a></p>
 <h2 id="bankaimc">BankaiMC<a class="headerlink" href="#bankaimc" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -2719,11 +3007,11 @@
 </thead>
 <tbody>
 <tr>
-<td>Shikai</td>
+<td><a class="sz-autolink" href="../bankaimc/">Shikai</a></td>
 <td>≥ <strong>500</strong> kills on the blade, then <strong>0.4%</strong> per kill; guaranteed at <strong>1,500</strong></td>
 </tr>
 <tr>
-<td>Bankai</td>
+<td><a class="sz-autolink" href="../bankaimc/">Bankai</a></td>
 <td>≥ <strong>3,000</strong> kills, then <strong>0.1%</strong> per kill; guaranteed at <strong>8,000</strong></td>
 </tr>
 <tr>
@@ -2743,7 +3031,7 @@
 <td>Ability cooldowns −20%</td>
 </tr>
 <tr>
-<td>Hollow spawns</td>
+<td><a class="sz-autolink" href="../bankaimc/hollows/">Hollow</a> spawns</td>
 <td>Night, surface, within 80 blocks of a Bankai user, one per 64 blocks</td>
 </tr>
 <tr>
@@ -2751,7 +3039,7 @@
 <td>300–450 · enrage below 50%</td>
 </tr>
 <tr>
-<td>Heilig Bogen drop</td>
+<td><a class="sz-autolink" href="../crafting-recipes/#recipe-bankaimc-heilig_bogen">Heilig Bogen</a> drop</td>
 <td>5% (+1% per Looting) from Hollows</td>
 </tr>
 </tbody>
@@ -2768,7 +3056,7 @@
 <tbody>
 <tr>
 <td>Pets out / carried</td>
-<td><strong>2</strong> / <strong>10</strong> (Pet Managers hold up to 100 each)</td>
+<td><strong>2</strong> / <strong>10</strong> (<a class="sz-autolink" href="../crafting-recipes/#recipe-petmod-pet_manager">Pet Managers</a> hold up to 100 each)</td>
 </tr>
 <tr>
 <td>Lure timing</td>
@@ -2812,7 +3100,7 @@
 </tr>
 <tr>
 <td>Hard crop growth</td>
-<td>Blazepepper 40% · Soulcap 17.5% · Hearthberry 45% · Gearbloom 30% of wheat speed</td>
+<td><a class="sz-autolink" href="../items-and-blocks/insane-pets/#petmod-blazepepper">Blazepepper</a> 40% · <a class="sz-autolink" href="../items-and-blocks/insane-pets/#petmod-soulcap">Soulcap</a> 17.5% · <a class="sz-autolink" href="../items-and-blocks/insane-pets/#petmod-hearthberry">Hearthberry</a> 45% · <a class="sz-autolink" href="../items-and-blocks/insane-pets/#petmod-gearbloom">Gearbloom</a> 30% of wheat speed</td>
 </tr>
 </tbody>
 </table>

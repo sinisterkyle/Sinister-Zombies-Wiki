@@ -389,7 +389,7 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../exploration/" class="md-tabs__link">
+        <a href="../../world-generation/" class="md-tabs__link">
           
   
   
@@ -1224,17 +1224,6 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#armour-and-infection" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Armour and infection
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#the-four-stages" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1492,6 +1481,14 @@
       
         
       
+        
+      
+        
+      
+        
+      
+        
+      
     
     
     
@@ -1553,14 +1550,126 @@
   
   
     <li class="md-nav__item">
-      <a href="../../marbleds-arsenal/armor/" class="md-nav__link">
+      <a href="../../marbleds-arsenal/steel/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Armor
+    Steel & Materials
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../marbleds-arsenal/suits/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Full Suits
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../marbleds-arsenal/plate-carriers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Plate Carriers
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../marbleds-arsenal/helmets/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Helmets & Gas Masks
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../marbleds-arsenal/sinister-armory/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sinister Armory
   
 
     
@@ -1822,6 +1931,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1874,6 +1987,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../../world-generation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    World Generation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../exploration/" class="md-nav__link">
         
   
@@ -1910,6 +2051,34 @@
     
   
     Hostile Mobs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mob-drops/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Mob Drops
   
 
     
@@ -2504,17 +2673,6 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#armour-and-infection" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Armour and infection
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#the-four-stages" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2570,85 +2728,9 @@
 <h1 id="infection">Infection<a class="headerlink" href="#infection" title="Permanent link">&para;</a></h1>
 <p>Hits from zombie-type mobs can give you the <strong>Infection</strong> status effect. Left alone, it gets worse in four stages and then kills you, and a <a href="../zombie-players/">zombie copy of you</a> rises where you died.</p>
 <h2 id="who-can-infect-you">Who can infect you<a class="headerlink" href="#who-can-infect-you" title="Permanent link">&para;</a></h2>
-<p>Every hit (that actually deals damage) from one of these mobs rolls for infection:</p>
-<table>
-<thead>
-<tr>
-<th>Mob</th>
-<th>Infectivity</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Husk, Player Husk</td>
-<td>80%</td>
-</tr>
-<tr>
-<td>Zombie, Zombie Villager, Player Zombie</td>
-<td>75%</td>
-</tr>
-<tr>
-<td>Drowned, Drowned Player, Zombie Horse, Zombified Piglin</td>
-<td>70%</td>
-</tr>
-<tr>
-<td>Zoglin</td>
-<td>50%</td>
-</tr>
-</tbody>
-</table>
-<p><strong>Chance to be infected = infectivity × (1 − your infection resistance).</strong> Players start with <strong>25% resistance</strong>, so an unarmoured player hit by a zombie has a 56% chance to be infected. You can't be infected again while you're already infected.</p>
-<h2 id="armour-and-infection">Armour and infection<a class="headerlink" href="#armour-and-infection" title="Permanent link">&para;</a></h2>
-<p>Each piece of vanilla armour you wear multiplies your infection resistance (leather and chainmail ×1.05 per piece, iron and gold ×1.10, diamond ×1.15, netherite ×1.20).</p>
-<table>
-<thead>
-<tr>
-<th>Full set</th>
-<th>Resistance</th>
-<th>Zombie hit</th>
-<th>Husk hit</th>
-<th>Drowned hit</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>None</td>
-<td>25.0%</td>
-<td>56%</td>
-<td>60%</td>
-<td>53%</td>
-</tr>
-<tr>
-<td>Leather or chainmail</td>
-<td>30.4%</td>
-<td>52%</td>
-<td>56%</td>
-<td>49%</td>
-</tr>
-<tr>
-<td>Iron or gold</td>
-<td>36.6%</td>
-<td>48%</td>
-<td>51%</td>
-<td>44%</td>
-</tr>
-<tr>
-<td>Diamond</td>
-<td>43.7%</td>
-<td>42%</td>
-<td>45%</td>
-<td>39%</td>
-</tr>
-<tr>
-<td>Netherite</td>
-<td>51.8%</td>
-<td>36%</td>
-<td>39%</td>
-<td>34%</td>
-</tr>
-</tbody>
-</table>
-<p>A Turtle Shell counts like a netherite piece (×1.20). Horse armour protects horses the same way.</p>
+<p>Every hit that deals damage from one of these mobs has a <strong>10% chance</strong> to infect you on the Sinister Zombies server:</p>
+<p>Zombies, zombie villagers, husks, drowned, zombie horses, zombified piglins, zoglins, and the <a href="../zombie-players/">player zombies</a> left by infected players. The chance is the same for every mob and <strong>armour doesn't change it</strong>; it only stops the damage. You can't be infected again while you're already infected.</p>
+<p>A 10% chance per hit adds up fast in a horde: after 7 hits you're more likely infected than not, and 20 hits make it about 88%.</p>
 <h2 id="the-four-stages">The four stages<a class="headerlink" href="#the-four-stages" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -2686,48 +2768,54 @@
 </tr>
 </tbody>
 </table>
-<p>So you have <strong>20 minutes</strong> from the first bite. Dying for <strong>any</strong> reason while infected also turns you into a zombie player.</p>
+<p>So you have <strong>20 minutes</strong> from the first bite. Dying for <strong>any</strong> reason while infected also turns you into a <a href="../zombie-players/">zombie player</a>.</p>
 <h2 id="curing-it">Curing it<a class="headerlink" href="#curing-it" title="Permanent link">&para;</a></h2>
 <div class="mc-catalog mc-catalog-small"><div class="mc-cat"><img class="mc-cat-icon" src="../../assets/icons/minecraft/golden_apple.png" width="48" height="48" alt="Golden Apple" loading="lazy" decoding="async"><div class="mc-cat-text"><span class="mc-cat-name">Golden Apple</span><code>minecraft:golden_apple</code></div></div><div class="mc-cat"><img class="mc-cat-icon" src="../../assets/icons/minecraft/enchanted_golden_apple.png" width="48" height="48" alt="Enchanted Golden Apple" loading="lazy" decoding="async"><div class="mc-cat-text"><span class="mc-cat-name">Enchanted Golden Apple</span><code>minecraft:enchanted_golden_apple</code></div></div></div>
 
 <ul>
 <li><strong>Eat a Golden Apple or an Enchanted Golden Apple</strong> to cure the infection immediately.</li>
 <li>An <strong>Enchanted Golden Apple</strong> also gives <strong>Infection Immunity for 150 seconds</strong>: no new infections while it lasts.</li>
-<li>Each time you're cured, your <em>next</em> infections run a little faster: every stage is 5% shorter per previous cure (×0.95 each time). This resets when you die.</li>
+<li>Each time you're cured, your <em>next</em> infections run a little faster: every stage is 5% shorter per previous cure (×0.95 each time).</li>
 </ul>
+<p>Need a lot of gold? See <a href="../">automating gold with Create</a>.</p>
 <div class="admonition tip">
 <p class="admonition-title">Cure your animals and villagers too</p>
 <p>Right-click an infected mob (not a player) with a cure to heal it.</p>
 </div>
 <h2 id="infected-animals-and-villagers">Infected animals and villagers<a class="headerlink" href="#infected-animals-and-villagers" title="Permanent link">&para;</a></h2>
-<p>Some mobs can be infected too. If they die while infected they come back as a zombie version:</p>
+<p>Zombie-type mobs can infect other mobs too. If an infected mob dies, it comes back as a zombie version. Zombies actively hunt these mobs to spread the infection.</p>
 <table>
 <thead>
 <tr>
 <th>Mob</th>
 <th>Becomes</th>
-<th>Natural resistance</th>
+<th>Chance per hit</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>Villager</td>
 <td>Zombie Villager</td>
-<td>15%</td>
+<td>25%</td>
 </tr>
 <tr>
 <td>Wandering Trader</td>
 <td>Zombie Wandering Trader</td>
-<td>15%</td>
+<td>75%</td>
 </tr>
 <tr>
 <td>Pillager</td>
 <td>Zombie Pillager</td>
-<td>15%</td>
+<td>75%</td>
 </tr>
 <tr>
-<td>Vindicator</td>
-<td>Zombie Vindicator</td>
+<td>Piglin</td>
+<td>Zombified Piglin</td>
+<td>75%</td>
+</tr>
+<tr>
+<td>Horse</td>
+<td>Zombie Horse</td>
 <td>65%</td>
 </tr>
 <tr>
@@ -2736,38 +2824,33 @@
 <td>50%</td>
 </tr>
 <tr>
-<td>Illusioner</td>
-<td>Zombie Illusioner</td>
-<td>60%</td>
-</tr>
-<tr>
-<td>Witch</td>
-<td>Zombie Witch</td>
-<td>70%</td>
-</tr>
-<tr>
-<td>Horse</td>
-<td>Zombie Horse</td>
+<td>Vindicator</td>
+<td>Zombie Vindicator</td>
 <td>35%</td>
-</tr>
-<tr>
-<td>Piglin</td>
-<td>Zombified Piglin</td>
-<td>15%</td>
 </tr>
 <tr>
 <td>Piglin Brute</td>
 <td>Zombified Piglin Brute</td>
-<td>65%</td>
+<td>35%</td>
+</tr>
+<tr>
+<td>Witch</td>
+<td>Zombie Witch</td>
+<td>25%</td>
 </tr>
 <tr>
 <td>Hoglin</td>
 <td>Zoglin</td>
-<td>85%</td>
+<td>15%</td>
+</tr>
+<tr>
+<td>Illusioner</td>
+<td>Zombie Illusioner</td>
+<td>15%</td>
 </tr>
 </tbody>
 </table>
-<p>Zombies actively target these mobs to spread the infection. Remember that <strong>zombie villagers can't be cured</strong> with the vanilla weakness-and-golden-apple method in this pack.</p>
+<p><strong>Zombie villagers can be cured</strong> the vanilla way on this server: throw a Splash Potion of Weakness at one, then feed it a Golden Apple.</p>
 
 
 
