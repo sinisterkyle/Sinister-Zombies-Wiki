@@ -388,3 +388,14 @@ a.mc-slot:hover { background-color: rgba(255,255,255,.45); }
 .zs-ctrl { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; justify-content: center; }
 .zs-label { min-width: 14em; text-align: center; font-size: .68rem; color: #e6e6ea; font-variant-numeric: tabular-nums; }
 .zs-pane input[type="range"] { width: min(520px, 100%); accent-color: var(--sz-red); }
+
+/* Live server status (home page) */
+.sz-status { display: inline-flex; align-items: center; gap: 8px; margin-top: 10px; padding: 5px 12px; background: var(--sz-bg-2); border: 1px solid var(--sz-line); border-radius: 999px; font-size: .72rem; }
+.sz-status.is-online { border-color: rgba(34, 197, 94, .45); }
+.sz-status .sz-dot { width: 9px; height: 9px; border-radius: 50%; background: #6b6b74; flex: 0 0 auto; }
+.sz-status.is-online .sz-dot { background: #22c55e; box-shadow: 0 0 0 0 rgba(34, 197, 94, .6); animation: sz-pulse 2s infinite; }
+.sz-status.is-offline .sz-dot { background: var(--sz-red); }
+.sz-status .sz-online { color: var(--sz-text-dim); }
+.sz-status.is-online .sz-online { color: #4ade80; }
+@keyframes sz-pulse { 0% { box-shadow: 0 0 0 0 rgba(34, 197, 94, .6); } 70% { box-shadow: 0 0 0 6px rgba(34, 197, 94, 0); } 100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); } }
+@media (prefers-reduced-motion: reduce) { .sz-status.is-online .sz-dot { animation: none; } }

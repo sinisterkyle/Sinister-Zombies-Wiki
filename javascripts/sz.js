@@ -133,6 +133,47 @@
     }, 1500);
   }
 
+  // Live server status on the home page. GitHub Pages can't talk to a Minecraft server itself, so this asks a
+  // public status API (mcstatus.io, falling back to mcsrvstat.us), both of which cache results for a minute or more.
+  var statusTimer = null;
+  function bindStatus() {
+    var el = document.querySelector(".sz-status[data-host]");
+    if (!el) { if (statusTimer) { clearInterval(statusTimer); statusTimer = null; } return; }
+    var host = el.dataset.host;
+    function set(state, text, title) {
+      var cur = document.querySelector(".sz-status[data-host]");
+      if (!cur) return;
+      cur.classList.remove("is-online", "is-offline", "is-unknown");
+      cur.classList.add(state);
+      cur.querySelector(".sz-online").textContent = text;
+      if (title) cur.title = title; else cur.removeAttribute("title");
+    }
+    function show(online, n, max, names) {
+      if (!online) return set("is-offline", "offline");
+      var t = n + (max ? " / " + max : "") + (n === 1 ? " player" : " players") + " online";
+      set("is-online", t, names && names.length ? "Online now: " + names.join(", ") : "");
+    }
+    function getJSON(url) {
+      return fetch(url, { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); });
+    }
+    function check() {
+      getJSON("https://api.mcstatus.io/v2/status/java/" + encodeURIComponent(host))
+        .then(function (d) {
+          var p = d.players || {};
+          show(d.online, p.online || 0, p.max, (p.list || []).map(function (x) { return x.name_clean || x.name_raw; }));
+        })
+        .catch(function () {
+          return getJSON("https://api.mcsrvstat.us/3/" + encodeURIComponent(host)).then(function (d) {
+            var p = d.players || {};
+            show(d.online, p.online || 0, p.max, (p.list || []).map(function (x) { return x.name; }));
+          });
+        })
+        .catch(function () { set("is-unknown", "status unavailable"); });
+    }
+    check();
+    if (!statusTimer) statusTimer = setInterval(check, 60000);
+  }
+
   // Tissou's Zombie Pack browser: one <img> per mob, src swapped on demand, neighbours preloaded.
   function bindZombieSkins() {
     var gs = document.querySelectorAll(".zskins");
@@ -195,7 +236,7 @@
   }
   window.addEventListener("hashchange", openTarget);
 
-  function bindAll() { bindFilters(); bindSets(); bindSkins(); bindZombieSkins(); bindCycles(); openTarget(); }
+  function bindAll() { bindFilters(); bindSets(); bindSkins(); bindZombieSkins(); bindCycles(); bindStatus(); openTarget(); }
   if (window.document$ && typeof window.document$.subscribe === "function") {
     window.document$.subscribe(bindAll);
   } else {
