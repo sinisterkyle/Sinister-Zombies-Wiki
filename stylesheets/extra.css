@@ -459,4 +459,4 @@ a.mc-slot:hover { background-color: rgba(255,255,255,.45); }
 .car-chain > div img { image-rendering: pixelated; }
 .car-chain > div small { color: var(--sz-text-dim); line-height: 1.3; }
 .car-chain > span { font-size: 1.1rem; color: var(--sz-red); }
-.sa-hub img.sa-hub-render { width: 44px; height: 32px; object-fit: contain; image-rendering: auto; }
+.sa-hub img.sa-hub-render { width: 40px; height: 34px; object-fit: contain; image-rendering: auto; }
