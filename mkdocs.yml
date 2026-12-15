@@ -60,10 +60,12 @@ extra_javascript:
 
 nav:
   - Home: index.md
+  - Vote: vote.md
   - Getting Started:
       - getting-started/index.md
       - Installation & Joining: getting-started/installation.md
       - Your First Nights: getting-started/first-nights.md
+      - Land Claims: getting-started/land-claims.md
   - Insane Pets:
       - insane-pets/index.md
       - Pet List: insane-pets/pet-list.md
@@ -80,6 +82,7 @@ nav:
       - hordes-infection/index.md
       - Horde Nights: hordes-infection/hordes.md
       - Infection: hordes-infection/infection.md
+      - Cure Inc. Vaccines: hordes-infection/cure-inc.md
       - Zombie Players: hordes-infection/zombie-players.md
   - TaCZ Guns:
       - tacz/index.md
@@ -88,8 +91,18 @@ nav:
       - Attachments: tacz/attachments.md
   - Military Gear:
       - marbleds-arsenal/index.md
-      - Armor: marbleds-arsenal/armor.md
+      - Steel & Materials: marbleds-arsenal/steel.md
+      - Full Suits: marbleds-arsenal/suits.md
+      - Plate Carriers: marbleds-arsenal/plate-carriers.md
+      - Helmets & Gas Masks: marbleds-arsenal/helmets.md
       - Melee Weapons: marbleds-arsenal/weapons.md
+      - Sinister Armory:
+          - marbleds-arsenal/sinister-armory/index.md
+          - Goggles & Gas Masks: marbleds-arsenal/sinister-headgear.md
+          - Shields: marbleds-arsenal/sinister-shields.md
+          - Drones: marbleds-arsenal/sinister-drones.md
+          - Tactical Backpacks: marbleds-arsenal/sinister-backpacks.md
+          - Healing: marbleds-arsenal/sinister-healing.md
   - Create:
       - create/index.md
       - Kinetics & Components: create/components.md
@@ -97,8 +110,13 @@ nav:
       - Crafting Recipes: create/crafting.md
       - Stonecutting: create/stonecutting.md
   - World:
+      - World Generation: world-generation.md
+      - Natural Chest Loot: world-loot.md
       - Exploration: exploration.md
       - Hostile Mobs: hostile-mobs.md
+      - Cars: cars.md
+      - Supply Drops: supply-drops.md
+      - Mob Drops: mob-drops.md
       - Serene Seasons: serene-seasons.md
       - Gameplay Mechanics: gameplay-mechanics.md
       - Resource Packs: resource-packs.md
@@ -107,6 +125,8 @@ nav:
       - Items & Blocks:
           - items-and-blocks/index.md
           - Insane Pets: items-and-blocks/insane-pets.md
+          - Cars: items-and-blocks/cars.md
+          - Supply Drops: items-and-blocks/supply-drops.md
           - BankaiMC: items-and-blocks/bankaimc.md
           - Create: items-and-blocks/create.md
           - TaCZ: items-and-blocks/tacz.md
@@ -120,3 +140,15 @@ copyright: "Sinister Zombies community wiki · Minecraft is © Mojang Studios. N
 
 extra:
   generator: false
+  # Home-page install button. When you upload a new pack version, paste its
+  # install link here (CurseForge > Files > the file > Install).
+  modpack:
+    page: https://www.curseforge.com/minecraft/modpacks/sinister-zombies
+    install: https://www.curseforge.com/minecraft/modpacks/sinister-zombies/install/10029860
+  social:
+    - icon: simple/curseforge
+      link: https://www.curseforge.com/minecraft/modpacks/sinister-zombies
+      name: Sinister Zombies on CurseForge
+    - icon: simple/discord
+      link: https://discord.gg/jsFAdMU7wf
+      name: Sinister Zombies Discord
