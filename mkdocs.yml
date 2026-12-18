@@ -144,7 +144,7 @@ extra:
   # install link here (CurseForge > Files > the file > Install).
   modpack:
     page: https://www.curseforge.com/minecraft/modpacks/sinister-zombies
-    install: https://www.curseforge.com/minecraft/modpacks/sinister-zombies/install/10029860
+    install: https://www.curseforge.com/minecraft/modpacks/sinister-zombies/install/
   social:
     - icon: simple/curseforge
       link: https://www.curseforge.com/minecraft/modpacks/sinister-zombies
