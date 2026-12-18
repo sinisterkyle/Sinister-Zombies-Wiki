@@ -317,6 +317,13 @@ a.mc-slot:hover { background-color: rgba(255,255,255,.45); }
 
 /* Sinister Armory set gallery + dialog */
 .sa-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; margin: 1em 0; }
+.sa-grenade-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; margin: 1em 0; }
+.sa-grenade-card { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 12px; background: var(--sz-bg-2); border: 1px solid var(--sz-line); border-radius: 8px; text-align: center; }
+.sa-grenade-art { height: 112px; display: flex; align-items: center; justify-content: center; }
+.sa-grenade-art img { width: 104px; height: 104px; object-fit: contain; }
+.sa-grenade-name { font-size: .78rem; }
+.sa-grenade-card p { margin: .3em 0; font-size: .64rem; }
+.sa-grenade-card .sa-grenade-recipe { margin-top: auto; padding-top: .45em; border-top: 1px solid var(--sz-line); width: 100%; color: var(--sz-text-dim); font-size: .61rem; }
 .md-typeset .sa-card { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 10px 8px; cursor: pointer;
   background: var(--sz-bg-2); border: 1px solid var(--sz-line); border-radius: 8px; color: #e6e6ea; font: inherit; text-align: center;
   transition: border-color .15s, background .15s; }
@@ -523,6 +530,24 @@ a.mc-slot:hover { background-color: rgba(255,255,255,.45); }
 .sz-status .sz-players::before { content: ""; position: absolute; left: 0; right: 0; top: -8px; height: 8px; }
 .sz-players-head { font-size: .6rem; letter-spacing: .06em; text-transform: uppercase; color: var(--sz-text-dim); margin-bottom: 4px; }
 .sz-player { display: flex; align-items: center; gap: 8px; padding: 3px 0; font-size: .7rem; color: #e8e8ec; }
-.sz-player img { width: 16px; height: 16px; image-rendering: pixelated; border-radius: 2px; flex: 0 0 auto; }
+.sz-player :is(img,canvas) { width: 32px; height: 32px; image-rendering: pixelated; border-radius: 2px; flex: 0 0 auto; }
 .sz-player span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .sz-players-more { font-size: .62rem; color: var(--sz-text-dim); margin-top: 4px; }
+
+/* Custom TaCZ link in the Sinister Armory explore strip */
+.sa-hub a[href*="tacz/sinister-armory-weapons"] img.sa-hub-render { width: 64px; height: 48px; }
+
+/* Large throwable art and the staff AEGIS callout */
+.sa-throwable-art { display: flex; justify-content: center; align-items: center; min-height: 200px; margin: .4em 0 1em; }
+.sa-throwable-art img { display: block; width: 192px; height: 192px; object-fit: contain; image-rendering: auto; }
+.sa-drone-feature { display: flex; align-items: center; gap: 18px; padding: 14px; margin: .8em 0 1.2em; background: var(--sz-bg-2); border: 1px solid var(--sz-line); border-radius: 9px; }
+.sa-drone-feature-icon { flex: 0 0 128px; display: flex; justify-content: center; }
+.sa-drone-feature-icon img { width: 112px; height: 112px; image-rendering: pixelated; }
+.sa-drone-feature p { margin: .35em 0 0; }
+@media (max-width: 600px) {
+  .sa-drone-feature { align-items: flex-start; gap: 10px; padding: 10px; }
+  .sa-drone-feature-icon { flex-basis: 90px; }
+  .sa-drone-feature-icon img { width: 88px; height: 88px; }
+  .sa-throwable-art { min-height: 160px; }
+  .sa-throwable-art img { width: 160px; height: 160px; }
+}

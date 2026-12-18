@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="80" viewBox="0 0 760 80">
+ <defs>
+  <pattern id="lights" width="23" height="17" patternUnits="userSpaceOnUse"><path fill="#e25939" opacity=".44" d="M3 2h2v3H3zM17 12h2v2h-2z"/></pattern>
+  <path id="blocks" d="M0 80V59h21V45h7v-4h13v5h7v23h12V30h9v-5h4v5h11v34h7V48h19v-8h6v-8h13v8h8v23h11V51h10V24h8v-4h11v6h6v40h10V55h21V38h9v-5h7v4h4v21h10V45h22v17h15V29h5v-4h5v6h18v32h12V51h21v15h17V38h6v-5h14v4h11v30h24V52h11v-5h15v9h7v9h25V29h8v-4h8v6h9v22h14V41h9v-4h12v7h4v29h15V50h15V22h6v-4h13v5h5v34h17V39h20v22h12V48h15v20h22V32h7v-4h8v5h7v25h13V45h27v22h17V51h17v8h32v21Z"/>
+ </defs>
+ <use href="#blocks" fill="#170e14"/>
+ <use href="#blocks" fill="url(#lights)"/>
+ <path fill="none" stroke="#170e14" stroke-width="2" d="M70 34V13m-5 5h10m92 6V7m-6 7h12m114 18V9m8 21V18m179 17V12m-4 6h8m94 8V4m-7 5h12M0 36Q85 78 167 12Q224 69 287 19M572 11Q660 72 760 36"/>
+ <path fill="#0d0e12" d="M0 80V68h42v-9h16v12h51V57h21v7h16v9h48V62h35v8h48V52h15v3h6v17h72v-9h57v7h26V51h16v-4h6v7h8v18h45V58h19v7h40V54h23v18h43V60h44v10h63v10Z"/>
+</svg>
