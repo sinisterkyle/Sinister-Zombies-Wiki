@@ -1340,7 +1340,11 @@ def on_page_content(html, page, config, files):
         pre, prefix, mob, post = m.groups()
         if 'data-keep' in pre + post or 'default texture' in pre + post or mob not in info:
             return m.group(0)
-        urls = [f'{prefix}assets/mobs/tzp/{mob}/{k}.webp' for k in info[mob]]
+        skins = info[mob]
+        if page.is_homepage and mob == 'zombie':
+            # These renders have transparent arms. Keep them in the full gallery.
+            skins = [k for k in skins if str(k) not in {'546', '882'}]
+        urls = [f'{prefix}assets/mobs/tzp/{mob}/{k}.webp' for k in skins]
         return f'<img{pre}src="{urls[0]}" data-cycle="{",".join(urls)}"{post}>'
     return MOB_IMG_RX.sub(rep, html)
 
