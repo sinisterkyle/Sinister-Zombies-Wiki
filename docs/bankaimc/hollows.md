@@ -50,7 +50,7 @@ The current BankaiMC config has one Hollow drop. The mod now lets server owners 
 
 | Item | Amount | Chance | Recipe and item details |
 |---|---:|---:|---|
-| [![Heilig Bogen](../../assets/icons/bankaimc/heilig_bogen.png){ width=32 } Heilig Bogen](blades.md#heilig-bogen) | 1 | **5%**, plus **1 percentage point per Looting level** | Click the item to see its stats and crafting recipe. |
+| [![Heilig Bogen](../assets/icons/bankaimc/heilig_bogen.png){ width=32 } Heilig Bogen](blades.md#heilig-bogen) | 1 | **5%**, plus **1 percentage point per Looting level** | Click the item to see its stats and crafting recipe. |
 
 At Looting III, the configured chance is **8%**. The drop table is configurable, so a separate server config can change the live server's drops.
 
