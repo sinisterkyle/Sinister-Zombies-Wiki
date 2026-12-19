@@ -13,7 +13,7 @@ Inputs (paths set below or via environment variables):
 
 Outputs:
   data/items.json      every item/block/fluid the wiki can show: name, mod, icon path
-  data/recipes.json    every recipe from the documented mods, normalised
+  data/recipes.json    every recipe from the documented mods, normalized
   docs/assets/icons/   64x64 icons (box-downscaled 2x from the 128px in-game renders)
 
 Nothing here invents data: recipes are read from data/<modid>/recipes/*.json,
@@ -28,9 +28,9 @@ ICONS = os.environ.get('ICONS_DIR', '/home/claude/mc/icon-exports-x128')
 OUT_DATA = os.path.join(ROOT, 'data')
 OUT_ICONS = os.path.join(ROOT, 'docs', 'assets', 'icons')
 
-DOC_MODS = ['petmod', 'bankaimc', 'create', 'sereneseasons', 'tacz', 'alexsmobs', 'marbledsapi', 'marbledsarsenal']          # mods whose recipes are documented
-LOADED = {'minecraft', 'forge', 'create', 'flywheel', 'petmod', 'bankaimc', 'hordes', 'atlaslib', 'alexsmobs', 'citadel', 'sereneseasons', 'tacz', 'marbledsapi', 'marbledsarsenal', 'geckolib'}
-SOURCES = ['vanilla', 'forge', 'create', 'petmod', 'bankaimc', 'hordes', 'alexsmobs', 'sereneseasons', 'tacz', 'marbledsapi', 'marbledsarsenal']
+DOC_MODS = ['petmod', 'bankaimc', 'create', 'sereneseasons', 'tacz', 'alexsmobs', 'marbledsapi', 'marbledsarsenal', 'sinisterarmory', 'cure_inc', 'car', 'supplycrates']          # mods whose recipes are documented
+LOADED = {'minecraft', 'forge', 'create', 'flywheel', 'petmod', 'bankaimc', 'hordes', 'atlaslib', 'alexsmobs', 'citadel', 'sereneseasons', 'tacz', 'marbledsapi', 'marbledsarsenal', 'geckolib', 'sinisterarmory', 'k_turrets', 'satako', 'sophisticatedbackpacks', 'sophisticatedcore', 'cure_inc', 'car', 'supplycrates'}
+SOURCES = ['vanilla', 'forge', 'create', 'petmod', 'bankaimc', 'hordes', 'alexsmobs', 'sereneseasons', 'tacz', 'marbledsapi', 'marbledsarsenal', 'sinisterarmory', 'k_turrets', 'sophisticatedbackpacks', 'sophisticatedcore', 'cure_inc', 'car', 'supplycrates']
 TACZ_PACK = os.path.join(JARS, 'tacz', 'assets', 'tacz', 'custom', 'tacz_default_gun')
 
 def load_json(p):
@@ -192,7 +192,7 @@ def cond_ok(conds):
 # ---------------------------------------------------------------- ingredients
 unresolved = []
 def ingredient(raw):
-    """Normalise an ingredient into {'items': [...], 'tag': str|None, 'count': n}."""
+    """Normalize an ingredient into {'items': [...], 'tag': str|None, 'count': n}."""
     if raw is None:
         return None
     if isinstance(raw, list):           # list = any of these
@@ -258,7 +258,7 @@ def result(raw):
 def parse_recipe(rid, d):
     t = d.get('type')
     r = {'id': rid, 'type': t}
-    if t in ('minecraft:crafting_shaped', 'create:mechanical_crafting'):
+    if t in ('minecraft:crafting_shaped', 'create:mechanical_crafting', 'sophisticatedbackpacks:backpack_upgrade'):
         pat = d['pattern']
         key = {k: ingredient(v) for k, v in d['key'].items()}
         w = max(len(row) for row in pat)
@@ -267,6 +267,10 @@ def parse_recipe(rid, d):
         r['output'] = result(d['result'])
         if t == 'create:mechanical_crafting':
             r['mirrored'] = d.get('acceptMirrored', True)
+        if t == 'sophisticatedbackpacks:backpack_upgrade':
+            # an ordinary shaped recipe that carries the backpack's contents and upgrades over to the result
+            r['type'] = 'minecraft:crafting_shaped'
+            r['keeps_contents'] = True
     elif t == 'minecraft:crafting_shapeless':
         r['ingredients'] = [ingredient(x) for x in d['ingredients']]
         r['output'] = result(d['result'])
@@ -278,9 +282,12 @@ def parse_recipe(rid, d):
     elif t == 'minecraft:stonecutting':
         r['ingredients'] = [ingredient(d['ingredient'])]
         r['output'] = {'items': [d['result']], 'count': d.get('count', 1)}
-    elif t == 'minecraft:smithing_transform':
+    elif t in ('minecraft:smithing_transform', 'sophisticatedbackpacks:smithing_backpack_upgrade'):
         r['template'] = ingredient(d['template']); r['base'] = ingredient(d['base']); r['addition'] = ingredient(d['addition'])
         r['output'] = result(d['result'])
+        if t != 'minecraft:smithing_transform':
+            r['type'] = 'minecraft:smithing_transform'
+            r['keeps_contents'] = True
     elif t == 'create:sequenced_assembly':
         r['ingredients'] = [ingredient(d['ingredient'])]
         r['transitional'] = d['transitionalItem']['item']
@@ -292,6 +299,14 @@ def parse_recipe(rid, d):
             res = s.get('results', [])
             r['steps'].append({'type': st, 'extra': extra})
         r['outputs'] = [result(x) for x in d['results']]
+    elif t in ('car:oil_mill', 'car:blast_furnace'):
+        # Ultimate Car Mod machines: one item in, one item out, plus a fixed fluid into the machine's tank
+        # (the Oil Mill always makes Canola Oil, the Blast Furnace Methanol: TileEntityOilMill / TileEntityBlastFurnace)
+        fluid = 'canola_oil' if t == 'car:oil_mill' else 'methanol'
+        r['ingredients'] = [ingredient(d['ingredient'])]
+        r['outputs'] = [result(d['result']), {'items': [f'fluid:car:{fluid}'], 'fluid': f'car:{fluid}', 'amount': d['fluidamount']}]
+        r['time'] = d['duration']
+        r['energy'] = d['energy']
     elif t == 'create:toolbox_dyeing':
         return None   # special recipe with no ingredients in JSON (toolbox + any dye), described in prose
     elif t.startswith('create:'):
@@ -430,6 +445,13 @@ def collect_ids(obj, acc):
     elif isinstance(obj, list):
         for v in obj:
             collect_ids(v, acc)
+# Cure Inc. registers its one brewing recipe in code (MakeitmoreBrewingRecipe.class), not as a JSON file:
+# Filtered Standard Anti-Z + Fermented Spider Eye in a Brewing Stand -> Filtered Quality Anti-Z
+if 'cure_inc' in DOC_MODS:
+    recipes.append({'id': 'cure_inc:brewing/filtered_quality_anti', 'mod': 'cure_inc', 'type': 'minecraft:brewing',
+                    'ingredients': [{'items': ['cure_inc:filtered_standard_anti']}, {'items': ['minecraft:fermented_spider_eye']}],
+                    'output': {'items': ['cure_inc:filtered_quality_anti'], 'count': 1},
+                    'code': 'net/mcreator/cureinc/recipes/brewing/MakeitmoreBrewingRecipe'})
 ids = set()
 collect_ids(recipes, ids)
 for r in recipes:
@@ -437,7 +459,7 @@ for r in recipes:
         ids.add(r['transitional'])
 # every item of the documented mods
 for k in registry:
-    if k.split(':')[0] in ('petmod', 'bankaimc', 'create', 'tacz', 'sereneseasons'):
+    if k.split(':')[0] in ('petmod', 'bankaimc', 'create', 'tacz', 'sereneseasons', 'car', 'cure_inc', 'supplycrates'):
         ids.add(k)
 # items needed by other generated tables (pet foods / dig drops, machines)
 extra = json.load(open(os.path.join(OUT_DATA, 'extra_items.json'))) if os.path.exists(os.path.join(OUT_DATA, 'extra_items.json')) else []

@@ -1,6 +1,6 @@
 # BankaiMC
 
-**BankaiMC** (version 1.0.9) is a custom Sinister Zombies mod inspired by *Bleach*. Every sword-type weapon holds a sleeping spirit. Fight with the same blade long enough and its spirit tells you its name, unlocking **Shikai**. Keep fighting and you may reach **Bankai**. That's when the **Hollows** start hunting you.
+**BankaiMC** (version 1.0.11) is a custom Sinister Zombies mod inspired by *Bleach*. Every sword-type weapon holds a sleeping spirit. Fight with the same blade long enough and its spirit tells you its name, unlocking **Shikai**. Keep fighting and you may reach **Bankai**. That's when the **Hollows** start tracking you: they can pick up your trail from a distance and stalk you before they attack.
 
 <div class="mob-row">
   <div class="mob-card"><div class="mob-img"><img src="../assets/icons-hd/bankaimc_netherite_katana.png" alt="Netherite Katana" style="max-height:128px;image-rendering:pixelated"></div><div class="mob-text"><strong>Netherite Katana</strong><span>One of 50 awakening blades</span></div></div>
@@ -45,7 +45,7 @@ BankaiMC also adds a **Shinigami outfit** with set bonuses (speed, jump boost, r
 
 ## Hollows
 
-Once you have a Bankai, five kinds of Hollow can spawn near you at night. They are huge, have 300–450 health and only hunt players who have achieved Bankai. See [Hollows](hollows.md).
+Once you have a Bankai, five kinds of Hollow can spawn near you at night. They are huge, have 300–450 health and only hunt players who have achieved Bankai. A single Hollow can stalk you from up to 64 blocks away, then attack when it gets within 24 blocks. See [Hollows](hollows.md) for their tracking behavior, stats and drops.
 
 ## Advancements
 

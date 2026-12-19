@@ -1,0 +1,1720 @@
+{
+ "config": {
+  "config_version": 5,
+  "hud_settings": {
+   "enabled": true,
+   "x": 680,
+   "y": 350,
+   "show_direction_indicator": true,
+   "show_tower_guide": true
+  },
+  "world_events": {
+   "medical_drop_interval_days": 10,
+   "locked_drop_interval_days": 15,
+   "despawn_time_minutes": 20,
+   "allowed_dimensions": [
+    "minecraft:overworld"
+   ]
+  },
+  "fuse_box": {
+   "max_run_distance": 4,
+   "nausea_duration_ticks": 100,
+   "nausea_amplifier": 1,
+   "slowness_duration_ticks": 100,
+   "slowness_amplifier": 2,
+   "uplink_search_radius_horizontal": 40,
+   "uplink_search_radius_vertical": 64
+  },
+  "flare_gun": {
+   "consume_on_use": true,
+   "cooldown_enabled": false,
+   "cooldown_scope": "player",
+   "locked_airdrop_cooldown_days": 10,
+   "medical_drop_cooldown_days": 10
+  },
+  "radio_tower_protection": {
+   "enabled": true,
+   "bypass_permission_level": 4,
+   "increased_spawns_enabled": false,
+   "increased_spawn_radius": 48,
+   "increased_spawn_max_mobs": 12,
+   "increased_spawn_interval_ticks": 100,
+   "player_spawn_near_tower_enabled": false,
+   "player_spawn_distance": 10,
+   "player_spawn_nearest_tower": false,
+   "forced_spawn_enabled": true,
+   "forced_spawn_min_distance": 1500,
+   "forced_spawn_max_distance": 5000,
+   "site_cleanup_enabled": false,
+   "site_diagnostics_enabled": true,
+   "site_cleanup_margin": 12,
+   "avoid_lost_cities": true,
+   "avoid_lost_cities_highways": true,
+   "lost_cities_margin_chunks": 1
+  },
+  "wave_limits": {
+   "max_concurrent_sessions": 5,
+   "max_concurrent_zombies_per_wave": 40
+  },
+  "wave_glow": {
+   "enabled": true,
+   "warning_seconds": 15,
+   "glow_when_few_remaining": false,
+   "few_remaining_threshold": 3
+  },
+  "performance": {
+   "chunk_loading_enabled": true,
+   "max_forced_chunks": 64
+  }
+ },
+ "catalog": {
+  "enabled": true,
+  "min_total_points": 10,
+  "max_total_points": 1500,
+  "allow_random_drop": true,
+  "zombie_scaling": {
+   "enabled": true,
+   "points_step": 10,
+   "percent_per_step": 5.0,
+   "max_multiplier": 10.0
+  }
+ },
+ "catalog_entries": [
+  {
+   "id": "sinisterarmory:void_operator_helmet",
+   "name": "Void Operator Helmet",
+   "category": "Sinister Armory",
+   "points": 22,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:void_operator_chestplate",
+   "name": "Void Operator Chestplate",
+   "category": "Sinister Armory",
+   "points": 22,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:void_operator_leggings",
+   "name": "Void Operator Leggings",
+   "category": "Sinister Armory",
+   "points": 22,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:void_operator_boots",
+   "name": "Void Operator Boots",
+   "category": "Sinister Armory",
+   "points": 22,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:crimson_reaper_helmet",
+   "name": "Crimson Reaper Helmet",
+   "category": "Sinister Armory",
+   "points": 22,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:crimson_reaper_chestplate",
+   "name": "Crimson Reaper Chestplate",
+   "category": "Sinister Armory",
+   "points": 22,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:crimson_reaper_leggings",
+   "name": "Crimson Reaper Leggings",
+   "category": "Sinister Armory",
+   "points": 22,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:crimson_reaper_boots",
+   "name": "Crimson Reaper Boots",
+   "category": "Sinister Armory",
+   "points": 22,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:phantom_helmet",
+   "name": "Phantom Helmet",
+   "category": "Sinister Armory",
+   "points": 21,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:phantom_chestplate",
+   "name": "Phantom Chestplate",
+   "category": "Sinister Armory",
+   "points": 21,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:phantom_leggings",
+   "name": "Phantom Leggings",
+   "category": "Sinister Armory",
+   "points": 21,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:phantom_boots",
+   "name": "Phantom Boots",
+   "category": "Sinister Armory",
+   "points": 21,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:stormcaller_helmet",
+   "name": "Stormcaller Helmet",
+   "category": "Sinister Armory",
+   "points": 21,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:stormcaller_chestplate",
+   "name": "Stormcaller Chestplate",
+   "category": "Sinister Armory",
+   "points": 21,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:stormcaller_leggings",
+   "name": "Stormcaller Leggings",
+   "category": "Sinister Armory",
+   "points": 21,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:stormcaller_boots",
+   "name": "Stormcaller Boots",
+   "category": "Sinister Armory",
+   "points": 21,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:ghillie_sniper_helmet",
+   "name": "Ghillie Sniper Helmet",
+   "category": "Sinister Armory",
+   "points": 20,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:ghillie_sniper_chestplate",
+   "name": "Ghillie Sniper Chestplate",
+   "category": "Sinister Armory",
+   "points": 20,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:ghillie_sniper_leggings",
+   "name": "Ghillie Sniper Leggings",
+   "category": "Sinister Armory",
+   "points": 20,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:ghillie_sniper_boots",
+   "name": "Ghillie Sniper Boots",
+   "category": "Sinister Armory",
+   "points": 20,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:combat_medic_helmet",
+   "name": "Combat Medic Helmet",
+   "category": "Sinister Armory",
+   "points": 20,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:combat_medic_chestplate",
+   "name": "Combat Medic Chestplate",
+   "category": "Sinister Armory",
+   "points": 20,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:combat_medic_leggings",
+   "name": "Combat Medic Leggings",
+   "category": "Sinister Armory",
+   "points": 20,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:combat_medic_boots",
+   "name": "Combat Medic Boots",
+   "category": "Sinister Armory",
+   "points": 20,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:night_vision_goggles",
+   "name": "Night Vision Goggles",
+   "category": "Sinister Armory",
+   "points": 22,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:void_operator_goggles",
+   "name": "Void Operator Goggles",
+   "category": "Sinister Armory",
+   "points": 15,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:crimson_reaper_goggles",
+   "name": "Crimson Reaper Goggles",
+   "category": "Sinister Armory",
+   "points": 15,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:phantom_goggles",
+   "name": "Phantom Goggles",
+   "category": "Sinister Armory",
+   "points": 15,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:ghillie_sniper_goggles",
+   "name": "Ghillie Sniper Goggles",
+   "category": "Sinister Armory",
+   "points": 15,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:combat_medic_goggles",
+   "name": "Combat Medic Goggles",
+   "category": "Sinister Armory",
+   "points": 15,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:stormcaller_goggles",
+   "name": "Stormcaller Goggles",
+   "category": "Sinister Armory",
+   "points": 15,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:hazmat_mask",
+   "name": "Hazmat Mask",
+   "category": "Sinister Armory",
+   "points": 14,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:bulkhead_respirator",
+   "name": "Bulkhead Respirator",
+   "category": "Sinister Armory",
+   "points": 13,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:phantom_respirator",
+   "name": "Phantom Respirator",
+   "category": "Sinister Armory",
+   "points": 14,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:crimson_warden_mask",
+   "name": "Crimson Warden Mask",
+   "category": "Sinister Armory",
+   "points": 13,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:desert_raider_mask",
+   "name": "Desert Raider Mask",
+   "category": "Sinister Armory",
+   "points": 11,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:riot_shield",
+   "name": "Riot Shield",
+   "category": "Sinister Armory",
+   "points": 25,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:reaper_shield",
+   "name": "Reaper Shield",
+   "category": "Sinister Armory",
+   "points": 28,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:prismatic_shield",
+   "name": "Prismatic Shield",
+   "category": "Sinister Armory",
+   "points": 28,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:stormcaller_shield",
+   "name": "Stormcaller Shield",
+   "category": "Sinister Armory",
+   "points": 28,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:void_operator_pack",
+   "name": "Void Operator Tactical Pack",
+   "category": "Sinister Armory",
+   "points": 28,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:prismatic_pack",
+   "name": "Prismatic Tactical Pack",
+   "category": "Sinister Armory",
+   "points": 26,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:briar_rose_pack_netherite",
+   "name": "Briar Rose Netherite Pack",
+   "category": "Sinister Armory",
+   "points": 30,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:cotton_candy_pack_netherite",
+   "name": "Cotton Candy Netherite Pack",
+   "category": "Sinister Armory",
+   "points": 26,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:crimson_pack_netherite",
+   "name": "Crimson Netherite Pack",
+   "category": "Sinister Armory",
+   "points": 28,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:olive_pack_netherite",
+   "name": "Olive Netherite Pack",
+   "category": "Sinister Armory",
+   "points": 24,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:coyote_pack_netherite",
+   "name": "Coyote Netherite Pack",
+   "category": "Sinister Armory",
+   "points": 24,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:woodland_pack_netherite",
+   "name": "Woodland Netherite Pack",
+   "category": "Sinister Armory",
+   "points": 24,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:void_drone_item",
+   "name": "Void Drone",
+   "category": "Sinister Armory",
+   "points": 35,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:recon_drone_item",
+   "name": "Recon Drone",
+   "category": "Sinister Armory",
+   "points": 30,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "sinisterarmory:ashwing_drone_item",
+   "name": "Ashwing Interceptor",
+   "category": "Sinister Armory",
+   "points": 40,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "tacz:gun/ak47",
+   "name": "AK-47",
+   "category": "TaCZ",
+   "points": 75,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "tacz:gun/ak12",
+   "name": "AK-12",
+   "category": "TaCZ",
+   "points": 95,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "tacz:gun/aug",
+   "name": "Steyr AUG",
+   "category": "TaCZ",
+   "points": 90,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "tacz:gun/hk416d",
+   "name": "HK416D",
+   "category": "TaCZ",
+   "points": 110,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "tacz:gun/m4a1",
+   "name": "M4A1",
+   "category": "TaCZ",
+   "points": 100,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "tacz:gun/mk18",
+   "name": "MK18",
+   "category": "TaCZ",
+   "points": 115,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "tacz:gun/mcx_spear_lt",
+   "name": "MCX SPEAR-LT",
+   "category": "TaCZ",
+   "points": 145,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "tacz:gun/scar_h",
+   "name": "SCAR-H",
+   "category": "TaCZ",
+   "points": 140,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "tacz:gun/fn_fal",
+   "name": "FN FAL",
+   "category": "TaCZ",
+   "points": 125,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "tacz:gun/m249",
+   "name": "M249 SAW",
+   "category": "TaCZ",
+   "points": 165,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "tacz:gun/pkm",
+   "name": "PKM",
+   "category": "TaCZ",
+   "points": 175,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "tacz:gun/minigun",
+   "name": "Minigun",
+   "category": "TaCZ",
+   "points": 235,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "tacz:gun/aa12",
+   "name": "AA-12 Automatic Shotgun",
+   "category": "TaCZ",
+   "points": 135,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "tacz:gun/svd",
+   "name": "SVD Dragunov",
+   "category": "TaCZ",
+   "points": 145,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "tacz:gun/scar_mk20",
+   "name": "SCAR Mk20",
+   "category": "TaCZ",
+   "points": 155,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "tacz:gun/ai_awp",
+   "name": "AI AWP",
+   "category": "TaCZ",
+   "points": 190,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "tacz:gun/m107",
+   "name": "M107 Anti-Materiel Rifle",
+   "category": "TaCZ",
+   "points": 225,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "tacz:gun/m95",
+   "name": "M95 Heavy Sniper",
+   "category": "TaCZ",
+   "points": 245,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "tacz:gun/m320",
+   "name": "M320 Grenade Launcher",
+   "category": "TaCZ",
+   "points": 185,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "tacz:gun/rpg7",
+   "name": "RPG-7",
+   "category": "TaCZ",
+   "points": 260,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "tacz:ammo/556x45",
+   "name": "5.56×45mm NATO",
+   "category": "TaCZ",
+   "points": 5,
+   "per_unit": 32,
+   "max_units": 4
+  },
+  {
+   "id": "tacz:ammo/545x39",
+   "name": "5.45×39mm",
+   "category": "TaCZ",
+   "points": 5,
+   "per_unit": 32,
+   "max_units": 4
+  },
+  {
+   "id": "tacz:ammo/762x39",
+   "name": "7.62×39mm",
+   "category": "TaCZ",
+   "points": 6,
+   "per_unit": 32,
+   "max_units": 4
+  },
+  {
+   "id": "tacz:ammo/300blk",
+   "name": ".300 Blackout",
+   "category": "TaCZ",
+   "points": 7,
+   "per_unit": 24,
+   "max_units": 4
+  },
+  {
+   "id": "tacz:ammo/308",
+   "name": ".308 Winchester",
+   "category": "TaCZ",
+   "points": 8,
+   "per_unit": 24,
+   "max_units": 4
+  },
+  {
+   "id": "tacz:ammo/762x54",
+   "name": "7.62×54mmR",
+   "category": "TaCZ",
+   "points": 9,
+   "per_unit": 24,
+   "max_units": 4
+  },
+  {
+   "id": "tacz:ammo/338",
+   "name": ".338 Lapua Magnum",
+   "category": "TaCZ",
+   "points": 12,
+   "per_unit": 12,
+   "max_units": 4
+  },
+  {
+   "id": "tacz:ammo/50bmg",
+   "name": ".50 BMG",
+   "category": "TaCZ",
+   "points": 15,
+   "per_unit": 8,
+   "max_units": 3
+  },
+  {
+   "id": "tacz:ammo/40mm",
+   "name": "40mm Grenade",
+   "category": "TaCZ",
+   "points": 18,
+   "per_unit": 2,
+   "max_units": 3
+  },
+  {
+   "id": "tacz:ammo/rpg_rocket",
+   "name": "RPG Rocket",
+   "category": "TaCZ",
+   "points": 22,
+   "per_unit": 1,
+   "max_units": 3
+  },
+  {
+   "id": "tacz:ammo/12g",
+   "name": "12 Gauge",
+   "category": "TaCZ",
+   "points": 7,
+   "per_unit": 1,
+   "max_units": 4
+  },
+  {
+   "id": "bankaimc:netherite_katana",
+   "name": "Netherite Katana",
+   "category": "BankaiMC",
+   "points": 185,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "bankaimc:netherite_longsword",
+   "name": "Netherite Longsword",
+   "category": "BankaiMC",
+   "points": 175,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "bankaimc:netherite_shamshir",
+   "name": "Netherite Shamshir",
+   "category": "BankaiMC",
+   "points": 180,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "bankaimc:netherite_guduo",
+   "name": "Netherite Guduo",
+   "category": "BankaiMC",
+   "points": 170,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "bankaimc:netherite_striker",
+   "name": "Netherite Striker",
+   "category": "BankaiMC",
+   "points": 195,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "bankaimc:steel_katana",
+   "name": "Steel Katana",
+   "category": "BankaiMC",
+   "points": 95,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "bankaimc:steel_guduo",
+   "name": "Steel Guduo",
+   "category": "BankaiMC",
+   "points": 90,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "bankaimc:heilig_bogen",
+   "name": "Heilig Bogen",
+   "category": "BankaiMC",
+   "points": 210,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "supplycrates:medical_drop_flare_gun",
+   "name": "Medical Flare",
+   "category": "Cure Inc. Medical",
+   "points": 100,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "supplycrates:locked_airdrop_flare_gun",
+   "name": "Air Drop Flare",
+   "category": "Cure Inc. Medical",
+   "points": 250,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "cure_inc:unfiltered_adapted_milk_antidote",
+   "name": "Unfiltered Low Quality Anti-Z",
+   "category": "Cure Inc. Medical",
+   "points": 12,
+   "per_unit": 1,
+   "max_units": 2
+  },
+  {
+   "id": "cure_inc:filtered_cure_bottle",
+   "name": "Filtered Low Quality Anti-Z",
+   "category": "Cure Inc. Medical",
+   "points": 22,
+   "per_unit": 1,
+   "max_units": 2
+  },
+  {
+   "id": "cure_inc:unfiltered_standard_anti",
+   "name": "Unfiltered Standard Anti-Z",
+   "category": "Cure Inc. Medical",
+   "points": 18,
+   "per_unit": 1,
+   "max_units": 2
+  },
+  {
+   "id": "cure_inc:filtered_standard_anti",
+   "name": "Filtered Standard Anti-Z",
+   "category": "Cure Inc. Medical",
+   "points": 30,
+   "per_unit": 1,
+   "max_units": 2
+  },
+  {
+   "id": "cure_inc:filtered_quality_anti",
+   "name": "Filtered Quality Anti-Z",
+   "category": "Cure Inc. Medical",
+   "points": 48,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "cure_inc:zombification_cureofswag",
+   "name": "Low Quality Vaccine",
+   "category": "Cure Inc. Medical",
+   "points": 55,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "cure_inc:standard_cure",
+   "name": "Standard Vaccine",
+   "category": "Cure Inc. Medical",
+   "points": 75,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "cure_inc:strong_vaccine",
+   "name": "Quality Vaccine",
+   "category": "Cure Inc. Medical",
+   "points": 100,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "minecraft:golden_apple",
+   "name": "Golden Apple",
+   "category": "Vanilla Healing Supplies",
+   "points": 8,
+   "per_unit": 1,
+   "max_units": 3
+  },
+  {
+   "id": "minecraft:enchanted_golden_apple",
+   "name": "Enchanted Golden Apple",
+   "category": "Vanilla Healing Supplies",
+   "points": 55,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "minecraft:honey_bottle",
+   "name": "Honey Bottle",
+   "category": "Vanilla Healing Supplies",
+   "points": 4,
+   "per_unit": 1,
+   "max_units": 3
+  },
+  {
+   "id": "minecraft:cooked_beef",
+   "name": "Cooked Beef",
+   "category": "Vanilla Healing Supplies",
+   "points": 3,
+   "per_unit": 4,
+   "max_units": 2
+  },
+  {
+   "id": "minecraft:cooked_chicken",
+   "name": "Cooked Chicken",
+   "category": "Vanilla Healing Supplies",
+   "points": 2,
+   "per_unit": 4,
+   "max_units": 2
+  },
+  {
+   "id": "minecraft:baked_potato",
+   "name": "Baked Potato",
+   "category": "Vanilla Healing Supplies",
+   "points": 2,
+   "per_unit": 6,
+   "max_units": 2
+  },
+  {
+   "id": "petmod:frostbloom_seeds",
+   "name": "Frostbloom Seeds",
+   "category": "Pet Mod",
+   "points": 8,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "petmod:cloudpuff_seeds",
+   "name": "Cloudpuff Seeds",
+   "category": "Pet Mod",
+   "points": 8,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "petmod:sunleaf_seeds",
+   "name": "Sunleaf Seeds",
+   "category": "Pet Mod",
+   "points": 8,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "petmod:tidebulb_seeds",
+   "name": "Tidebulb Seeds",
+   "category": "Pet Mod",
+   "points": 8,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "petmod:blazepepper_seeds",
+   "name": "Blazepepper Seeds",
+   "category": "Pet Mod",
+   "points": 8,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "petmod:soulcap_seeds",
+   "name": "Soulcap Seeds",
+   "category": "Pet Mod",
+   "points": 10,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "petmod:hearthberry_seeds",
+   "name": "Hearthberry Seeds",
+   "category": "Pet Mod",
+   "points": 10,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "petmod:gearbloom_seeds",
+   "name": "Gearbloom Seeds",
+   "category": "Pet Mod",
+   "points": 10,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "petmod:frostbloom_melon_seeds",
+   "name": "Enhanced Frostbloom Seeds",
+   "category": "Pet Mod",
+   "points": 32,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "petmod:blazepepper_gourd_seeds",
+   "name": "Enhanced Blazepepper Seeds",
+   "category": "Pet Mod",
+   "points": 32,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "petmod:hearthberry_pumpkin_seeds",
+   "name": "Enhanced Hearthberry Seeds",
+   "category": "Pet Mod",
+   "points": 35,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "petmod:soulcap_shelf_seeds",
+   "name": "Enhanced Soulcap Seeds",
+   "category": "Pet Mod",
+   "points": 40,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "petmod:cloudpuff_vine_seeds",
+   "name": "Enhanced Cloudpuff Seeds",
+   "category": "Pet Mod",
+   "points": 35,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "petmod:tidebulb_vine_seeds",
+   "name": "Enhanced Tidebulb Seeds",
+   "category": "Pet Mod",
+   "points": 35,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "petmod:gearbloom_wire_seeds",
+   "name": "Enhanced Gearbloom Seeds",
+   "category": "Pet Mod",
+   "points": 40,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "petmod:sunleaf_ear_seeds",
+   "name": "Enhanced Sunleaf Seeds",
+   "category": "Pet Mod",
+   "points": 35,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "petmod:ghost_dragon_spawn_egg",
+   "name": "Ghost Dragon Spawn Egg",
+   "category": "Pet Mod",
+   "points": 475,
+   "per_unit": 1,
+   "max_units": 1
+  },
+  {
+   "id": "petmod:tempest_griffin_spawn_egg",
+   "name": "Tempest Griffin Spawn Egg",
+   "category": "Pet Mod",
+   "points": 450,
+   "per_unit": 1,
+   "max_units": 1
+  }
+ ],
+ "loot": {
+  "locked_airdrop": [
+   {
+    "id": "tacz:ammo/9mm",
+    "min_count": 96,
+    "max_count": 192,
+    "chance": 0.95
+   },
+   {
+    "id": "tacz:ammo/45acp",
+    "min_count": 96,
+    "max_count": 192,
+    "chance": 0.95
+   },
+   {
+    "id": "tacz:ammo/12g",
+    "min_count": 64,
+    "max_count": 128,
+    "chance": 0.9
+   },
+   {
+    "id": "tacz:gun/p320",
+    "min_count": 1,
+    "max_count": 1,
+    "chance": 0.35
+   },
+   {
+    "id": "tacz:gun/db_long",
+    "min_count": 1,
+    "max_count": 1,
+    "chance": 0.28
+   },
+   {
+    "id": "minecraft:golden_apple",
+    "min_count": 4,
+    "max_count": 12,
+    "chance": 0.75
+   },
+   {
+    "id": "minecraft:gold_ingot",
+    "min_count": 16,
+    "max_count": 48,
+    "chance": 0.75
+   },
+   {
+    "id": "minecraft:diamond",
+    "min_count": 8,
+    "max_count": 24,
+    "chance": 0.55
+   },
+   {
+    "id": "minecraft:netherite_scrap",
+    "min_count": 4,
+    "max_count": 12,
+    "chance": 0.3
+   },
+   {
+    "id": "minecraft:gunpowder",
+    "min_count": 32,
+    "max_count": 64,
+    "chance": 0.85
+   },
+   {
+    "id": "minecraft:iron_ingot",
+    "min_count": 24,
+    "max_count": 64,
+    "chance": 0.8
+   },
+   {
+    "id": "bankaimc:netherite_katana",
+    "min_count": 1,
+    "max_count": 1,
+    "chance": 0.08
+   },
+   {
+    "id": "bankaimc:netherite_longsword",
+    "min_count": 1,
+    "max_count": 1,
+    "chance": 0.06
+   },
+   {
+    "id": "bankaimc:heilig_bogen",
+    "min_count": 1,
+    "max_count": 1,
+    "chance": 0.05
+   },
+   {
+    "id": "supplycrates:locked_airdrop_flare_gun",
+    "min_count": 1,
+    "max_count": 1,
+    "chance": 0.05
+   }
+  ],
+  "medical_drop": [
+   {
+    "id": "minecraft:potion",
+    "label": "Potion of Healing II",
+    "min_count": 2,
+    "max_count": 5,
+    "chance": 0.5
+   },
+   {
+    "id": "minecraft:splash_potion",
+    "label": "Splash Potion of Healing II",
+    "min_count": 1,
+    "max_count": 3,
+    "chance": 0.35
+   },
+   {
+    "id": "minecraft:potion",
+    "label": "Potion of Regeneration (long)",
+    "min_count": 1,
+    "max_count": 4,
+    "chance": 0.22
+   },
+   {
+    "id": "minecraft:splash_potion",
+    "label": "Splash Potion of Regeneration",
+    "min_count": 1,
+    "max_count": 3,
+    "chance": 0.1
+   },
+   {
+    "id": "minecraft:golden_apple",
+    "min_count": 8,
+    "max_count": 16,
+    "chance": 0.9
+   },
+   {
+    "id": "minecraft:enchanted_golden_apple",
+    "min_count": 1,
+    "max_count": 2,
+    "chance": 0.08
+   },
+   {
+    "id": "minecraft:cooked_beef",
+    "min_count": 16,
+    "max_count": 32,
+    "chance": 0.8
+   },
+   {
+    "id": "minecraft:bread",
+    "min_count": 16,
+    "max_count": 32,
+    "chance": 0.75
+   },
+   {
+    "id": "minecraft:milk_bucket",
+    "min_count": 1,
+    "max_count": 2,
+    "chance": 0.35
+   },
+   {
+    "id": "tacz:ammo/9mm",
+    "min_count": 48,
+    "max_count": 96,
+    "chance": 0.85
+   },
+   {
+    "id": "tacz:ammo/45acp",
+    "min_count": 32,
+    "max_count": 64,
+    "chance": 0.75
+   },
+   {
+    "id": "tacz:ammo/12g",
+    "min_count": 24,
+    "max_count": 48,
+    "chance": 0.6
+   },
+   {
+    "id": "minecraft:iron_ingot",
+    "min_count": 8,
+    "max_count": 24,
+    "chance": 0.5
+   },
+   {
+    "id": "minecraft:gunpowder",
+    "min_count": 8,
+    "max_count": 24,
+    "chance": 0.4
+   },
+   {
+    "id": "supplycrates:medical_drop_flare_gun",
+    "min_count": 1,
+    "max_count": 1,
+    "chance": 0.05
+   }
+  ],
+  "radio_tower_chest_loot": [
+   {
+    "id": "tacz:ammo/9mm",
+    "min_count": 32,
+    "max_count": 64,
+    "chance": 0.85
+   },
+   {
+    "id": "tacz:ammo/45acp",
+    "min_count": 24,
+    "max_count": 48,
+    "chance": 0.8
+   },
+   {
+    "id": "tacz:ammo/12g",
+    "min_count": 16,
+    "max_count": 32,
+    "chance": 0.65
+   },
+   {
+    "id": "tacz:gun/p320",
+    "min_count": 1,
+    "max_count": 1,
+    "chance": 0.12
+   },
+   {
+    "id": "minecraft:gunpowder",
+    "min_count": 12,
+    "max_count": 32,
+    "chance": 0.75
+   },
+   {
+    "id": "minecraft:iron_ingot",
+    "min_count": 12,
+    "max_count": 32,
+    "chance": 0.75
+   },
+   {
+    "id": "minecraft:redstone",
+    "min_count": 8,
+    "max_count": 24,
+    "chance": 0.6
+   },
+   {
+    "id": "minecraft:bread",
+    "min_count": 8,
+    "max_count": 16,
+    "chance": 0.45
+   },
+   {
+    "id": "minecraft:gold_ingot",
+    "min_count": 4,
+    "max_count": 12,
+    "chance": 0.4
+   },
+   {
+    "id": "minecraft:diamond",
+    "min_count": 2,
+    "max_count": 6,
+    "chance": 0.15
+   },
+   {
+    "id": "minecraft:netherite_scrap",
+    "min_count": 1,
+    "max_count": 3,
+    "chance": 0.08
+   },
+   {
+    "id": "bankaimc:steel_ingot",
+    "min_count": 2,
+    "max_count": 6,
+    "chance": 0.15
+   }
+  ]
+ },
+ "waves": [
+  {
+   "duration_seconds": 90,
+   "min_zombies": 18,
+   "max_zombies": 26,
+   "min_points": 0,
+   "max_points": -1,
+   "zombie_types": [
+    {
+     "entity_id": "minecraft:zombie",
+     "weight": 70,
+     "equipment": {
+      "armor": [],
+      "weapon": ""
+     }
+    },
+    {
+     "entity_id": "minecraft:zombie",
+     "weight": 25,
+     "equipment": {
+      "armor": [
+       "minecraft:iron_helmet",
+       "minecraft:iron_chestplate"
+      ],
+      "weapon": "minecraft:iron_sword"
+     }
+    },
+    {
+     "entity_id": "minecraft:husk",
+     "weight": 5,
+     "equipment": {
+      "armor": [],
+      "weapon": ""
+     }
+    }
+   ]
+  },
+  {
+   "duration_seconds": 110,
+   "min_zombies": 24,
+   "max_zombies": 34,
+   "min_points": 18,
+   "max_points": -1,
+   "zombie_types": [
+    {
+     "entity_id": "minecraft:zombie",
+     "weight": 55,
+     "equipment": {
+      "armor": [],
+      "weapon": ""
+     }
+    },
+    {
+     "entity_id": "minecraft:zombie",
+     "weight": 25,
+     "equipment": {
+      "armor": [
+       "minecraft:iron_helmet",
+       "minecraft:iron_chestplate"
+      ],
+      "weapon": "minecraft:iron_sword"
+     }
+    },
+    {
+     "entity_id": "minecraft:husk",
+     "weight": 15,
+     "equipment": {
+      "armor": [],
+      "weapon": ""
+     }
+    },
+    {
+     "entity_id": "minecraft:zombie_villager",
+     "weight": 5,
+     "equipment": {
+      "armor": [
+       "minecraft:chainmail_helmet",
+       "minecraft:chainmail_chestplate"
+      ],
+      "weapon": "minecraft:stone_sword"
+     }
+    }
+   ]
+  },
+  {
+   "duration_seconds": 130,
+   "min_zombies": 30,
+   "max_zombies": 42,
+   "min_points": 36,
+   "max_points": -1,
+   "zombie_types": [
+    {
+     "entity_id": "minecraft:zombie",
+     "weight": 40,
+     "equipment": {
+      "armor": [],
+      "weapon": ""
+     }
+    },
+    {
+     "entity_id": "minecraft:zombie",
+     "weight": 25,
+     "equipment": {
+      "armor": [
+       "minecraft:iron_helmet",
+       "minecraft:iron_chestplate"
+      ],
+      "weapon": "minecraft:iron_sword"
+     }
+    },
+    {
+     "entity_id": "minecraft:husk",
+     "weight": 15,
+     "equipment": {
+      "armor": [],
+      "weapon": ""
+     }
+    },
+    {
+     "entity_id": "minecraft:zombie_villager",
+     "weight": 10,
+     "equipment": {
+      "armor": [
+       "minecraft:chainmail_helmet",
+       "minecraft:chainmail_chestplate"
+      ],
+      "weapon": "minecraft:stone_sword"
+     }
+    },
+    {
+     "entity_id": "minecraft:husk",
+     "weight": 10,
+     "equipment": {
+      "armor": [
+       "minecraft:iron_helmet",
+       "minecraft:iron_chestplate",
+       "minecraft:iron_leggings",
+       "minecraft:iron_boots"
+      ],
+      "weapon": "minecraft:iron_axe"
+     }
+    }
+   ]
+  },
+  {
+   "duration_seconds": 150,
+   "min_zombies": 36,
+   "max_zombies": 50,
+   "min_points": 54,
+   "max_points": -1,
+   "zombie_types": [
+    {
+     "entity_id": "minecraft:zombie",
+     "weight": 30,
+     "equipment": {
+      "armor": [],
+      "weapon": ""
+     }
+    },
+    {
+     "entity_id": "minecraft:zombie",
+     "weight": 20,
+     "equipment": {
+      "armor": [
+       "minecraft:iron_helmet",
+       "minecraft:iron_chestplate"
+      ],
+      "weapon": "minecraft:iron_sword"
+     }
+    },
+    {
+     "entity_id": "minecraft:husk",
+     "weight": 15,
+     "equipment": {
+      "armor": [],
+      "weapon": ""
+     }
+    },
+    {
+     "entity_id": "minecraft:zombie_villager",
+     "weight": 10,
+     "equipment": {
+      "armor": [
+       "minecraft:chainmail_helmet",
+       "minecraft:chainmail_chestplate"
+      ],
+      "weapon": "minecraft:stone_sword"
+     }
+    },
+    {
+     "entity_id": "minecraft:husk",
+     "weight": 25,
+     "equipment": {
+      "armor": [
+       "minecraft:iron_helmet",
+       "minecraft:iron_chestplate",
+       "minecraft:iron_leggings",
+       "minecraft:iron_boots"
+      ],
+      "weapon": "minecraft:iron_axe"
+     }
+    }
+   ]
+  },
+  {
+   "duration_seconds": 170,
+   "min_zombies": 44,
+   "max_zombies": 60,
+   "min_points": 72,
+   "max_points": -1,
+   "zombie_types": [
+    {
+     "entity_id": "minecraft:zombie",
+     "weight": 20,
+     "equipment": {
+      "armor": [],
+      "weapon": ""
+     }
+    },
+    {
+     "entity_id": "minecraft:zombie",
+     "weight": 20,
+     "equipment": {
+      "armor": [
+       "minecraft:iron_helmet",
+       "minecraft:iron_chestplate"
+      ],
+      "weapon": "minecraft:iron_sword"
+     }
+    },
+    {
+     "entity_id": "minecraft:husk",
+     "weight": 15,
+     "equipment": {
+      "armor": [],
+      "weapon": ""
+     }
+    },
+    {
+     "entity_id": "minecraft:zombie_villager",
+     "weight": 10,
+     "equipment": {
+      "armor": [
+       "minecraft:chainmail_helmet",
+       "minecraft:chainmail_chestplate"
+      ],
+      "weapon": "minecraft:stone_sword"
+     }
+    },
+    {
+     "entity_id": "minecraft:husk",
+     "weight": 35,
+     "equipment": {
+      "armor": [
+       "minecraft:iron_helmet",
+       "minecraft:iron_chestplate",
+       "minecraft:iron_leggings",
+       "minecraft:iron_boots"
+      ],
+      "weapon": "minecraft:iron_axe"
+     }
+    }
+   ]
+  },
+  {
+   "duration_seconds": 190,
+   "min_zombies": 52,
+   "max_zombies": 70,
+   "min_points": 90,
+   "max_points": -1,
+   "zombie_types": [
+    {
+     "entity_id": "minecraft:zombie",
+     "weight": 15,
+     "equipment": {
+      "armor": [],
+      "weapon": ""
+     }
+    },
+    {
+     "entity_id": "minecraft:zombie",
+     "weight": 20,
+     "equipment": {
+      "armor": [
+       "minecraft:iron_helmet",
+       "minecraft:iron_chestplate"
+      ],
+      "weapon": "minecraft:iron_sword"
+     }
+    },
+    {
+     "entity_id": "minecraft:husk",
+     "weight": 15,
+     "equipment": {
+      "armor": [],
+      "weapon": ""
+     }
+    },
+    {
+     "entity_id": "minecraft:zombie_villager",
+     "weight": 10,
+     "equipment": {
+      "armor": [
+       "minecraft:chainmail_helmet",
+       "minecraft:chainmail_chestplate"
+      ],
+      "weapon": "minecraft:stone_sword"
+     }
+    },
+    {
+     "entity_id": "minecraft:husk",
+     "weight": 40,
+     "equipment": {
+      "armor": [
+       "minecraft:iron_helmet",
+       "minecraft:iron_chestplate",
+       "minecraft:iron_leggings",
+       "minecraft:iron_boots"
+      ],
+      "weapon": "minecraft:iron_axe"
+     }
+    }
+   ]
+  }
+ ],
+ "medical_waves": [],
+ "recipes": {
+  "fuse": {
+   "enabled": true,
+   "shapeless": false,
+   "pattern": [
+    "C",
+    "R",
+    "C"
+   ],
+   "key": {
+    "C": "minecraft:copper_ingot",
+    "R": "minecraft:redstone"
+   },
+   "ingredients": [],
+   "result": "supplycrates:fuse",
+   "result_count": 2
+  },
+  "locked_airdrop_flare_gun": {
+   "enabled": true,
+   "shapeless": false,
+   "pattern": [
+    "IGI",
+    "IRI",
+    " S "
+   ],
+   "key": {
+    "I": "minecraft:iron_ingot",
+    "G": "minecraft:gunpowder",
+    "R": "minecraft:redstone",
+    "S": "minecraft:stick"
+   },
+   "ingredients": [],
+   "result": "supplycrates:locked_airdrop_flare_gun",
+   "result_count": 1
+  },
+  "medical_drop_flare_gun": {
+   "enabled": true,
+   "shapeless": false,
+   "pattern": [
+    "IGI",
+    "IRI",
+    " S "
+   ],
+   "key": {
+    "I": "minecraft:iron_ingot",
+    "G": "minecraft:glowstone_dust",
+    "R": "minecraft:redstone",
+    "S": "minecraft:stick"
+   },
+   "ingredients": [],
+   "result": "supplycrates:medical_drop_flare_gun",
+   "result_count": 1
+  }
+ }
+}

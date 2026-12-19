@@ -1,12 +1,12 @@
 # Outfits
 
-BankaiMC's outfit pieces are wearable armour with their own bonuses. They show up on your character as robes, a haori, sandals and a hat rather than as armour plates.
+BankaiMC's outfit pieces are wearable armor with their own bonuses. They show up on your character as robes, a haori, sandals and a hat rather than as armor plates.
 
 {{ items bankaimc:shinigami_robe bankaimc:shinigami_hakama bankaimc:waraji_sandals bankaimc:captain_haori bankaimc:kenpachi_haori bankaimc:urahara_hat }}
 
 ## Bonuses
 
-| Piece | Slot | Armour | Toughness | Bonus |
+| Piece | Slot | Armor | Toughness | Bonus |
 |---|---|---|---|---|
 | {{ item bankaimc:shinigami_robe }} | Chest | 5 | 0 | Part of the Shinigami set |
 | {{ item bankaimc:shinigami_hakama }} | Legs | 4 | 0 | Part of the Shinigami set |

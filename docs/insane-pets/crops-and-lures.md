@@ -24,10 +24,10 @@ The four **easy** seeds are made from Wheat Seeds. Each **hard** seed is crafted
 Pet crops are planted on farmland like wheat and have four growth stages. A fully grown crop drops **1 crop and its seeds back**.
 
 - **Bone meal never works** on pet crops.
-- Each crop grows **twice as fast in its favourite spot** (the seed tooltip says where).
+- Each crop grows **twice as fast in its favorite spot** (the seed tooltip says where).
 - The four hard crops grow more slowly than wheat by default.
 
-| Crop | Favourite spot (2× speed) | Default growth speed |
+| Crop | Favorite spot (2× speed) | Default growth speed |
 |---|---|---|
 | {{ item petmod:frostbloom }} | Snowy biomes | Same as wheat |
 | {{ item petmod:cloudpuff }} | High up: y 100 and above | Same as wheat |

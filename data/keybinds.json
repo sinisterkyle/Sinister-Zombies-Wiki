@@ -1,0 +1,1238 @@
+[
+ {
+  "mod": "Minecraft",
+  "id": "key.attack",
+  "label": "Attack/Destroy",
+  "key": "key.mouse.left"
+ },
+ {
+  "mod": "Minecraft",
+  "id": "key.use",
+  "label": "Use Item/Place Block",
+  "key": "key.mouse.right"
+ },
+ {
+  "mod": "Minecraft",
+  "id": "key.forward",
+  "label": "Walk Forwards",
+  "key": "key.keyboard.w"
+ },
+ {
+  "mod": "Minecraft",
+  "id": "key.left",
+  "label": "Strafe Left",
+  "key": "key.keyboard.a"
+ },
+ {
+  "mod": "Minecraft",
+  "id": "key.back",
+  "label": "Walk Backwards",
+  "key": "key.keyboard.s"
+ },
+ {
+  "mod": "Minecraft",
+  "id": "key.right",
+  "label": "Strafe Right",
+  "key": "key.keyboard.d"
+ },
+ {
+  "mod": "Minecraft",
+  "id": "key.jump",
+  "label": "Jump",
+  "key": "key.keyboard.space"
+ },
+ {
+  "mod": "Minecraft",
+  "id": "key.sneak",
+  "label": "Sneak",
+  "key": "key.keyboard.left.shift"
+ },
+ {
+  "mod": "Minecraft",
+  "id": "key.sprint",
+  "label": "Sprint",
+  "key": "key.keyboard.left.control"
+ },
+ {
+  "mod": "Minecraft",
+  "id": "key.drop",
+  "label": "Drop Selected Item",
+  "key": "key.keyboard.q"
+ },
+ {
+  "mod": "Minecraft",
+  "id": "key.inventory",
+  "label": "Open/Close Inventory",
+  "key": "key.keyboard.e"
+ },
+ {
+  "mod": "Minecraft",
+  "id": "key.chat",
+  "label": "Open Chat",
+  "key": "key.keyboard.t"
+ },
+ {
+  "mod": "Minecraft",
+  "id": "key.playerlist",
+  "label": "List Players",
+  "key": "key.keyboard.tab"
+ },
+ {
+  "mod": "Minecraft",
+  "id": "key.pickItem",
+  "label": "Pick Block",
+  "key": "key.mouse.middle"
+ },
+ {
+  "mod": "Minecraft",
+  "id": "key.command",
+  "label": "Open Command",
+  "key": "key.keyboard.slash"
+ },
+ {
+  "mod": "Minecraft",
+  "id": "key.socialInteractions",
+  "label": "Social Interactions Screen",
+  "key": "key.keyboard.p"
+ },
+ {
+  "mod": "Minecraft",
+  "id": "key.screenshot",
+  "label": "Take Screenshot",
+  "key": "key.keyboard.f2"
+ },
+ {
+  "mod": "Minecraft",
+  "id": "key.togglePerspective",
+  "label": "Toggle Perspective",
+  "key": "key.keyboard.f5"
+ },
+ {
+  "mod": "Minecraft",
+  "id": "key.smoothCamera",
+  "label": "Toggle Cinematic Camera",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Minecraft",
+  "id": "key.fullscreen",
+  "label": "Toggle Fullscreen",
+  "key": "key.keyboard.f11"
+ },
+ {
+  "mod": "Minecraft",
+  "id": "key.spectatorOutlines",
+  "label": "Highlight Players (Spectators)",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Minecraft",
+  "id": "key.swapOffhand",
+  "label": "Swap Item With Offhand",
+  "key": "key.keyboard.f"
+ },
+ {
+  "mod": "Minecraft",
+  "id": "key.saveToolbarActivator",
+  "label": "Save Hotbar Activator",
+  "key": "key.keyboard.c"
+ },
+ {
+  "mod": "Minecraft",
+  "id": "key.loadToolbarActivator",
+  "label": "Load Hotbar Activator",
+  "key": "key.keyboard.x"
+ },
+ {
+  "mod": "Minecraft",
+  "id": "key.advancements",
+  "label": "Advancements",
+  "key": "key.keyboard.l"
+ },
+ {
+  "mod": "Minecraft",
+  "id": "key.hotbar.1",
+  "label": "Hotbar Slot 1",
+  "key": "key.keyboard.1"
+ },
+ {
+  "mod": "Minecraft",
+  "id": "key.hotbar.2",
+  "label": "Hotbar Slot 2",
+  "key": "key.keyboard.2"
+ },
+ {
+  "mod": "Minecraft",
+  "id": "key.hotbar.3",
+  "label": "Hotbar Slot 3",
+  "key": "key.keyboard.3"
+ },
+ {
+  "mod": "Minecraft",
+  "id": "key.hotbar.4",
+  "label": "Hotbar Slot 4",
+  "key": "key.keyboard.4"
+ },
+ {
+  "mod": "Minecraft",
+  "id": "key.hotbar.5",
+  "label": "Hotbar Slot 5",
+  "key": "key.keyboard.5"
+ },
+ {
+  "mod": "Minecraft",
+  "id": "key.hotbar.6",
+  "label": "Hotbar Slot 6",
+  "key": "key.keyboard.6"
+ },
+ {
+  "mod": "Minecraft",
+  "id": "key.hotbar.7",
+  "label": "Hotbar Slot 7",
+  "key": "key.keyboard.7"
+ },
+ {
+  "mod": "Minecraft",
+  "id": "key.hotbar.8",
+  "label": "Hotbar Slot 8",
+  "key": "key.keyboard.8"
+ },
+ {
+  "mod": "Minecraft",
+  "id": "key.hotbar.9",
+  "label": "Hotbar Slot 9",
+  "key": "key.keyboard.9"
+ },
+ {
+  "mod": "Immersive Aircraft",
+  "id": "key.immersive_aircraft.fallback_control_left",
+  "label": "Left",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Immersive Aircraft",
+  "id": "key.immersive_aircraft.fallback_control_right",
+  "label": "Right",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Immersive Aircraft",
+  "id": "key.immersive_aircraft.fallback_control_forward",
+  "label": "Forward",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Immersive Aircraft",
+  "id": "key.immersive_aircraft.fallback_control_backward",
+  "label": "Backward",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Immersive Aircraft",
+  "id": "key.immersive_aircraft.fallback_control_up",
+  "label": "Up",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Immersive Aircraft",
+  "id": "key.immersive_aircraft.fallback_control_down",
+  "label": "Down",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Immersive Aircraft",
+  "id": "key.immersive_aircraft.fallback_control_pull",
+  "label": "Pull Controller",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Immersive Aircraft",
+  "id": "key.immersive_aircraft.fallback_control_push",
+  "label": "Push Controller",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Immersive Aircraft",
+  "id": "key.immersive_aircraft.fallback_use",
+  "label": "Use weapon/mount",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Immersive Aircraft",
+  "id": "key.immersive_aircraft.dismount",
+  "label": "Dismount",
+  "key": "key.keyboard.r"
+ },
+ {
+  "mod": "Immersive Aircraft",
+  "id": "key.immersive_aircraft.boost",
+  "label": "Rocket boost",
+  "key": "key.keyboard.b"
+ },
+ {
+  "mod": "Xaero's World Map",
+  "id": "gui.xaero_open_map",
+  "label": "Open World Map",
+  "key": "key.keyboard.m"
+ },
+ {
+  "mod": "Xaero's World Map",
+  "id": "gui.xaero_open_settings",
+  "label": "Open Settings",
+  "key": "key.keyboard.right.bracket"
+ },
+ {
+  "mod": "Xaero's World Map",
+  "id": "gui.xaero_world_map_server_settings",
+  "label": "Open Server Settings",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Xaero's World Map",
+  "id": "gui.xaero_map_zoom_in",
+  "label": "Zoom In (alternative)",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Xaero's World Map",
+  "id": "gui.xaero_map_zoom_out",
+  "label": "Zoom Out (alternative)",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Xaero's World Map",
+  "id": "gui.xaero_quick_confirm",
+  "label": "Quick Manual Confirmation",
+  "key": "key.keyboard.right.shift"
+ },
+ {
+  "mod": "Xaero's World Map",
+  "id": "gui.xaero_toggle_dimension",
+  "label": "Toggle Dimension",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Sophisticated Backpacks",
+  "id": "keybind.sophisticatedbackpacks.open_backpack",
+  "label": "Open Backpack",
+  "key": "key.keyboard.b"
+ },
+ {
+  "mod": "Sophisticated Backpacks",
+  "id": "keybind.sophisticatedbackpacks.inventory_interaction",
+  "label": "Run Inventory Interaction Upgrades",
+  "key": "key.keyboard.c"
+ },
+ {
+  "mod": "Sophisticated Backpacks",
+  "id": "keybind.sophisticatedbackpacks.tool_swap",
+  "label": "Swap tool based on current block/entity",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Sophisticated Backpacks",
+  "id": "keybind.sophisticatedbackpacks.sort",
+  "label": "Sort Backpack",
+  "key": "key.mouse.middle"
+ },
+ {
+  "mod": "Sophisticated Backpacks",
+  "id": "keybind.sophisticatedbackpacks.toggle_upgrade_1",
+  "label": "Switch Upgrade in the 1st Slot On/Off",
+  "key": "key.keyboard.z:ALT"
+ },
+ {
+  "mod": "Sophisticated Backpacks",
+  "id": "keybind.sophisticatedbackpacks.toggle_upgrade_2",
+  "label": "Switch Upgrade in the 2nd Slot On/Off",
+  "key": "key.keyboard.x:ALT"
+ },
+ {
+  "mod": "Sophisticated Backpacks",
+  "id": "keybind.sophisticatedbackpacks.toggle_upgrade_3",
+  "label": "Switch Upgrade in the 3rd Slot On/Off",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Sophisticated Backpacks",
+  "id": "keybind.sophisticatedbackpacks.toggle_upgrade_4",
+  "label": "Switch Upgrade in the 4th Slot On/Off",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Sophisticated Backpacks",
+  "id": "keybind.sophisticatedbackpacks.toggle_upgrade_5",
+  "label": "Switch Upgrade in the 5th Slot On/Off",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "K-Turrets",
+  "id": "Highlight drone locations",
+  "label": "Highlight drone locations",
+  "key": "key.keyboard.k"
+ },
+ {
+  "mod": "Cadmus",
+  "id": "key.cadmus.open_claim_map",
+  "label": "Open Claim Map",
+  "key": "key.keyboard.m"
+ },
+ {
+  "mod": "Pet Mod",
+  "id": "key.petmod.pet_menu",
+  "label": "Pet Menu",
+  "key": "key.keyboard.p"
+ },
+ {
+  "mod": "Walkie-Talkie",
+  "id": "key.walkietalkie.activate",
+  "label": "On/Off",
+  "key": "key.keyboard.b"
+ },
+ {
+  "mod": "Chunk Loaders",
+  "id": "chunkloaders.keys.open_screen",
+  "label": "View Chunk Loaders",
+  "key": "key.keyboard.c"
+ },
+ {
+  "mod": "Create: Copycats+",
+  "id": "keyinfo.copycats.fill_copycat",
+  "label": "Fill Copycat with Material",
+  "key": "key.keyboard.left.alt"
+ },
+ {
+  "mod": "Just Enough Items",
+  "id": "key.jei.cheatOneItem2",
+  "label": "Cheat One Item (Alternate)",
+  "key": "key.mouse.right"
+ },
+ {
+  "mod": "Just Enough Items",
+  "id": "key.jei.focusSearch",
+  "label": "Select Search Bar",
+  "key": "key.keyboard.f:CONTROL"
+ },
+ {
+  "mod": "Just Enough Items",
+  "id": "key.jei.previousPage",
+  "label": "Previous Page",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Just Enough Items",
+  "id": "key.jei.clearSearchBar",
+  "label": "Clear Search Filter",
+  "key": "key.mouse.right"
+ },
+ {
+  "mod": "Just Enough Items",
+  "id": "key.jei.transferRecipeGui",
+  "label": "Craft Hovered Recipe (One)",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Just Enough Items",
+  "id": "key.jei.previousSearch",
+  "label": "Previous Search",
+  "key": "key.keyboard.up:ALT"
+ },
+ {
+  "mod": "Just Enough Items",
+  "id": "key.jei.cheatOneItem",
+  "label": "Cheat One Item",
+  "key": "key.mouse.left"
+ },
+ {
+  "mod": "Just Enough Items",
+  "id": "key.jei.toggleCheatModeConfigButton",
+  "label": "Toggle Cheat Mode",
+  "key": "key.mouse.left:CONTROL"
+ },
+ {
+  "mod": "Just Enough Items",
+  "id": "key.jei.maxTransferRecipeBookmark",
+  "label": "Craft Bookmarked Recipe (Many)",
+  "key": "key.mouse.left:CONTROL"
+ },
+ {
+  "mod": "Just Enough Items",
+  "id": "key.jei.toggleHideIngredientsWhenNotSearching",
+  "label": "Toggle Hide Ingredients When Not Searching",
+  "key": "key.mouse.right:CONTROL"
+ },
+ {
+  "mod": "Just Enough Items",
+  "id": "key.jei.quickMove",
+  "label": "Quick Move Ghost Item",
+  "key": "key.mouse.left:SHIFT"
+ },
+ {
+  "mod": "Just Enough Items",
+  "id": "key.jei.toggleWildcardHideIngredient",
+  "label": "Hide Ingredient (With Wildcard)",
+  "key": "key.mouse.right:CONTROL"
+ },
+ {
+  "mod": "Just Enough Items",
+  "id": "key.jei.previousCategory",
+  "label": "Previous Recipe Category",
+  "key": "key.keyboard.page.up:SHIFT"
+ },
+ {
+  "mod": "Just Enough Items",
+  "id": "key.jei.nextPage",
+  "label": "Next Page",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Just Enough Items",
+  "id": "key.jei.bookmark",
+  "label": "Add/Remove Bookmark",
+  "key": "key.keyboard.a"
+ },
+ {
+  "mod": "Just Enough Items",
+  "id": "key.jei.nextSearch",
+  "label": "Next Search",
+  "key": "key.keyboard.down:ALT"
+ },
+ {
+  "mod": "Just Enough Items",
+  "id": "key.jei.cheatItemStackToInventory",
+  "label": "Cheat One Stack to Inventory",
+  "key": "key.mouse.left:ALT"
+ },
+ {
+  "mod": "Just Enough Items",
+  "id": "key.jei.cheatItemStack2",
+  "label": "Cheat One Stack (Alternate)",
+  "key": "key.mouse.middle"
+ },
+ {
+  "mod": "Just Enough Items",
+  "id": "key.jei.pauseRecipeCycling",
+  "label": "Pause Recipe Ingredient Cycling",
+  "key": "key.keyboard.left.shift"
+ },
+ {
+  "mod": "Just Enough Items",
+  "id": "key.jei.recipeForward",
+  "label": "Next Recipe",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Just Enough Items",
+  "id": "key.jei.cheatOneItemToInventory",
+  "label": "Cheat One Item to Inventory",
+  "key": "key.mouse.right:ALT"
+ },
+ {
+  "mod": "Just Enough Items",
+  "id": "key.jei.previousRecipePage",
+  "label": "Previous Recipe Page",
+  "key": "key.keyboard.page.up"
+ },
+ {
+  "mod": "Just Enough Items",
+  "id": "key.jei.showRecipe",
+  "label": "Show Recipe for Hovered Ingredient",
+  "key": "key.keyboard.r"
+ },
+ {
+  "mod": "Just Enough Items",
+  "id": "key.jei.toggleCheatMode",
+  "label": "Toggle Cheat Mode",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Just Enough Items",
+  "id": "key.jei.toggleHideIngredient",
+  "label": "Hide Ingredient",
+  "key": "key.mouse.left:CONTROL"
+ },
+ {
+  "mod": "Just Enough Items",
+  "id": "key.jei.showRecipe2",
+  "label": "Show Recipe for Hovered Ingredient (Alternate)",
+  "key": "key.mouse.left"
+ },
+ {
+  "mod": "Just Enough Items",
+  "id": "key.jei.toggleBookmarkOverlay",
+  "label": "Show/Hide Bookmarked Ingredients",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Just Enough Items",
+  "id": "key.jei.showUses2",
+  "label": "Show Uses for Hovered Ingredient (Alternate)",
+  "key": "key.mouse.right"
+ },
+ {
+  "mod": "Just Enough Items",
+  "id": "key.jei.maxTransferRecipeGui",
+  "label": "Craft Hovered Recipe (Many)",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Just Enough Items",
+  "id": "key.jei.nextCategory",
+  "label": "Next Recipe Category",
+  "key": "key.keyboard.page.down:SHIFT"
+ },
+ {
+  "mod": "Just Enough Items",
+  "id": "key.jei.toggleOverlay",
+  "label": "Show/Hide JEI Overlays",
+  "key": "key.keyboard.o:CONTROL"
+ },
+ {
+  "mod": "Just Enough Items",
+  "id": "key.jei.nextRecipePage",
+  "label": "Next Recipe Page",
+  "key": "key.keyboard.page.down"
+ },
+ {
+  "mod": "Just Enough Items",
+  "id": "key.jei.transferRecipeBookmark",
+  "label": "Craft Bookmarked Recipe (One)",
+  "key": "key.mouse.left:SHIFT"
+ },
+ {
+  "mod": "Just Enough Items",
+  "id": "key.jei.cheatItemStack",
+  "label": "Cheat One Stack",
+  "key": "key.mouse.left:SHIFT"
+ },
+ {
+  "mod": "Just Enough Items",
+  "id": "key.jei.closeRecipeGui",
+  "label": "Close Recipes GUI",
+  "key": "key.keyboard.escape"
+ },
+ {
+  "mod": "Just Enough Items",
+  "id": "key.jei.shareToChat",
+  "label": "Share Item to Chat",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Just Enough Items",
+  "id": "key.jei.showUses",
+  "label": "Show Uses for Hovered Ingredient",
+  "key": "key.keyboard.u"
+ },
+ {
+  "mod": "Just Enough Items",
+  "id": "key.jei.toggleEditMode",
+  "label": "Toggle Hide Ingredients Mode",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Just Enough Items",
+  "id": "key.jei.copy.recipe.id",
+  "label": "Copy Recipe ID to Clipboard",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Just Enough Items",
+  "id": "key.jei.recipeBack",
+  "label": "Previous Recipe",
+  "key": "key.keyboard.backspace"
+ },
+ {
+  "mod": "Timeless & Classics Guns: Zero",
+  "id": "key.tacz.unload.desc",
+  "label": "Unload Ammo",
+  "key": "key.keyboard.r:ALT"
+ },
+ {
+  "mod": "Timeless & Classics Guns: Zero",
+  "id": "key.tacz.aim.desc",
+  "label": "Aim",
+  "key": "key.mouse.right"
+ },
+ {
+  "mod": "Timeless & Classics Guns: Zero",
+  "id": "key.tacz.crawl.desc",
+  "label": "Crawl",
+  "key": "key.keyboard.c"
+ },
+ {
+  "mod": "Timeless & Classics Guns: Zero",
+  "id": "key.tacz.reload.desc",
+  "label": "Reload",
+  "key": "key.keyboard.r"
+ },
+ {
+  "mod": "Timeless & Classics Guns: Zero",
+  "id": "key.tacz.inspect.desc",
+  "label": "Inspect",
+  "key": "key.keyboard.h"
+ },
+ {
+  "mod": "Timeless & Classics Guns: Zero",
+  "id": "key.tacz.fire_select.desc",
+  "label": "Fire Select",
+  "key": "key.keyboard.g"
+ },
+ {
+  "mod": "Timeless & Classics Guns: Zero",
+  "id": "key.tacz.melee.desc",
+  "label": "Melee",
+  "key": "key.keyboard.v"
+ },
+ {
+  "mod": "Timeless & Classics Guns: Zero",
+  "id": "key.tacz.zoom.desc",
+  "label": "Zoom",
+  "key": "key.keyboard.v"
+ },
+ {
+  "mod": "Timeless & Classics Guns: Zero",
+  "id": "key.tacz.interact.desc",
+  "label": "Interact With Gun",
+  "key": "key.keyboard.o"
+ },
+ {
+  "mod": "Timeless & Classics Guns: Zero",
+  "id": "key.tacz.refit.desc",
+  "label": "Refit",
+  "key": "key.keyboard.z"
+ },
+ {
+  "mod": "Timeless & Classics Guns: Zero",
+  "id": "key.tacz.open_config.desc",
+  "label": "Open TAC Config",
+  "key": "key.keyboard.t:ALT"
+ },
+ {
+  "mod": "Timeless & Classics Guns: Zero",
+  "id": "key.tacz.shoot.desc",
+  "label": "Shoot",
+  "key": "key.mouse.left"
+ },
+ {
+  "mod": "SportsMC",
+  "id": "key.sportsmc.open_hub",
+  "label": "Open SportsMC Menu",
+  "key": "key.keyboard.m"
+ },
+ {
+  "mod": "SportsMC",
+  "id": "key.sportsmc.juke_left",
+  "label": "Juke Left",
+  "key": "key.keyboard.z"
+ },
+ {
+  "mod": "SportsMC",
+  "id": "key.sportsmc.juke_right",
+  "label": "Juke Right",
+  "key": "key.keyboard.c"
+ },
+ {
+  "mod": "SportsMC",
+  "id": "key.sportsmc.handoff",
+  "label": "Hand Off",
+  "key": "key.keyboard.g"
+ },
+ {
+  "mod": "SportsMC",
+  "id": "key.sportsmc.cycle_play",
+  "label": "Change Play (pre-snap)",
+  "key": "key.keyboard.r"
+ },
+ {
+  "mod": "Argonauts",
+  "id": "key.argonauts.open_party_chat",
+  "label": "Open Party Chat",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Argonauts",
+  "id": "key.argonauts.open_guild_chat",
+  "label": "Open Guild Chat",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Simple Voice Chat",
+  "id": "key.push_to_talk",
+  "label": "Push To Talk",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Simple Voice Chat",
+  "id": "key.whisper",
+  "label": "Whisper",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Simple Voice Chat",
+  "id": "key.mute_microphone",
+  "label": "Mute Microphone",
+  "key": "key.keyboard.m"
+ },
+ {
+  "mod": "Simple Voice Chat",
+  "id": "key.disable_voice_chat",
+  "label": "Disable Voice Chat",
+  "key": "key.keyboard.n"
+ },
+ {
+  "mod": "Simple Voice Chat",
+  "id": "key.hide_icons",
+  "label": "Hide Voice Chat Icons",
+  "key": "key.keyboard.h"
+ },
+ {
+  "mod": "Simple Voice Chat",
+  "id": "key.voice_chat",
+  "label": "Voice Chat GUI",
+  "key": "key.keyboard.v"
+ },
+ {
+  "mod": "Simple Voice Chat",
+  "id": "key.voice_chat_settings",
+  "label": "Voice Chat Settings",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Simple Voice Chat",
+  "id": "key.voice_chat_group",
+  "label": "Voice Chat Group",
+  "key": "key.keyboard.g"
+ },
+ {
+  "mod": "Simple Voice Chat",
+  "id": "key.voice_chat_toggle_recording",
+  "label": "Toggle Recording",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Simple Voice Chat",
+  "id": "key.voice_chat_adjust_volumes",
+  "label": "Adjust Volumes",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Create: Steam 'n' Rails",
+  "id": "railways.keyinfo.bogey_menu",
+  "label": "Open Bogey Menu",
+  "key": "key.keyboard.left.alt"
+ },
+ {
+  "mod": "Create: Steam 'n' Rails",
+  "id": "railways.keyinfo.cycle_menu",
+  "label": "Open Cycle Menu",
+  "key": "key.keyboard.left.alt"
+ },
+ {
+  "mod": "Better Combat",
+  "id": "keybinds.bettercombat.feint",
+  "label": "Feint",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Better Combat",
+  "id": "keybinds.bettercombat.toggle_mine_with_weapons",
+  "label": "Toggle Mine with weapons",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Combat Roll",
+  "id": "keybinds.combatroll.roll",
+  "label": "Roll",
+  "key": "key.keyboard.r"
+ },
+ {
+  "mod": "Jade",
+  "id": "key.jade.config",
+  "label": "Open Config",
+  "key": "key.keyboard.keypad.0"
+ },
+ {
+  "mod": "Jade",
+  "id": "key.jade.show_overlay",
+  "label": "Show Overlay",
+  "key": "key.keyboard.keypad.1"
+ },
+ {
+  "mod": "Jade",
+  "id": "key.jade.toggle_liquid",
+  "label": "Toggle Fluid",
+  "key": "key.keyboard.keypad.2"
+ },
+ {
+  "mod": "Jade",
+  "id": "key.jade.show_recipes",
+  "label": "Show Recipes",
+  "key": "key.keyboard.keypad.3"
+ },
+ {
+  "mod": "Jade",
+  "id": "key.jade.show_uses",
+  "label": "Show Uses",
+  "key": "key.keyboard.keypad.4"
+ },
+ {
+  "mod": "Jade",
+  "id": "key.jade.narrate",
+  "label": "Narrate",
+  "key": "key.keyboard.keypad.5"
+ },
+ {
+  "mod": "Jade",
+  "id": "key.jade.show_details",
+  "label": "Show Details",
+  "key": "key.keyboard.left.shift"
+ },
+ {
+  "mod": "Shoulder Surfing Reloaded",
+  "id": "key.shouldersurfing.adjust_camera_left",
+  "label": "Adjust Camera Left",
+  "key": "key.keyboard.left"
+ },
+ {
+  "mod": "Shoulder Surfing Reloaded",
+  "id": "key.shouldersurfing.adjust_camera_right",
+  "label": "Adjust Camera Right",
+  "key": "key.keyboard.right"
+ },
+ {
+  "mod": "Shoulder Surfing Reloaded",
+  "id": "key.shouldersurfing.adjust_camera_in",
+  "label": "Adjust Camera In",
+  "key": "key.keyboard.up"
+ },
+ {
+  "mod": "Shoulder Surfing Reloaded",
+  "id": "key.shouldersurfing.adjust_camera_out",
+  "label": "Adjust Camera Out",
+  "key": "key.keyboard.down"
+ },
+ {
+  "mod": "Shoulder Surfing Reloaded",
+  "id": "key.shouldersurfing.adjust_camera_up",
+  "label": "Adjust Camera Up",
+  "key": "key.keyboard.page.up"
+ },
+ {
+  "mod": "Shoulder Surfing Reloaded",
+  "id": "key.shouldersurfing.adjust_camera_down",
+  "label": "Adjust Camera Down",
+  "key": "key.keyboard.page.down"
+ },
+ {
+  "mod": "Shoulder Surfing Reloaded",
+  "id": "key.shouldersurfing.swap_shoulder",
+  "label": "Swap Shoulder",
+  "key": "key.keyboard.o"
+ },
+ {
+  "mod": "Shoulder Surfing Reloaded",
+  "id": "key.shouldersurfing.toggle_perspective",
+  "label": "Toggle Perspective",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Shoulder Surfing Reloaded",
+  "id": "key.shouldersurfing.free_look",
+  "label": "Free Look",
+  "key": "key.keyboard.left.alt"
+ },
+ {
+  "mod": "Shoulder Surfing Reloaded",
+  "id": "key.shouldersurfing.toggle_camera_coupling",
+  "label": "Toggle Camera Coupling",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "BankaiMC",
+  "id": "key.bankaimc.release",
+  "label": "Release (Shikai / Bankai / Seal)",
+  "key": "key.keyboard.r"
+ },
+ {
+  "mod": "BankaiMC",
+  "id": "key.bankaimc.ability",
+  "label": "Use Zanpakuto Ability",
+  "key": "key.keyboard.v"
+ },
+ {
+  "mod": "Ultimate Car Mod",
+  "id": "key.car_forward",
+  "label": "Forward",
+  "key": "key.keyboard.w"
+ },
+ {
+  "mod": "Ultimate Car Mod",
+  "id": "key.car_back",
+  "label": "Backwards",
+  "key": "key.keyboard.s"
+ },
+ {
+  "mod": "Ultimate Car Mod",
+  "id": "key.car_left",
+  "label": "Left",
+  "key": "key.keyboard.a"
+ },
+ {
+  "mod": "Ultimate Car Mod",
+  "id": "key.car_right",
+  "label": "Right",
+  "key": "key.keyboard.d"
+ },
+ {
+  "mod": "Ultimate Car Mod",
+  "id": "key.car_gui",
+  "label": "Open Car GUI",
+  "key": "key.keyboard.i"
+ },
+ {
+  "mod": "Ultimate Car Mod",
+  "id": "key.car_start",
+  "label": "Start Car Engine",
+  "key": "key.keyboard.r"
+ },
+ {
+  "mod": "Ultimate Car Mod",
+  "id": "key.car_horn",
+  "label": "Horn",
+  "key": "key.keyboard.h"
+ },
+ {
+  "mod": "Ultimate Car Mod",
+  "id": "key.center_car",
+  "label": "Center Car rotation",
+  "key": "key.keyboard.space"
+ },
+ {
+  "mod": "Effortless Building",
+  "id": "key.effortlessbuilding.mode.desc",
+  "label": "Radial Menu",
+  "key": "key.keyboard.left.alt"
+ },
+ {
+  "mod": "Effortless Building",
+  "id": "key.effortlessbuilding.hud.desc",
+  "label": "Modifier Menu",
+  "key": "key.keyboard.keypad.add"
+ },
+ {
+  "mod": "Effortless Building",
+  "id": "key.effortlessbuilding.undo.desc",
+  "label": "Undo",
+  "key": "key.keyboard.z:CONTROL"
+ },
+ {
+  "mod": "Effortless Building",
+  "id": "key.effortlessbuilding.redo.desc",
+  "label": "Redo",
+  "key": "key.keyboard.y:CONTROL"
+ },
+ {
+  "mod": "Effortless Building",
+  "id": "key.effortlessbuilding.previous_build_mode.desc",
+  "label": "Activate Previous Build Mode",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Effortless Building",
+  "id": "key.effortlessbuilding.disable_build_mode_toggle.desc",
+  "label": "Toggle Disabled <> Previous Build Mode",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Create",
+  "id": "create.keyinfo.toolmenu",
+  "label": "Focus Schematic Overlay",
+  "key": "key.keyboard.left.alt"
+ },
+ {
+  "mod": "Create",
+  "id": "create.keyinfo.toolbelt",
+  "label": "Access Nearby Toolboxes",
+  "key": "key.keyboard.left.alt"
+ },
+ {
+  "mod": "Xaero's Minimap",
+  "id": "gui.xaero_minimap_settings",
+  "label": "Minimap Settings",
+  "key": "key.keyboard.y"
+ },
+ {
+  "mod": "Xaero's Minimap",
+  "id": "gui.xaero_minimap_server_profiles",
+  "label": "Minimap Server Settings",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Xaero's Minimap",
+  "id": "gui.xaero_zoom_in",
+  "label": "Zoom In Minimap",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Xaero's Minimap",
+  "id": "gui.xaero_zoom_out",
+  "label": "Zoom Out Minimap",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Xaero's Minimap",
+  "id": "gui.xaero_new_waypoint",
+  "label": "New Waypoint",
+  "key": "key.keyboard.b"
+ },
+ {
+  "mod": "Xaero's Minimap",
+  "id": "gui.xaero_waypoints_key",
+  "label": "Open Waypoint Screen",
+  "key": "key.keyboard.u"
+ },
+ {
+  "mod": "Xaero's Minimap",
+  "id": "gui.xaero_enlarge_map",
+  "label": "Enlarge Minimap",
+  "key": "key.keyboard.z"
+ },
+ {
+  "mod": "Xaero's Minimap",
+  "id": "gui.xaero_toggle_map",
+  "label": "Toggle Minimap",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Xaero's Minimap",
+  "id": "gui.xaero_toggle_waypoints",
+  "label": "Toggle In-World Waypoints",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Xaero's Minimap",
+  "id": "gui.xaero_toggle_map_waypoints",
+  "label": "Toggle On-Map Waypoints",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Xaero's Minimap",
+  "id": "gui.xaero_toggle_slime",
+  "label": "Toggle Slime Chunks",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Xaero's Minimap",
+  "id": "gui.xaero_toggle_grid",
+  "label": "Toggle Chunk Grid",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Xaero's Minimap",
+  "id": "gui.xaero_instant_waypoint",
+  "label": "Quick Waypoint",
+  "key": "key.keyboard.keypad.add"
+ },
+ {
+  "mod": "Xaero's Minimap",
+  "id": "gui.xaero_switch_waypoint_set",
+  "label": "Switch Waypoint Set",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Xaero's Minimap",
+  "id": "gui.xaero_display_all_sets",
+  "label": "Toggle All WP Sets Render",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Xaero's Minimap",
+  "id": "gui.xaero_toggle_light_overlay",
+  "label": "Toggle Light Overlay",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Xaero's Minimap",
+  "id": "gui.xaero_toggle_entity_radar",
+  "label": "Toggle Entity Radar",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Xaero's Minimap",
+  "id": "gui.xaero_reverse_entity_radar",
+  "label": "Reverse Radar Render Order",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Xaero's Minimap",
+  "id": "gui.xaero_toggle_manual_cave_mode",
+  "label": "Toggle Manual Cave Mode",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Xaero's Minimap",
+  "id": "gui.xaero_alternative_list_players",
+  "label": "\"List Players\" Alternative",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Xaero's Minimap",
+  "id": "gui.xaero_toggle_tracked_players_on_map",
+  "label": "Toggle Tracked Players On Map",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Xaero's Minimap",
+  "id": "gui.xaero_toggle_tracked_players_in_world",
+  "label": "Toggle Tracked Players In World",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Xaero's Minimap",
+  "id": "gui.xaero_toggle_pac_chunk_claims",
+  "label": "Toggle Chunk Claims",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "SecurityCraft",
+  "id": "key.securitycraft.cameraZoomIn",
+  "label": "Zoom In",
+  "key": "key.keyboard.equal"
+ },
+ {
+  "mod": "SecurityCraft",
+  "id": "key.securitycraft.cameraZoomOut",
+  "label": "Zoom Out",
+  "key": "key.keyboard.minus"
+ },
+ {
+  "mod": "SecurityCraft",
+  "id": "key.securitycraft.cameraEmitRedstone",
+  "label": "Toggle Redstone Output",
+  "key": "key.keyboard.r"
+ },
+ {
+  "mod": "SecurityCraft",
+  "id": "key.securitycraft.cameraActivateNightVision",
+  "label": "Toggle Night Vision",
+  "key": "key.keyboard.n"
+ },
+ {
+  "mod": "Just Zoom",
+  "id": "justzoom.keybinds.keybind.zoom",
+  "label": "Zoom",
+  "key": "key.keyboard.z"
+ },
+ {
+  "mod": "EntityCulling",
+  "id": "key.entityculling.toggle",
+  "label": "Debug toggle culling",
+  "key": "key.keyboard.unknown"
+ },
+ {
+  "mod": "Sinister Armory",
+  "id": "key.sinisterarmory.nvg",
+  "label": "Toggle Night Vision Goggles",
+  "key": "key.keyboard.x"
+ }
+]

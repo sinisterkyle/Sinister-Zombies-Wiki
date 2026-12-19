@@ -1,0 +1,1438 @@
+{
+ "drops": [
+  {
+   "mobs": [
+    "minecraft:zombie",
+    "minecraft:husk",
+    "minecraft:drowned",
+    "minecraft:zombified_piglin"
+   ],
+   "remove": "minecraft:rotten_flesh"
+  },
+  {
+   "mobs": [
+    "minecraft:zombie",
+    "minecraft:husk",
+    "minecraft:drowned",
+    "minecraft:zombified_piglin"
+   ],
+   "item": "minecraft:rotten_flesh",
+   "label": "",
+   "chance": 0.005,
+   "count": "1",
+   "player_only": false
+  },
+  {
+   "mobs": [
+    "minecraft:zombified_piglin"
+   ],
+   "remove": "minecraft:golden_sword"
+  },
+  {
+   "mobs": [
+    "minecraft:zombified_piglin"
+   ],
+   "item": "minecraft:golden_sword",
+   "label": "",
+   "chance": 0.01,
+   "count": "1",
+   "player_only": false
+  },
+  {
+   "mobs": [
+    "minecraft:zombie"
+   ],
+   "item": "tacz:ammo/45acp",
+   "label": "",
+   "chance": 0.0025,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "minecraft:zombie"
+   ],
+   "item": "tacz:ammo/12g",
+   "label": "",
+   "chance": 0.00125,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "minecraft:zombie"
+   ],
+   "item": "tacz:ammo/9mm",
+   "label": "",
+   "chance": 0.00375,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "minecraft:zombie"
+   ],
+   "item": "minecraft:gunpowder",
+   "label": "",
+   "chance": 0.125,
+   "count": "2-4",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "minecraft:zombie"
+   ],
+   "item": "minecraft:iron_nugget",
+   "label": "",
+   "chance": 0.1,
+   "count": "2-5",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "minecraft:zombie"
+   ],
+   "item": "minecraft:copper_ingot",
+   "label": "",
+   "chance": 0.075,
+   "count": "1-3",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "minecraft:zombie"
+   ],
+   "item": "create:zinc_nugget",
+   "label": "",
+   "chance": 0.003,
+   "count": "2-4",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "minecraft:zombie"
+   ],
+   "item": "minecraft:paper",
+   "label": "",
+   "chance": 0.005,
+   "count": "1-2",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "minecraft:zombie"
+   ],
+   "item": "minecraft:string",
+   "label": "",
+   "chance": 0.075,
+   "count": "2-4",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "minecraft:zombie"
+   ],
+   "item": "minecraft:redstone",
+   "label": "",
+   "chance": 0.00375,
+   "count": "2-4",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "minecraft:zombie"
+   ],
+   "item": "minecraft:leather",
+   "label": "",
+   "chance": 0.0025,
+   "count": "1-2",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "minecraft:zombie"
+   ],
+   "item": "minecraft:lapis_lazuli",
+   "label": "",
+   "chance": 0.00175,
+   "count": "2-4",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "minecraft:zombie"
+   ],
+   "item": "minecraft:glowstone_dust",
+   "label": "",
+   "chance": 0.00125,
+   "count": "2-4",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "minecraft:zombie"
+   ],
+   "item": "minecraft:amethyst_shard",
+   "label": "",
+   "chance": 0.00075,
+   "count": "1-3",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "minecraft:zombie"
+   ],
+   "item": "minecraft:ender_eye",
+   "label": "",
+   "chance": 0.00025,
+   "count": "1-2",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "minecraft:zombie"
+   ],
+   "item": "minecraft:shroomlight",
+   "label": "",
+   "chance": 0.000125,
+   "count": "1-2",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "minecraft:zombie"
+   ],
+   "item": "minecraft:crying_obsidian",
+   "label": "",
+   "chance": 2.5e-05,
+   "count": "1-2",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "minecraft:zombie"
+   ],
+   "item": "minecraft:end_crystal",
+   "label": "",
+   "chance": 5e-06,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:serpent_hollow",
+    "bankaimc:stalker_hollow",
+    "bankaimc:horned_hollow",
+    "bankaimc:cero_hollow",
+    "bankaimc:glutton_hollow"
+   ],
+   "item": "minecraft:enchanted_book",
+   "label": "Sharpness 5",
+   "chance": 0.04,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:serpent_hollow",
+    "bankaimc:stalker_hollow",
+    "bankaimc:horned_hollow",
+    "bankaimc:cero_hollow",
+    "bankaimc:glutton_hollow"
+   ],
+   "item": "minecraft:enchanted_book",
+   "label": "Protection 4",
+   "chance": 0.04,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:serpent_hollow",
+    "bankaimc:stalker_hollow",
+    "bankaimc:horned_hollow",
+    "bankaimc:cero_hollow",
+    "bankaimc:glutton_hollow"
+   ],
+   "item": "minecraft:enchanted_book",
+   "label": "Unbreaking 3",
+   "chance": 0.03,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:serpent_hollow",
+    "bankaimc:stalker_hollow",
+    "bankaimc:horned_hollow",
+    "bankaimc:cero_hollow",
+    "bankaimc:glutton_hollow"
+   ],
+   "item": "minecraft:enchanted_book",
+   "label": "Mending 1",
+   "chance": 0.0125,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:serpent_hollow",
+    "bankaimc:stalker_hollow",
+    "bankaimc:horned_hollow",
+    "bankaimc:cero_hollow",
+    "bankaimc:glutton_hollow"
+   ],
+   "item": "minecraft:enchanted_book",
+   "label": "Looting 3",
+   "chance": 0.02,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:serpent_hollow",
+    "bankaimc:stalker_hollow",
+    "bankaimc:horned_hollow",
+    "bankaimc:cero_hollow",
+    "bankaimc:glutton_hollow"
+   ],
+   "item": "minecraft:enchanted_book",
+   "label": "Power 5",
+   "chance": 0.025,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:serpent_hollow",
+    "bankaimc:stalker_hollow",
+    "bankaimc:horned_hollow",
+    "bankaimc:cero_hollow",
+    "bankaimc:glutton_hollow"
+   ],
+   "item": "minecraft:enchanted_book",
+   "label": "Fire Aspect 2",
+   "chance": 0.02,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:serpent_hollow",
+    "bankaimc:stalker_hollow",
+    "bankaimc:horned_hollow",
+    "bankaimc:cero_hollow",
+    "bankaimc:glutton_hollow"
+   ],
+   "item": "minecraft:enchanted_book",
+   "label": "Feather Falling 4",
+   "chance": 0.02,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:serpent_hollow",
+    "bankaimc:stalker_hollow",
+    "bankaimc:horned_hollow",
+    "bankaimc:cero_hollow",
+    "bankaimc:glutton_hollow"
+   ],
+   "item": "tacz:attachment/extended_mag_2",
+   "label": "",
+   "chance": 0.025,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:serpent_hollow",
+    "bankaimc:stalker_hollow",
+    "bankaimc:horned_hollow",
+    "bankaimc:cero_hollow",
+    "bankaimc:glutton_hollow"
+   ],
+   "item": "tacz:attachment/muzzle_silencer_ursus",
+   "label": "",
+   "chance": 0.02,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:serpent_hollow",
+    "bankaimc:stalker_hollow",
+    "bankaimc:horned_hollow",
+    "bankaimc:cero_hollow",
+    "bankaimc:glutton_hollow"
+   ],
+   "item": "tacz:attachment/scope_acog_ta31",
+   "label": "",
+   "chance": 0.015,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:serpent_hollow",
+    "bankaimc:stalker_hollow",
+    "bankaimc:horned_hollow",
+    "bankaimc:cero_hollow",
+    "bankaimc:glutton_hollow"
+   ],
+   "item": "tacz:attachment/laser_peq15",
+   "label": "",
+   "chance": 0.015,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:serpent_hollow",
+    "bankaimc:stalker_hollow",
+    "bankaimc:horned_hollow",
+    "bankaimc:cero_hollow",
+    "bankaimc:glutton_hollow"
+   ],
+   "item": "minecraft:ender_eye",
+   "label": "",
+   "chance": 0.02,
+   "count": "2-4",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:serpent_hollow",
+    "bankaimc:stalker_hollow",
+    "bankaimc:horned_hollow",
+    "bankaimc:cero_hollow",
+    "bankaimc:glutton_hollow"
+   ],
+   "item": "minecraft:shroomlight",
+   "label": "",
+   "chance": 0.01,
+   "count": "2-4",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:serpent_hollow",
+    "bankaimc:stalker_hollow",
+    "bankaimc:horned_hollow",
+    "bankaimc:cero_hollow",
+    "bankaimc:glutton_hollow"
+   ],
+   "item": "minecraft:crying_obsidian",
+   "label": "",
+   "chance": 0.005,
+   "count": "1-3",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:serpent_hollow",
+    "bankaimc:stalker_hollow",
+    "bankaimc:horned_hollow",
+    "bankaimc:cero_hollow",
+    "bankaimc:glutton_hollow"
+   ],
+   "item": "minecraft:end_crystal",
+   "label": "",
+   "chance": 0.001,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:serpent_hollow",
+    "bankaimc:stalker_hollow"
+   ],
+   "item": "tacz:attachment/extended_mag_3",
+   "label": "",
+   "chance": 0.02,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:serpent_hollow",
+    "bankaimc:stalker_hollow"
+   ],
+   "item": "tacz:attachment/muzzle_silencer_phantom_s1",
+   "label": "",
+   "chance": 0.015,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:serpent_hollow",
+    "bankaimc:stalker_hollow"
+   ],
+   "item": "tacz:attachment/scope_elcan_4x",
+   "label": "",
+   "chance": 0.0125,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:serpent_hollow",
+    "bankaimc:stalker_hollow"
+   ],
+   "item": "tacz:attachment/scope_hamr",
+   "label": "",
+   "chance": 0.01,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:serpent_hollow",
+    "bankaimc:stalker_hollow"
+   ],
+   "item": "tacz:attachment/muzzle_silencer_wraith",
+   "label": "",
+   "chance": 0.01,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:serpent_hollow",
+    "bankaimc:stalker_hollow"
+   ],
+   "item": "minecraft:enchanted_book",
+   "label": "Sharpness 5",
+   "chance": 0.01,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:serpent_hollow",
+    "bankaimc:stalker_hollow"
+   ],
+   "item": "minecraft:enchanted_book",
+   "label": "Protection 4",
+   "chance": 0.01,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:serpent_hollow",
+    "bankaimc:stalker_hollow"
+   ],
+   "item": "minecraft:enchanted_book",
+   "label": "Mending 1",
+   "chance": 0.0075,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:horned_hollow"
+   ],
+   "item": "bankaimc:steel_katana",
+   "label": "",
+   "chance": 0.02,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:horned_hollow"
+   ],
+   "item": "bankaimc:steel_hengdao",
+   "label": "",
+   "chance": 0.02,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:horned_hollow"
+   ],
+   "item": "bankaimc:steel_machete",
+   "label": "",
+   "chance": 0.02,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:horned_hollow"
+   ],
+   "item": "bankaimc:steel_shamshir",
+   "label": "",
+   "chance": 0.015,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:horned_hollow"
+   ],
+   "item": "bankaimc:steel_guduo",
+   "label": "",
+   "chance": 0.015,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:horned_hollow"
+   ],
+   "item": "bankaimc:steel_sword",
+   "label": "",
+   "chance": 0.015,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:horned_hollow"
+   ],
+   "item": "bankaimc:diamond_katana",
+   "label": "",
+   "chance": 0.01,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:horned_hollow"
+   ],
+   "item": "bankaimc:diamond_longsword",
+   "label": "",
+   "chance": 0.01,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:horned_hollow"
+   ],
+   "item": "tacz:attachment/scope_hamr",
+   "label": "",
+   "chance": 0.0125,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:horned_hollow"
+   ],
+   "item": "tacz:attachment/muzzle_silencer_wraith",
+   "label": "",
+   "chance": 0.0125,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:cero_hollow",
+    "bankaimc:glutton_hollow"
+   ],
+   "item": "bankaimc:diamond_katana",
+   "label": "",
+   "chance": 0.03,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:cero_hollow",
+    "bankaimc:glutton_hollow"
+   ],
+   "item": "bankaimc:diamond_hengdao",
+   "label": "",
+   "chance": 0.025,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:cero_hollow",
+    "bankaimc:glutton_hollow"
+   ],
+   "item": "bankaimc:diamond_machete",
+   "label": "",
+   "chance": 0.025,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:cero_hollow",
+    "bankaimc:glutton_hollow"
+   ],
+   "item": "bankaimc:diamond_longsword",
+   "label": "",
+   "chance": 0.025,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:cero_hollow",
+    "bankaimc:glutton_hollow"
+   ],
+   "item": "bankaimc:diamond_shamshir",
+   "label": "",
+   "chance": 0.02,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:cero_hollow",
+    "bankaimc:glutton_hollow"
+   ],
+   "item": "bankaimc:diamond_guduo",
+   "label": "",
+   "chance": 0.02,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:cero_hollow",
+    "bankaimc:glutton_hollow"
+   ],
+   "item": "bankaimc:netherite_katana",
+   "label": "",
+   "chance": 0.0125,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:cero_hollow",
+    "bankaimc:glutton_hollow"
+   ],
+   "item": "bankaimc:netherite_longsword",
+   "label": "",
+   "chance": 0.01,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:cero_hollow",
+    "bankaimc:glutton_hollow"
+   ],
+   "item": "bankaimc:netherite_striker",
+   "label": "",
+   "chance": 0.01,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:cero_hollow",
+    "bankaimc:glutton_hollow"
+   ],
+   "item": "tacz:gun/p320",
+   "label": "",
+   "chance": 0.01,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:cero_hollow",
+    "bankaimc:glutton_hollow"
+   ],
+   "item": "tacz:gun/m870",
+   "label": "",
+   "chance": 0.0075,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:cero_hollow",
+    "bankaimc:glutton_hollow"
+   ],
+   "item": "tacz:gun/ak47",
+   "label": "",
+   "chance": 0.0075,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:cero_hollow",
+    "bankaimc:glutton_hollow"
+   ],
+   "item": "tacz:gun/m4a1",
+   "label": "",
+   "chance": 0.0075,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:cero_hollow",
+    "bankaimc:glutton_hollow"
+   ],
+   "item": "minecraft:enchanted_book",
+   "label": "Mending 1",
+   "chance": 0.025,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:cero_hollow",
+    "bankaimc:glutton_hollow"
+   ],
+   "item": "minecraft:enchanted_book",
+   "label": "Looting 3",
+   "chance": 0.025,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "minecraft:skeleton",
+    "minecraft:spider",
+    "minecraft:creeper",
+    "minecraft:husk",
+    "minecraft:stray",
+    "minecraft:cave_spider",
+    "minecraft:witch",
+    "minecraft:pillager",
+    "minecraft:zombified_piglin",
+    "minecraft:zombie_horse",
+    "minecraft:wither_skeleton",
+    "minecraft:phantom",
+    "minecraft:vindicator",
+    "minecraft:zoglin",
+    "minecraft:ravager",
+    "minecraft:evoker",
+    "minecraft:piglin_brute",
+    "minecraft:drowned"
+   ],
+   "item": "tacz:ammo/45acp",
+   "label": "",
+   "chance": 0.000625,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "minecraft:skeleton",
+    "minecraft:spider",
+    "minecraft:creeper",
+    "minecraft:husk",
+    "minecraft:stray",
+    "minecraft:cave_spider",
+    "minecraft:witch",
+    "minecraft:pillager",
+    "minecraft:zombified_piglin",
+    "minecraft:zombie_horse",
+    "minecraft:wither_skeleton",
+    "minecraft:phantom",
+    "minecraft:vindicator",
+    "minecraft:zoglin",
+    "minecraft:ravager",
+    "minecraft:evoker",
+    "minecraft:piglin_brute",
+    "minecraft:drowned"
+   ],
+   "item": "tacz:ammo/12g",
+   "label": "",
+   "chance": 0.0003125,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "minecraft:skeleton",
+    "minecraft:spider",
+    "minecraft:creeper",
+    "minecraft:husk",
+    "minecraft:stray",
+    "minecraft:cave_spider",
+    "minecraft:witch",
+    "minecraft:pillager",
+    "minecraft:zombified_piglin",
+    "minecraft:zombie_horse",
+    "minecraft:wither_skeleton",
+    "minecraft:phantom",
+    "minecraft:vindicator",
+    "minecraft:zoglin",
+    "minecraft:ravager",
+    "minecraft:evoker",
+    "minecraft:piglin_brute",
+    "minecraft:drowned"
+   ],
+   "item": "tacz:ammo/9mm",
+   "label": "",
+   "chance": 0.0009375,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "minecraft:skeleton",
+    "minecraft:spider",
+    "minecraft:creeper",
+    "minecraft:husk",
+    "minecraft:stray",
+    "minecraft:cave_spider",
+    "minecraft:witch",
+    "minecraft:pillager",
+    "minecraft:zombified_piglin",
+    "minecraft:zombie_horse",
+    "minecraft:wither_skeleton",
+    "minecraft:phantom",
+    "minecraft:vindicator",
+    "minecraft:zoglin",
+    "minecraft:ravager",
+    "minecraft:evoker",
+    "minecraft:piglin_brute",
+    "minecraft:drowned"
+   ],
+   "item": "minecraft:gunpowder",
+   "label": "",
+   "chance": 0.03125,
+   "count": "2-4",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "minecraft:skeleton",
+    "minecraft:spider",
+    "minecraft:creeper",
+    "minecraft:husk",
+    "minecraft:stray",
+    "minecraft:cave_spider",
+    "minecraft:witch",
+    "minecraft:pillager",
+    "minecraft:zombified_piglin",
+    "minecraft:zombie_horse",
+    "minecraft:wither_skeleton",
+    "minecraft:phantom",
+    "minecraft:vindicator",
+    "minecraft:zoglin",
+    "minecraft:ravager",
+    "minecraft:evoker",
+    "minecraft:piglin_brute",
+    "minecraft:drowned"
+   ],
+   "item": "minecraft:iron_nugget",
+   "label": "",
+   "chance": 0.025,
+   "count": "2-5",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "minecraft:skeleton",
+    "minecraft:spider",
+    "minecraft:creeper",
+    "minecraft:husk",
+    "minecraft:stray",
+    "minecraft:cave_spider",
+    "minecraft:witch",
+    "minecraft:pillager",
+    "minecraft:zombified_piglin",
+    "minecraft:zombie_horse",
+    "minecraft:wither_skeleton",
+    "minecraft:phantom",
+    "minecraft:vindicator",
+    "minecraft:zoglin",
+    "minecraft:ravager",
+    "minecraft:evoker",
+    "minecraft:piglin_brute",
+    "minecraft:drowned"
+   ],
+   "item": "minecraft:copper_ingot",
+   "label": "",
+   "chance": 0.01875,
+   "count": "1-3",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "minecraft:skeleton",
+    "minecraft:spider",
+    "minecraft:creeper",
+    "minecraft:husk",
+    "minecraft:stray",
+    "minecraft:cave_spider",
+    "minecraft:witch",
+    "minecraft:pillager",
+    "minecraft:zombified_piglin",
+    "minecraft:zombie_horse",
+    "minecraft:wither_skeleton",
+    "minecraft:phantom",
+    "minecraft:vindicator",
+    "minecraft:zoglin",
+    "minecraft:ravager",
+    "minecraft:evoker",
+    "minecraft:piglin_brute",
+    "minecraft:drowned"
+   ],
+   "item": "minecraft:paper",
+   "label": "",
+   "chance": 0.001,
+   "count": "1-2",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "minecraft:skeleton",
+    "minecraft:spider",
+    "minecraft:creeper",
+    "minecraft:husk",
+    "minecraft:stray",
+    "minecraft:cave_spider",
+    "minecraft:witch",
+    "minecraft:pillager",
+    "minecraft:zombified_piglin",
+    "minecraft:zombie_horse",
+    "minecraft:wither_skeleton",
+    "minecraft:phantom",
+    "minecraft:vindicator",
+    "minecraft:zoglin",
+    "minecraft:ravager",
+    "minecraft:evoker",
+    "minecraft:piglin_brute",
+    "minecraft:drowned"
+   ],
+   "item": "minecraft:string",
+   "label": "",
+   "chance": 0.01875,
+   "count": "2-4",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "minecraft:skeleton",
+    "minecraft:spider",
+    "minecraft:creeper",
+    "minecraft:husk",
+    "minecraft:stray",
+    "minecraft:cave_spider",
+    "minecraft:witch",
+    "minecraft:pillager",
+    "minecraft:zombified_piglin",
+    "minecraft:zombie_horse",
+    "minecraft:wither_skeleton",
+    "minecraft:phantom",
+    "minecraft:vindicator",
+    "minecraft:zoglin",
+    "minecraft:ravager",
+    "minecraft:evoker",
+    "minecraft:piglin_brute",
+    "minecraft:drowned"
+   ],
+   "item": "minecraft:redstone",
+   "label": "",
+   "chance": 0.0009375,
+   "count": "2-4",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "minecraft:skeleton",
+    "minecraft:spider",
+    "minecraft:creeper",
+    "minecraft:husk",
+    "minecraft:stray",
+    "minecraft:cave_spider",
+    "minecraft:witch",
+    "minecraft:pillager",
+    "minecraft:zombified_piglin",
+    "minecraft:zombie_horse",
+    "minecraft:wither_skeleton",
+    "minecraft:phantom",
+    "minecraft:vindicator",
+    "minecraft:zoglin",
+    "minecraft:ravager",
+    "minecraft:evoker",
+    "minecraft:piglin_brute",
+    "minecraft:drowned"
+   ],
+   "item": "minecraft:leather",
+   "label": "",
+   "chance": 0.000625,
+   "count": "1-2",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "minecraft:skeleton",
+    "minecraft:spider",
+    "minecraft:creeper",
+    "minecraft:husk",
+    "minecraft:stray",
+    "minecraft:cave_spider",
+    "minecraft:witch",
+    "minecraft:pillager",
+    "minecraft:zombified_piglin",
+    "minecraft:zombie_horse",
+    "minecraft:wither_skeleton",
+    "minecraft:phantom",
+    "minecraft:vindicator",
+    "minecraft:zoglin",
+    "minecraft:ravager",
+    "minecraft:evoker",
+    "minecraft:piglin_brute",
+    "minecraft:drowned"
+   ],
+   "item": "minecraft:lapis_lazuli",
+   "label": "",
+   "chance": 0.0004375,
+   "count": "2-4",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "minecraft:skeleton",
+    "minecraft:spider",
+    "minecraft:creeper",
+    "minecraft:husk",
+    "minecraft:stray",
+    "minecraft:cave_spider",
+    "minecraft:witch",
+    "minecraft:pillager",
+    "minecraft:zombified_piglin",
+    "minecraft:zombie_horse",
+    "minecraft:wither_skeleton",
+    "minecraft:phantom",
+    "minecraft:vindicator",
+    "minecraft:zoglin",
+    "minecraft:ravager",
+    "minecraft:evoker",
+    "minecraft:piglin_brute",
+    "minecraft:drowned"
+   ],
+   "item": "minecraft:glowstone_dust",
+   "label": "",
+   "chance": 0.0003125,
+   "count": "2-4",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "minecraft:skeleton",
+    "minecraft:spider",
+    "minecraft:creeper",
+    "minecraft:husk",
+    "minecraft:stray",
+    "minecraft:cave_spider",
+    "minecraft:witch",
+    "minecraft:pillager",
+    "minecraft:zombified_piglin",
+    "minecraft:zombie_horse",
+    "minecraft:wither_skeleton",
+    "minecraft:phantom",
+    "minecraft:vindicator",
+    "minecraft:zoglin",
+    "minecraft:ravager",
+    "minecraft:evoker",
+    "minecraft:piglin_brute",
+    "minecraft:drowned"
+   ],
+   "item": "minecraft:amethyst_shard",
+   "label": "",
+   "chance": 0.0001875,
+   "count": "1-3",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "minecraft:skeleton",
+    "minecraft:spider",
+    "minecraft:creeper",
+    "minecraft:husk",
+    "minecraft:stray",
+    "minecraft:cave_spider",
+    "minecraft:witch",
+    "minecraft:pillager",
+    "minecraft:zombified_piglin",
+    "minecraft:zombie_horse",
+    "minecraft:wither_skeleton",
+    "minecraft:phantom",
+    "minecraft:vindicator",
+    "minecraft:zoglin",
+    "minecraft:ravager",
+    "minecraft:evoker",
+    "minecraft:piglin_brute",
+    "minecraft:drowned"
+   ],
+   "item": "minecraft:ender_eye",
+   "label": "",
+   "chance": 6.25e-05,
+   "count": "1-2",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "minecraft:skeleton",
+    "minecraft:spider",
+    "minecraft:creeper",
+    "minecraft:husk",
+    "minecraft:stray",
+    "minecraft:cave_spider",
+    "minecraft:witch",
+    "minecraft:pillager",
+    "minecraft:zombified_piglin",
+    "minecraft:zombie_horse",
+    "minecraft:wither_skeleton",
+    "minecraft:phantom",
+    "minecraft:vindicator",
+    "minecraft:zoglin",
+    "minecraft:ravager",
+    "minecraft:evoker",
+    "minecraft:piglin_brute",
+    "minecraft:drowned"
+   ],
+   "item": "minecraft:shroomlight",
+   "label": "",
+   "chance": 3.125e-05,
+   "count": "1-2",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "minecraft:skeleton",
+    "minecraft:spider",
+    "minecraft:creeper",
+    "minecraft:husk",
+    "minecraft:stray",
+    "minecraft:cave_spider",
+    "minecraft:witch",
+    "minecraft:pillager",
+    "minecraft:zombified_piglin",
+    "minecraft:zombie_horse",
+    "minecraft:wither_skeleton",
+    "minecraft:phantom",
+    "minecraft:vindicator",
+    "minecraft:zoglin",
+    "minecraft:ravager",
+    "minecraft:evoker",
+    "minecraft:piglin_brute",
+    "minecraft:drowned"
+   ],
+   "item": "minecraft:crying_obsidian",
+   "label": "",
+   "chance": 6.25e-06,
+   "count": "1-2",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "minecraft:skeleton",
+    "minecraft:spider",
+    "minecraft:creeper",
+    "minecraft:husk",
+    "minecraft:stray",
+    "minecraft:cave_spider",
+    "minecraft:witch",
+    "minecraft:pillager",
+    "minecraft:zombified_piglin",
+    "minecraft:zombie_horse",
+    "minecraft:wither_skeleton",
+    "minecraft:phantom",
+    "minecraft:vindicator",
+    "minecraft:zoglin",
+    "minecraft:ravager",
+    "minecraft:evoker",
+    "minecraft:piglin_brute",
+    "minecraft:drowned"
+   ],
+   "item": "minecraft:end_crystal",
+   "label": "",
+   "chance": 1.25e-06,
+   "count": "1",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:serpent_hollow",
+    "bankaimc:stalker_hollow"
+   ],
+   "item": "tacz:ammo/556x45",
+   "label": "",
+   "chance": 0.15,
+   "count": "12-24",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:serpent_hollow",
+    "bankaimc:stalker_hollow"
+   ],
+   "item": "tacz:ammo/762x39",
+   "label": "",
+   "chance": 0.15,
+   "count": "12-24",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:serpent_hollow",
+    "bankaimc:stalker_hollow"
+   ],
+   "item": "tacz:ammo/57x28",
+   "label": "",
+   "chance": 0.08,
+   "count": "8-16",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:horned_hollow"
+   ],
+   "item": "tacz:ammo/556x45",
+   "label": "",
+   "chance": 0.25,
+   "count": "16-32",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:horned_hollow"
+   ],
+   "item": "tacz:ammo/762x39",
+   "label": "",
+   "chance": 0.25,
+   "count": "16-32",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:horned_hollow"
+   ],
+   "item": "tacz:ammo/30_06",
+   "label": "",
+   "chance": 0.12,
+   "count": "6-12",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:horned_hollow"
+   ],
+   "item": "tacz:ammo/57x28",
+   "label": "",
+   "chance": 0.15,
+   "count": "12-24",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:cero_hollow",
+    "bankaimc:glutton_hollow"
+   ],
+   "item": "tacz:ammo/556x45",
+   "label": "",
+   "chance": 0.35,
+   "count": "24-40",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:cero_hollow",
+    "bankaimc:glutton_hollow"
+   ],
+   "item": "tacz:ammo/762x39",
+   "label": "",
+   "chance": 0.35,
+   "count": "24-40",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:cero_hollow",
+    "bankaimc:glutton_hollow"
+   ],
+   "item": "tacz:ammo/30_06",
+   "label": "",
+   "chance": 0.25,
+   "count": "10-20",
+   "player_only": true
+  },
+  {
+   "mobs": [
+    "bankaimc:cero_hollow",
+    "bankaimc:glutton_hollow"
+   ],
+   "item": "tacz:ammo/57x28",
+   "label": "",
+   "chance": 0.2,
+   "count": "16-32",
+   "player_only": true
+  }
+ ],
+ "starter_kit": {
+  "head": {
+   "item": "marbledsarsenal:cm6m_gas_mask",
+   "count": 1
+  },
+  "feet": {
+   "item": "minecraft:leather_boots",
+   "count": 1
+  },
+  "0": {
+   "item": "tacz:gun/p320",
+   "count": 1
+  },
+  "1": {
+   "item": "minecraft:bread",
+   "count": 9
+  },
+  "2": {
+   "item": "bankaimc:wooden_guduo",
+   "count": 1
+  },
+  "3": {
+   "item": "tacz:gun/db_long",
+   "count": 1
+  },
+  "8": {
+   "item": "petmod:pet_dictionary",
+   "count": 1
+  },
+  "10": {
+   "item": "tacz:ammo/12g",
+   "count": 16
+  },
+  "11": {
+   "item": "tacz:ammo/45acp",
+   "count": 64
+  }
+ },
+ "experience": [
+  {
+   "mob": [
+    "minecraft:zombie",
+    "minecraft:skeleton",
+    "minecraft:spider",
+    "minecraft:creeper",
+    "minecraft:husk",
+    "minecraft:stray",
+    "minecraft:cave_spider",
+    "minecraft:witch",
+    "minecraft:pillager",
+    "minecraft:zombified_piglin",
+    "minecraft:zombie_horse",
+    "minecraft:wither_skeleton",
+    "minecraft:phantom",
+    "minecraft:vindicator",
+    "minecraft:zoglin",
+    "minecraft:ravager",
+    "minecraft:evoker",
+    "minecraft:piglin_brute"
+   ],
+   "multxp": 0.3
+  }
+ ]
+}

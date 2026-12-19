@@ -12,7 +12,7 @@
 ## How to get a pet
 
 1. **Craft a theme's seeds.** Ice, Air, Leaf and Water seeds are cheap. Fire, Death, House and Tech seeds need an easy seed plus harder ingredients.
-2. **Grow the crop.** Each crop grows twice as fast in its favourite conditions (snow, height, rain and so on). Bone meal does not work on pet crops.
+2. **Grow the crop.** Each crop grows twice as fast in its favorite conditions (snow, height, rain and so on). Bone meal does not work on pet crops.
 3. **Craft and place the lure.** A lure draws out a wild pet of its theme every 30–90 seconds while a player is within 24 blocks. It works 3 times, then breaks.
 4. **Feed the pet its crop.** Each feeding has a 1-in-N chance to tame it, where N depends on rarity (common 3, uncommon 5, rare 8, epic 12, legendary 20). A lured pet waits 5 minutes before it leaves.
 
@@ -45,7 +45,7 @@ See **[Care, Homes & Trading](care.md)** for needs, levels, damage, hats, homes 
 
 ## Tamed mobs become pets too
 
-When you tame a vanilla or modded tamable mob (a wolf, cat or parrot, for example) after meeting it wild, it is **automatically adopted** into your pet roster and keeps its own model and animations. It gains needs and levels like any other pet. Sneak + right-click it and use the chain icon in Pet Care to **unbind** it back to vanilla behaviour; it stays tamed by you and keeps its level if you adopt it again later.
+When you tame a vanilla or modded tamable mob (a wolf, cat or parrot, for example) after meeting it wild, it is **automatically adopted** into your pet roster and keeps its own model and animations. It gains needs and levels like any other pet. Sneak + right-click it and use the chain icon in Pet Care to **unbind** it back to vanilla behavior; it stays tamed by you and keeps its level if you adopt it again later.
 
 ## Commands
 

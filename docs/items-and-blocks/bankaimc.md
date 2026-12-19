@@ -1,6 +1,6 @@
 # BankaiMC items
 
-All 64 items added by BankaiMC 1.0.9. Stats are on [Blades](../bankaimc/blades.md) and [Outfits](../bankaimc/outfits.md); recipes are on [Crafting Recipes](../crafting-recipes.md#bankaimc).
+All 64 items added by BankaiMC 1.0.11. Stats are on [Blades](../bankaimc/blades.md) and [Outfits](../bankaimc/outfits.md); recipes are on [Crafting Recipes](../crafting-recipes.md#bankaimc).
 
 ## Blades
 

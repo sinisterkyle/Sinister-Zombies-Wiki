@@ -1,18 +1,18 @@
 # Gameplay Mechanics
 
-The numbers behind Sinister Zombies' systems in one place. These are the **default** values shipped with each mod's config; the server may tune them. Each section links to the full explanation.
+The numbers behind Sinister Zombies' systems in one place, from the pack's own configs where it changes them. Each section links to the full explanation.
 
 ## Hordes
 
-| Mechanic | Value |
+| Mechanic | Sinister Zombies |
 |---|---|
-| Horde schedule | Every **10** days of a player's own playtime (not on day 0) |
-| Start / end | **Midnight** (tick 18000) until sunrise (lasts 6000 ticks) |
-| Waves | Every **1000 ticks** (~50 s) → 6 waves per night |
-| Mobs per wave | **25**, ×**1.05** after every natural horde |
-| Max horde mobs alive | **160** |
+| Horde schedule | Every **3** days of a player's own playtime (day 3, 6, 9…) |
+| Start / length | **Nightfall** (tick 13000), lasts **5000 ticks** (~4 min) |
+| Waves | Every **800 ticks** (40 s) → 6 waves per horde |
+| Mobs per wave | **30 × (1 + 0.5 × horde number)**: 45, 60, 75… |
+| Max horde mobs alive | **350** |
 | Spawn distance | ~**75** blocks |
-| Several players close together | Each horde scaled to **80%** |
+| Other players within 25 blocks with their own horde | Each wave ×**0.8** per player |
 | Sleeping | Not possible on a horde night |
 | Timer when nobody is online | Paused |
 
@@ -20,19 +20,42 @@ The numbers behind Sinister Zombies' systems in one place. These are the **defau
 
 ## Infection
 
-| Mechanic | Value |
+| Mechanic | Sinister Zombies |
 |---|---|
-| Chance per hit | Mob infectivity × (1 − resistance) |
-| Infectivity | Husk 80% · Zombie 75% · Drowned 70% · Zombified Piglin 70% · Zoglin 50% |
-| Player base resistance | **25%** |
-| Armour | ×1.05 (leather, chainmail) to ×1.20 (netherite) resistance per piece |
+| Chance per hit (players) | **10%**, from any zombie-type mob; armor doesn't change it |
+| Chance per hit (villagers) | **25%** |
 | Stages | **4** stages × **5 min** (6000 ticks); then death |
 | Stage effects | Hunger drain each stage; −10% / −20% / −30% speed at stages II / III / IV |
 | Cures | Golden Apple, Enchanted Golden Apple |
 | Immunity | Enchanted Golden Apple: **150 s** |
-| Repeat infections | Each previous cure makes stages 5% shorter (resets on death) |
+| Repeat infections | Each previous cure makes stages 5% shorter |
 
 → [Infection](hordes-infection/infection.md)
+
+## Mob difficulty
+
+| Mechanic | Sinister Zombies |
+|---|---|
+| Difficulty | +1 per Minecraft day, server-wide, up to **250** |
+| Health | ×(1 + 0.016 × difficulty), max ×5 |
+| Damage | ×(1 + 0.008 × difficulty), max ×3 |
+| Block breakers / thieves | 30% / 30% of mobs |
+| Runners | 35% of zombies |
+| Mutant spawn weight | 5% of the normal mob's |
+| Monster XP | ×0.3 |
+| Gunfire anger range | 32 blocks (hostile), 24 (neutral) |
+
+→ [Hostile Mobs](hostile-mobs.md), [Mob Drops](mob-drops.md)
+
+## Night events
+
+| Moon | Chance | Effect |
+|---|---|---|
+| Blood Moon | 10% (4+ nights apart) | Monster spawns ×2.25, no sleeping |
+| Super Blood Moon | 5%, full moon | Monster spawns ×4.5, no sleeping |
+| Harvest / Super Harvest Moon | 10% / 5% | Crop drops ×2 / ×4 |
+
+→ [World Generation](world-generation.md#night-events)
 
 ## BankaiMC
 
@@ -69,7 +92,7 @@ The numbers behind Sinister Zombies' systems in one place. These are the **defau
 
 → [Insane Pets](insane-pets/index.md) · [Care, Homes & Trading](insane-pets/care.md)
 
-## Undead behaviour (The Hordes)
+## Undead behavior (The Hordes)
 
 | Setting | Default |
 |---|---|

@@ -1,0 +1,2381 @@
+[
+  {
+    "mob": [
+      "minecraft:zombie",
+      "minecraft:husk",
+      "minecraft:drowned",
+      "minecraft:zombified_piglin"
+    ],
+    "remove": "minecraft:rotten_flesh"
+  },
+  {
+    "mob": [
+      "minecraft:zombie",
+      "minecraft:husk",
+      "minecraft:drowned",
+      "minecraft:zombified_piglin"
+    ],
+    "random": 0.005,
+    "item": "minecraft:rotten_flesh",
+    "itemcount": "1"
+  },
+  {
+    "mob": "minecraft:zombified_piglin",
+    "remove": "minecraft:golden_sword"
+  },
+  {
+    "mob": "minecraft:zombified_piglin",
+    "random": 0.01,
+    "item": "minecraft:golden_sword",
+    "itemcount": "1"
+  },
+  {
+    "mob": "minecraft:zombie",
+    "player": true,
+    "random": 0.0025,
+    "item": "tacz:ammo{AmmoId:\"tacz:45acp\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": "minecraft:zombie",
+    "player": true,
+    "random": 0.00125,
+    "item": "tacz:ammo{AmmoId:\"tacz:12g\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": "minecraft:zombie",
+    "player": true,
+    "random": 0.00375,
+    "item": "tacz:ammo{AmmoId:\"tacz:9mm\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": "minecraft:zombie",
+    "player": true,
+    "random": 0.125,
+    "item": "minecraft:gunpowder",
+    "itemcount": "2-4"
+  },
+  {
+    "mob": "minecraft:zombie",
+    "player": true,
+    "random": 0.1,
+    "item": "minecraft:iron_nugget",
+    "itemcount": "2-5"
+  },
+  {
+    "mob": "minecraft:zombie",
+    "player": true,
+    "random": 0.075,
+    "item": "minecraft:copper_ingot",
+    "itemcount": "1-3"
+  },
+  {
+    "mob": "minecraft:zombie",
+    "player": true,
+    "random": 0.005,
+    "item": "minecraft:paper",
+    "itemcount": "1-2"
+  },
+  {
+    "mob": "minecraft:zombie",
+    "player": true,
+    "random": 0.075,
+    "item": "minecraft:string",
+    "itemcount": "2-4"
+  },
+  {
+    "mob": "minecraft:zombie",
+    "player": true,
+    "random": 0.00375,
+    "item": "minecraft:redstone",
+    "itemcount": "2-4"
+  },
+  {
+    "mob": "minecraft:zombie",
+    "player": true,
+    "random": 0.003,
+    "item": "create:zinc_nugget",
+    "itemcount": "2-4"
+  },
+  {
+    "mob": "minecraft:zombie",
+    "player": true,
+    "random": 0.0025,
+    "item": "minecraft:leather",
+    "itemcount": "1-2"
+  },
+  {
+    "mob": "minecraft:zombie",
+    "player": true,
+    "random": 0.00175,
+    "item": "minecraft:lapis_lazuli",
+    "itemcount": "2-4"
+  },
+  {
+    "mob": "minecraft:zombie",
+    "player": true,
+    "random": 0.00125,
+    "item": "minecraft:glowstone_dust",
+    "itemcount": "2-4"
+  },
+  {
+    "mob": "minecraft:zombie",
+    "player": true,
+    "random": 0.00075,
+    "item": "minecraft:amethyst_shard",
+    "itemcount": "1-3"
+  },
+  {
+    "mob": "minecraft:zombie",
+    "player": true,
+    "random": 0.00025,
+    "item": "minecraft:ender_eye",
+    "itemcount": "1-2"
+  },
+  {
+    "mob": "minecraft:zombie",
+    "player": true,
+    "random": 0.000125,
+    "item": "minecraft:shroomlight",
+    "itemcount": "1-2"
+  },
+  {
+    "mob": "minecraft:zombie",
+    "player": true,
+    "random": 2.5e-05,
+    "item": "minecraft:crying_obsidian",
+    "itemcount": "1-2"
+  },
+  {
+    "mob": "minecraft:zombie",
+    "player": true,
+    "random": 5e-06,
+    "item": "minecraft:end_crystal",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:serpent_hollow",
+      "bankaimc:stalker_hollow",
+      "bankaimc:horned_hollow",
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.04,
+    "item": "minecraft:enchanted_book{StoredEnchantments:[{id:\"minecraft:sharpness\",lvl:5s}]}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:serpent_hollow",
+      "bankaimc:stalker_hollow",
+      "bankaimc:horned_hollow",
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.04,
+    "item": "minecraft:enchanted_book{StoredEnchantments:[{id:\"minecraft:protection\",lvl:4s}]}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:serpent_hollow",
+      "bankaimc:stalker_hollow",
+      "bankaimc:horned_hollow",
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.03,
+    "item": "minecraft:enchanted_book{StoredEnchantments:[{id:\"minecraft:unbreaking\",lvl:3s}]}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:serpent_hollow",
+      "bankaimc:stalker_hollow",
+      "bankaimc:horned_hollow",
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.0125,
+    "item": "minecraft:enchanted_book{StoredEnchantments:[{id:\"minecraft:mending\",lvl:1s}]}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:serpent_hollow",
+      "bankaimc:stalker_hollow",
+      "bankaimc:horned_hollow",
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.02,
+    "item": "minecraft:enchanted_book{StoredEnchantments:[{id:\"minecraft:looting\",lvl:3s}]}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:serpent_hollow",
+      "bankaimc:stalker_hollow",
+      "bankaimc:horned_hollow",
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.025,
+    "item": "minecraft:enchanted_book{StoredEnchantments:[{id:\"minecraft:power\",lvl:5s}]}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:serpent_hollow",
+      "bankaimc:stalker_hollow",
+      "bankaimc:horned_hollow",
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.02,
+    "item": "minecraft:enchanted_book{StoredEnchantments:[{id:\"minecraft:fire_aspect\",lvl:2s}]}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:serpent_hollow",
+      "bankaimc:stalker_hollow",
+      "bankaimc:horned_hollow",
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.02,
+    "item": "minecraft:enchanted_book{StoredEnchantments:[{id:\"minecraft:feather_falling\",lvl:4s}]}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:serpent_hollow",
+      "bankaimc:stalker_hollow",
+      "bankaimc:horned_hollow",
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.025,
+    "item": "tacz:attachment{AttachmentId:\"tacz:extended_mag_2\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:serpent_hollow",
+      "bankaimc:stalker_hollow",
+      "bankaimc:horned_hollow",
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.02,
+    "item": "tacz:attachment{AttachmentId:\"tacz:muzzle_silencer_ursus\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:serpent_hollow",
+      "bankaimc:stalker_hollow",
+      "bankaimc:horned_hollow",
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.015,
+    "item": "tacz:attachment{AttachmentId:\"tacz:scope_acog_ta31\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:serpent_hollow",
+      "bankaimc:stalker_hollow",
+      "bankaimc:horned_hollow",
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.015,
+    "item": "tacz:attachment{AttachmentId:\"tacz:laser_peq15\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:serpent_hollow",
+      "bankaimc:stalker_hollow",
+      "bankaimc:horned_hollow",
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.02,
+    "item": "minecraft:ender_eye",
+    "itemcount": "2-4"
+  },
+  {
+    "mob": [
+      "bankaimc:serpent_hollow",
+      "bankaimc:stalker_hollow",
+      "bankaimc:horned_hollow",
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.01,
+    "item": "minecraft:shroomlight",
+    "itemcount": "2-4"
+  },
+  {
+    "mob": [
+      "bankaimc:serpent_hollow",
+      "bankaimc:stalker_hollow",
+      "bankaimc:horned_hollow",
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.005,
+    "item": "minecraft:crying_obsidian",
+    "itemcount": "1-3"
+  },
+  {
+    "mob": [
+      "bankaimc:serpent_hollow",
+      "bankaimc:stalker_hollow",
+      "bankaimc:horned_hollow",
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.001,
+    "item": "minecraft:end_crystal",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:serpent_hollow",
+      "bankaimc:stalker_hollow"
+    ],
+    "player": true,
+    "random": 0.02,
+    "item": "tacz:attachment{AttachmentId:\"tacz:extended_mag_3\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:serpent_hollow",
+      "bankaimc:stalker_hollow"
+    ],
+    "player": true,
+    "random": 0.015,
+    "item": "tacz:attachment{AttachmentId:\"tacz:muzzle_silencer_phantom_s1\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:serpent_hollow",
+      "bankaimc:stalker_hollow"
+    ],
+    "player": true,
+    "random": 0.0125,
+    "item": "tacz:attachment{AttachmentId:\"tacz:scope_elcan_4x\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:serpent_hollow",
+      "bankaimc:stalker_hollow"
+    ],
+    "player": true,
+    "random": 0.01,
+    "item": "tacz:attachment{AttachmentId:\"tacz:scope_hamr\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:serpent_hollow",
+      "bankaimc:stalker_hollow"
+    ],
+    "player": true,
+    "random": 0.01,
+    "item": "tacz:attachment{AttachmentId:\"tacz:muzzle_silencer_wraith\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:serpent_hollow",
+      "bankaimc:stalker_hollow"
+    ],
+    "player": true,
+    "random": 0.01,
+    "item": "minecraft:enchanted_book{StoredEnchantments:[{id:\"minecraft:sharpness\",lvl:5s}]}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:serpent_hollow",
+      "bankaimc:stalker_hollow"
+    ],
+    "player": true,
+    "random": 0.01,
+    "item": "minecraft:enchanted_book{StoredEnchantments:[{id:\"minecraft:protection\",lvl:4s}]}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:serpent_hollow",
+      "bankaimc:stalker_hollow"
+    ],
+    "player": true,
+    "random": 0.0075,
+    "item": "minecraft:enchanted_book{StoredEnchantments:[{id:\"minecraft:mending\",lvl:1s}]}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:horned_hollow"
+    ],
+    "player": true,
+    "random": 0.02,
+    "item": "bankaimc:steel_katana",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:horned_hollow"
+    ],
+    "player": true,
+    "random": 0.02,
+    "item": "bankaimc:steel_hengdao",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:horned_hollow"
+    ],
+    "player": true,
+    "random": 0.02,
+    "item": "bankaimc:steel_machete",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:horned_hollow"
+    ],
+    "player": true,
+    "random": 0.015,
+    "item": "bankaimc:steel_shamshir",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:horned_hollow"
+    ],
+    "player": true,
+    "random": 0.015,
+    "item": "bankaimc:steel_guduo",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:horned_hollow"
+    ],
+    "player": true,
+    "random": 0.015,
+    "item": "bankaimc:steel_sword",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:horned_hollow"
+    ],
+    "player": true,
+    "random": 0.01,
+    "item": "bankaimc:diamond_katana",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:horned_hollow"
+    ],
+    "player": true,
+    "random": 0.01,
+    "item": "bankaimc:diamond_longsword",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:horned_hollow"
+    ],
+    "player": true,
+    "random": 0.0125,
+    "item": "tacz:attachment{AttachmentId:\"tacz:scope_hamr\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:horned_hollow"
+    ],
+    "player": true,
+    "random": 0.0125,
+    "item": "tacz:attachment{AttachmentId:\"tacz:muzzle_silencer_wraith\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.03,
+    "item": "bankaimc:diamond_katana",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.025,
+    "item": "bankaimc:diamond_hengdao",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.025,
+    "item": "bankaimc:diamond_machete",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.025,
+    "item": "bankaimc:diamond_longsword",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.02,
+    "item": "bankaimc:diamond_shamshir",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.02,
+    "item": "bankaimc:diamond_guduo",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.0125,
+    "item": "bankaimc:netherite_katana",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.01,
+    "item": "bankaimc:netherite_longsword",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.01,
+    "item": "bankaimc:netherite_striker",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.01,
+    "item": "tacz:modern_kinetic_gun{GunId:\"tacz:p320\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.0075,
+    "item": "tacz:modern_kinetic_gun{GunId:\"tacz:m870\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.0075,
+    "item": "tacz:modern_kinetic_gun{GunId:\"tacz:ak47\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.0075,
+    "item": "tacz:modern_kinetic_gun{GunId:\"tacz:m4a1\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.025,
+    "item": "minecraft:enchanted_book{StoredEnchantments:[{id:\"minecraft:mending\",lvl:1s}]}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.025,
+    "item": "minecraft:enchanted_book{StoredEnchantments:[{id:\"minecraft:looting\",lvl:3s}]}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "minecraft:skeleton",
+      "minecraft:spider",
+      "minecraft:creeper",
+      "minecraft:husk",
+      "minecraft:stray",
+      "minecraft:cave_spider",
+      "minecraft:witch",
+      "minecraft:pillager",
+      "minecraft:zombified_piglin",
+      "minecraft:zombie_horse",
+      "minecraft:wither_skeleton",
+      "minecraft:phantom",
+      "minecraft:vindicator",
+      "minecraft:zoglin",
+      "minecraft:ravager",
+      "minecraft:evoker",
+      "minecraft:piglin_brute",
+      "minecraft:drowned"
+    ],
+    "player": true,
+    "random": 0.000625,
+    "item": "tacz:ammo{AmmoId:\"tacz:45acp\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "minecraft:skeleton",
+      "minecraft:spider",
+      "minecraft:creeper",
+      "minecraft:husk",
+      "minecraft:stray",
+      "minecraft:cave_spider",
+      "minecraft:witch",
+      "minecraft:pillager",
+      "minecraft:zombified_piglin",
+      "minecraft:zombie_horse",
+      "minecraft:wither_skeleton",
+      "minecraft:phantom",
+      "minecraft:vindicator",
+      "minecraft:zoglin",
+      "minecraft:ravager",
+      "minecraft:evoker",
+      "minecraft:piglin_brute",
+      "minecraft:drowned"
+    ],
+    "player": true,
+    "random": 0.0003125,
+    "item": "tacz:ammo{AmmoId:\"tacz:12g\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "minecraft:skeleton",
+      "minecraft:spider",
+      "minecraft:creeper",
+      "minecraft:husk",
+      "minecraft:stray",
+      "minecraft:cave_spider",
+      "minecraft:witch",
+      "minecraft:pillager",
+      "minecraft:zombified_piglin",
+      "minecraft:zombie_horse",
+      "minecraft:wither_skeleton",
+      "minecraft:phantom",
+      "minecraft:vindicator",
+      "minecraft:zoglin",
+      "minecraft:ravager",
+      "minecraft:evoker",
+      "minecraft:piglin_brute",
+      "minecraft:drowned"
+    ],
+    "player": true,
+    "random": 0.0009375,
+    "item": "tacz:ammo{AmmoId:\"tacz:9mm\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "minecraft:skeleton",
+      "minecraft:spider",
+      "minecraft:creeper",
+      "minecraft:husk",
+      "minecraft:stray",
+      "minecraft:cave_spider",
+      "minecraft:witch",
+      "minecraft:pillager",
+      "minecraft:zombified_piglin",
+      "minecraft:zombie_horse",
+      "minecraft:wither_skeleton",
+      "minecraft:phantom",
+      "minecraft:vindicator",
+      "minecraft:zoglin",
+      "minecraft:ravager",
+      "minecraft:evoker",
+      "minecraft:piglin_brute",
+      "minecraft:drowned"
+    ],
+    "player": true,
+    "random": 0.03125,
+    "item": "minecraft:gunpowder",
+    "itemcount": "2-4"
+  },
+  {
+    "mob": [
+      "minecraft:skeleton",
+      "minecraft:spider",
+      "minecraft:creeper",
+      "minecraft:husk",
+      "minecraft:stray",
+      "minecraft:cave_spider",
+      "minecraft:witch",
+      "minecraft:pillager",
+      "minecraft:zombified_piglin",
+      "minecraft:zombie_horse",
+      "minecraft:wither_skeleton",
+      "minecraft:phantom",
+      "minecraft:vindicator",
+      "minecraft:zoglin",
+      "minecraft:ravager",
+      "minecraft:evoker",
+      "minecraft:piglin_brute",
+      "minecraft:drowned"
+    ],
+    "player": true,
+    "random": 0.025,
+    "item": "minecraft:iron_nugget",
+    "itemcount": "2-5"
+  },
+  {
+    "mob": [
+      "minecraft:skeleton",
+      "minecraft:spider",
+      "minecraft:creeper",
+      "minecraft:husk",
+      "minecraft:stray",
+      "minecraft:cave_spider",
+      "minecraft:witch",
+      "minecraft:pillager",
+      "minecraft:zombified_piglin",
+      "minecraft:zombie_horse",
+      "minecraft:wither_skeleton",
+      "minecraft:phantom",
+      "minecraft:vindicator",
+      "minecraft:zoglin",
+      "minecraft:ravager",
+      "minecraft:evoker",
+      "minecraft:piglin_brute",
+      "minecraft:drowned"
+    ],
+    "player": true,
+    "random": 0.01875,
+    "item": "minecraft:copper_ingot",
+    "itemcount": "1-3"
+  },
+  {
+    "mob": [
+      "minecraft:skeleton",
+      "minecraft:spider",
+      "minecraft:creeper",
+      "minecraft:husk",
+      "minecraft:stray",
+      "minecraft:cave_spider",
+      "minecraft:witch",
+      "minecraft:pillager",
+      "minecraft:zombified_piglin",
+      "minecraft:zombie_horse",
+      "minecraft:wither_skeleton",
+      "minecraft:phantom",
+      "minecraft:vindicator",
+      "minecraft:zoglin",
+      "minecraft:ravager",
+      "minecraft:evoker",
+      "minecraft:piglin_brute",
+      "minecraft:drowned"
+    ],
+    "player": true,
+    "random": 0.001,
+    "item": "minecraft:paper",
+    "itemcount": "1-2"
+  },
+  {
+    "mob": [
+      "minecraft:skeleton",
+      "minecraft:spider",
+      "minecraft:creeper",
+      "minecraft:husk",
+      "minecraft:stray",
+      "minecraft:cave_spider",
+      "minecraft:witch",
+      "minecraft:pillager",
+      "minecraft:zombified_piglin",
+      "minecraft:zombie_horse",
+      "minecraft:wither_skeleton",
+      "minecraft:phantom",
+      "minecraft:vindicator",
+      "minecraft:zoglin",
+      "minecraft:ravager",
+      "minecraft:evoker",
+      "minecraft:piglin_brute",
+      "minecraft:drowned"
+    ],
+    "player": true,
+    "random": 0.01875,
+    "item": "minecraft:string",
+    "itemcount": "2-4"
+  },
+  {
+    "mob": [
+      "minecraft:skeleton",
+      "minecraft:spider",
+      "minecraft:creeper",
+      "minecraft:husk",
+      "minecraft:stray",
+      "minecraft:cave_spider",
+      "minecraft:witch",
+      "minecraft:pillager",
+      "minecraft:zombified_piglin",
+      "minecraft:zombie_horse",
+      "minecraft:wither_skeleton",
+      "minecraft:phantom",
+      "minecraft:vindicator",
+      "minecraft:zoglin",
+      "minecraft:ravager",
+      "minecraft:evoker",
+      "minecraft:piglin_brute",
+      "minecraft:drowned"
+    ],
+    "player": true,
+    "random": 0.0009375,
+    "item": "minecraft:redstone",
+    "itemcount": "2-4"
+  },
+  {
+    "mob": [
+      "minecraft:skeleton",
+      "minecraft:spider",
+      "minecraft:creeper",
+      "minecraft:husk",
+      "minecraft:stray",
+      "minecraft:cave_spider",
+      "minecraft:witch",
+      "minecraft:pillager",
+      "minecraft:zombified_piglin",
+      "minecraft:zombie_horse",
+      "minecraft:wither_skeleton",
+      "minecraft:phantom",
+      "minecraft:vindicator",
+      "minecraft:zoglin",
+      "minecraft:ravager",
+      "minecraft:evoker",
+      "minecraft:piglin_brute",
+      "minecraft:drowned"
+    ],
+    "player": true,
+    "random": 0.000625,
+    "item": "minecraft:leather",
+    "itemcount": "1-2"
+  },
+  {
+    "mob": [
+      "minecraft:skeleton",
+      "minecraft:spider",
+      "minecraft:creeper",
+      "minecraft:husk",
+      "minecraft:stray",
+      "minecraft:cave_spider",
+      "minecraft:witch",
+      "minecraft:pillager",
+      "minecraft:zombified_piglin",
+      "minecraft:zombie_horse",
+      "minecraft:wither_skeleton",
+      "minecraft:phantom",
+      "minecraft:vindicator",
+      "minecraft:zoglin",
+      "minecraft:ravager",
+      "minecraft:evoker",
+      "minecraft:piglin_brute",
+      "minecraft:drowned"
+    ],
+    "player": true,
+    "random": 0.0004375,
+    "item": "minecraft:lapis_lazuli",
+    "itemcount": "2-4"
+  },
+  {
+    "mob": [
+      "minecraft:skeleton",
+      "minecraft:spider",
+      "minecraft:creeper",
+      "minecraft:husk",
+      "minecraft:stray",
+      "minecraft:cave_spider",
+      "minecraft:witch",
+      "minecraft:pillager",
+      "minecraft:zombified_piglin",
+      "minecraft:zombie_horse",
+      "minecraft:wither_skeleton",
+      "minecraft:phantom",
+      "minecraft:vindicator",
+      "minecraft:zoglin",
+      "minecraft:ravager",
+      "minecraft:evoker",
+      "minecraft:piglin_brute",
+      "minecraft:drowned"
+    ],
+    "player": true,
+    "random": 0.0003125,
+    "item": "minecraft:glowstone_dust",
+    "itemcount": "2-4"
+  },
+  {
+    "mob": [
+      "minecraft:skeleton",
+      "minecraft:spider",
+      "minecraft:creeper",
+      "minecraft:husk",
+      "minecraft:stray",
+      "minecraft:cave_spider",
+      "minecraft:witch",
+      "minecraft:pillager",
+      "minecraft:zombified_piglin",
+      "minecraft:zombie_horse",
+      "minecraft:wither_skeleton",
+      "minecraft:phantom",
+      "minecraft:vindicator",
+      "minecraft:zoglin",
+      "minecraft:ravager",
+      "minecraft:evoker",
+      "minecraft:piglin_brute",
+      "minecraft:drowned"
+    ],
+    "player": true,
+    "random": 0.0001875,
+    "item": "minecraft:amethyst_shard",
+    "itemcount": "1-3"
+  },
+  {
+    "mob": [
+      "minecraft:skeleton",
+      "minecraft:spider",
+      "minecraft:creeper",
+      "minecraft:husk",
+      "minecraft:stray",
+      "minecraft:cave_spider",
+      "minecraft:witch",
+      "minecraft:pillager",
+      "minecraft:zombified_piglin",
+      "minecraft:zombie_horse",
+      "minecraft:wither_skeleton",
+      "minecraft:phantom",
+      "minecraft:vindicator",
+      "minecraft:zoglin",
+      "minecraft:ravager",
+      "minecraft:evoker",
+      "minecraft:piglin_brute",
+      "minecraft:drowned"
+    ],
+    "player": true,
+    "random": 6.25e-05,
+    "item": "minecraft:ender_eye",
+    "itemcount": "1-2"
+  },
+  {
+    "mob": [
+      "minecraft:skeleton",
+      "minecraft:spider",
+      "minecraft:creeper",
+      "minecraft:husk",
+      "minecraft:stray",
+      "minecraft:cave_spider",
+      "minecraft:witch",
+      "minecraft:pillager",
+      "minecraft:zombified_piglin",
+      "minecraft:zombie_horse",
+      "minecraft:wither_skeleton",
+      "minecraft:phantom",
+      "minecraft:vindicator",
+      "minecraft:zoglin",
+      "minecraft:ravager",
+      "minecraft:evoker",
+      "minecraft:piglin_brute",
+      "minecraft:drowned"
+    ],
+    "player": true,
+    "random": 3.125e-05,
+    "item": "minecraft:shroomlight",
+    "itemcount": "1-2"
+  },
+  {
+    "mob": [
+      "minecraft:skeleton",
+      "minecraft:spider",
+      "minecraft:creeper",
+      "minecraft:husk",
+      "minecraft:stray",
+      "minecraft:cave_spider",
+      "minecraft:witch",
+      "minecraft:pillager",
+      "minecraft:zombified_piglin",
+      "minecraft:zombie_horse",
+      "minecraft:wither_skeleton",
+      "minecraft:phantom",
+      "minecraft:vindicator",
+      "minecraft:zoglin",
+      "minecraft:ravager",
+      "minecraft:evoker",
+      "minecraft:piglin_brute",
+      "minecraft:drowned"
+    ],
+    "player": true,
+    "random": 6.25e-06,
+    "item": "minecraft:crying_obsidian",
+    "itemcount": "1-2"
+  },
+  {
+    "mob": [
+      "minecraft:skeleton",
+      "minecraft:spider",
+      "minecraft:creeper",
+      "minecraft:husk",
+      "minecraft:stray",
+      "minecraft:cave_spider",
+      "minecraft:witch",
+      "minecraft:pillager",
+      "minecraft:zombified_piglin",
+      "minecraft:zombie_horse",
+      "minecraft:wither_skeleton",
+      "minecraft:phantom",
+      "minecraft:vindicator",
+      "minecraft:zoglin",
+      "minecraft:ravager",
+      "minecraft:evoker",
+      "minecraft:piglin_brute",
+      "minecraft:drowned"
+    ],
+    "player": true,
+    "random": 1.25e-06,
+    "item": "minecraft:end_crystal",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:serpent_hollow",
+      "bankaimc:stalker_hollow"
+    ],
+    "player": true,
+    "random": 0.15,
+    "item": "tacz:ammo{AmmoId:\"tacz:556x45\"}",
+    "itemcount": "12-24"
+  },
+  {
+    "mob": [
+      "bankaimc:serpent_hollow",
+      "bankaimc:stalker_hollow"
+    ],
+    "player": true,
+    "random": 0.15,
+    "item": "tacz:ammo{AmmoId:\"tacz:762x39\"}",
+    "itemcount": "12-24"
+  },
+  {
+    "mob": [
+      "bankaimc:serpent_hollow",
+      "bankaimc:stalker_hollow"
+    ],
+    "player": true,
+    "random": 0.08,
+    "item": "tacz:ammo{AmmoId:\"tacz:57x28\"}",
+    "itemcount": "8-16"
+  },
+  {
+    "mob": [
+      "bankaimc:horned_hollow"
+    ],
+    "player": true,
+    "random": 0.25,
+    "item": "tacz:ammo{AmmoId:\"tacz:556x45\"}",
+    "itemcount": "16-32"
+  },
+  {
+    "mob": [
+      "bankaimc:horned_hollow"
+    ],
+    "player": true,
+    "random": 0.25,
+    "item": "tacz:ammo{AmmoId:\"tacz:762x39\"}",
+    "itemcount": "16-32"
+  },
+  {
+    "mob": [
+      "bankaimc:horned_hollow"
+    ],
+    "player": true,
+    "random": 0.12,
+    "item": "tacz:ammo{AmmoId:\"tacz:30_06\"}",
+    "itemcount": "6-12"
+  },
+  {
+    "mob": [
+      "bankaimc:horned_hollow"
+    ],
+    "player": true,
+    "random": 0.15,
+    "item": "tacz:ammo{AmmoId:\"tacz:57x28\"}",
+    "itemcount": "12-24"
+  },
+  {
+    "mob": [
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.35,
+    "item": "tacz:ammo{AmmoId:\"tacz:556x45\"}",
+    "itemcount": "24-40"
+  },
+  {
+    "mob": [
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.35,
+    "item": "tacz:ammo{AmmoId:\"tacz:762x39\"}",
+    "itemcount": "24-40"
+  },
+  {
+    "mob": [
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.25,
+    "item": "tacz:ammo{AmmoId:\"tacz:30_06\"}",
+    "itemcount": "10-20"
+  },
+  {
+    "mob": [
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.2,
+    "item": "tacz:ammo{AmmoId:\"tacz:57x28\"}",
+    "itemcount": "16-32"
+  },
+  {
+    "mob": "mutantmonsters:mutant_zombie",
+    "player": true,
+    "random": 1.0,
+    "item": "tacz:ammo{AmmoId:\"tacz:556x45\"}",
+    "itemcount": "64"
+  },
+  {
+    "mob": "mutantmonsters:mutant_zombie",
+    "player": true,
+    "random": 0.65,
+    "item": "tacz:ammo{AmmoId:\"tacz:762x39\"}",
+    "itemcount": "64"
+  },
+  {
+    "mob": "mutantmonsters:mutant_zombie",
+    "player": true,
+    "random": 0.35,
+    "item": "tacz:ammo{AmmoId:\"tacz:57x28\"}",
+    "itemcount": "64"
+  },
+  {
+    "mob": "mutantmonsters:mutant_zombie",
+    "player": true,
+    "random": 0.2,
+    "item": "tacz:ammo{AmmoId:\"tacz:30_06\"}",
+    "itemcount": "8-16"
+  },
+  {
+    "mob": "mutantmonsters:mutant_zombie",
+    "player": true,
+    "random": 0.1,
+    "item": "tacz:ammo{AmmoId:\"tacz:50bmg\"}",
+    "itemcount": "4-16"
+  },
+  {
+    "mob": "mutantmonsters:mutant_zombie",
+    "player": true,
+    "random": 0.05,
+    "item": "tacz:ammo{AmmoId:\"tacz:rpg_rocket\"}",
+    "itemcount": "2-8"
+  },
+  {
+    "mob": "minecraft:zombie",
+    "player": true,
+    "random": 0.0003,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:field_bolt\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": "minecraft:zombie",
+    "player": true,
+    "random": 0.0003,
+    "item": "sinisterarmory:battery_pack",
+    "itemcount": "1"
+  },
+  {
+    "mob": "minecraft:zombie",
+    "player": true,
+    "random": 0.0003,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:fang\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": "minecraft:zombie",
+    "player": true,
+    "random": 0.0003,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:subsonic\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": "minecraft:zombie",
+    "player": true,
+    "random": 0.0003,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:plasma_cell\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": "minecraft:zombie",
+    "player": true,
+    "random": 0.0003,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:belt_link\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": "minecraft:zombie",
+    "player": true,
+    "random": 0.0003,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:pyro_cell\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": "minecraft:zombie",
+    "player": true,
+    "random": 0.0003,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:ferro_spike\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": "minecraft:zombie",
+    "player": true,
+    "random": 7.5e-05,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:flux_cell\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": "minecraft:zombie",
+    "player": true,
+    "random": 7.5e-05,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:ray_core\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": "minecraft:zombie",
+    "player": true,
+    "random": 0.00035,
+    "item": "sinisterarmory:smoke_grenade",
+    "itemcount": "1"
+  },
+  {
+    "mob": "minecraft:zombie",
+    "player": true,
+    "random": 0.00035,
+    "item": "sinisterarmory:flash_grenade",
+    "itemcount": "1"
+  },
+  {
+    "mob": "minecraft:zombie",
+    "player": true,
+    "random": 0.00035,
+    "item": "sinisterarmory:frag_grenade",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "minecraft:skeleton",
+      "minecraft:spider",
+      "minecraft:creeper",
+      "minecraft:husk",
+      "minecraft:stray",
+      "minecraft:cave_spider",
+      "minecraft:witch",
+      "minecraft:pillager",
+      "minecraft:zombified_piglin",
+      "minecraft:zombie_horse",
+      "minecraft:wither_skeleton",
+      "minecraft:phantom",
+      "minecraft:vindicator",
+      "minecraft:zoglin",
+      "minecraft:ravager",
+      "minecraft:evoker",
+      "minecraft:piglin_brute",
+      "minecraft:drowned"
+    ],
+    "player": true,
+    "random": 7.5e-05,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:field_bolt\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "minecraft:skeleton",
+      "minecraft:spider",
+      "minecraft:creeper",
+      "minecraft:husk",
+      "minecraft:stray",
+      "minecraft:cave_spider",
+      "minecraft:witch",
+      "minecraft:pillager",
+      "minecraft:zombified_piglin",
+      "minecraft:zombie_horse",
+      "minecraft:wither_skeleton",
+      "minecraft:phantom",
+      "minecraft:vindicator",
+      "minecraft:zoglin",
+      "minecraft:ravager",
+      "minecraft:evoker",
+      "minecraft:piglin_brute",
+      "minecraft:drowned"
+    ],
+    "player": true,
+    "random": 7.5e-05,
+    "item": "sinisterarmory:battery_pack",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "minecraft:skeleton",
+      "minecraft:spider",
+      "minecraft:creeper",
+      "minecraft:husk",
+      "minecraft:stray",
+      "minecraft:cave_spider",
+      "minecraft:witch",
+      "minecraft:pillager",
+      "minecraft:zombified_piglin",
+      "minecraft:zombie_horse",
+      "minecraft:wither_skeleton",
+      "minecraft:phantom",
+      "minecraft:vindicator",
+      "minecraft:zoglin",
+      "minecraft:ravager",
+      "minecraft:evoker",
+      "minecraft:piglin_brute",
+      "minecraft:drowned"
+    ],
+    "player": true,
+    "random": 7.5e-05,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:fang\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "minecraft:skeleton",
+      "minecraft:spider",
+      "minecraft:creeper",
+      "minecraft:husk",
+      "minecraft:stray",
+      "minecraft:cave_spider",
+      "minecraft:witch",
+      "minecraft:pillager",
+      "minecraft:zombified_piglin",
+      "minecraft:zombie_horse",
+      "minecraft:wither_skeleton",
+      "minecraft:phantom",
+      "minecraft:vindicator",
+      "minecraft:zoglin",
+      "minecraft:ravager",
+      "minecraft:evoker",
+      "minecraft:piglin_brute",
+      "minecraft:drowned"
+    ],
+    "player": true,
+    "random": 7.5e-05,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:subsonic\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "minecraft:skeleton",
+      "minecraft:spider",
+      "minecraft:creeper",
+      "minecraft:husk",
+      "minecraft:stray",
+      "minecraft:cave_spider",
+      "minecraft:witch",
+      "minecraft:pillager",
+      "minecraft:zombified_piglin",
+      "minecraft:zombie_horse",
+      "minecraft:wither_skeleton",
+      "minecraft:phantom",
+      "minecraft:vindicator",
+      "minecraft:zoglin",
+      "minecraft:ravager",
+      "minecraft:evoker",
+      "minecraft:piglin_brute",
+      "minecraft:drowned"
+    ],
+    "player": true,
+    "random": 7.5e-05,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:plasma_cell\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "minecraft:skeleton",
+      "minecraft:spider",
+      "minecraft:creeper",
+      "minecraft:husk",
+      "minecraft:stray",
+      "minecraft:cave_spider",
+      "minecraft:witch",
+      "minecraft:pillager",
+      "minecraft:zombified_piglin",
+      "minecraft:zombie_horse",
+      "minecraft:wither_skeleton",
+      "minecraft:phantom",
+      "minecraft:vindicator",
+      "minecraft:zoglin",
+      "minecraft:ravager",
+      "minecraft:evoker",
+      "minecraft:piglin_brute",
+      "minecraft:drowned"
+    ],
+    "player": true,
+    "random": 7.5e-05,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:belt_link\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "minecraft:skeleton",
+      "minecraft:spider",
+      "minecraft:creeper",
+      "minecraft:husk",
+      "minecraft:stray",
+      "minecraft:cave_spider",
+      "minecraft:witch",
+      "minecraft:pillager",
+      "minecraft:zombified_piglin",
+      "minecraft:zombie_horse",
+      "minecraft:wither_skeleton",
+      "minecraft:phantom",
+      "minecraft:vindicator",
+      "minecraft:zoglin",
+      "minecraft:ravager",
+      "minecraft:evoker",
+      "minecraft:piglin_brute",
+      "minecraft:drowned"
+    ],
+    "player": true,
+    "random": 7.5e-05,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:pyro_cell\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "minecraft:skeleton",
+      "minecraft:spider",
+      "minecraft:creeper",
+      "minecraft:husk",
+      "minecraft:stray",
+      "minecraft:cave_spider",
+      "minecraft:witch",
+      "minecraft:pillager",
+      "minecraft:zombified_piglin",
+      "minecraft:zombie_horse",
+      "minecraft:wither_skeleton",
+      "minecraft:phantom",
+      "minecraft:vindicator",
+      "minecraft:zoglin",
+      "minecraft:ravager",
+      "minecraft:evoker",
+      "minecraft:piglin_brute",
+      "minecraft:drowned"
+    ],
+    "player": true,
+    "random": 7.5e-05,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:ferro_spike\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "minecraft:skeleton",
+      "minecraft:spider",
+      "minecraft:creeper",
+      "minecraft:husk",
+      "minecraft:stray",
+      "minecraft:cave_spider",
+      "minecraft:witch",
+      "minecraft:pillager",
+      "minecraft:zombified_piglin",
+      "minecraft:zombie_horse",
+      "minecraft:wither_skeleton",
+      "minecraft:phantom",
+      "minecraft:vindicator",
+      "minecraft:zoglin",
+      "minecraft:ravager",
+      "minecraft:evoker",
+      "minecraft:piglin_brute",
+      "minecraft:drowned"
+    ],
+    "player": true,
+    "random": 1.875e-05,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:flux_cell\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "minecraft:skeleton",
+      "minecraft:spider",
+      "minecraft:creeper",
+      "minecraft:husk",
+      "minecraft:stray",
+      "minecraft:cave_spider",
+      "minecraft:witch",
+      "minecraft:pillager",
+      "minecraft:zombified_piglin",
+      "minecraft:zombie_horse",
+      "minecraft:wither_skeleton",
+      "minecraft:phantom",
+      "minecraft:vindicator",
+      "minecraft:zoglin",
+      "minecraft:ravager",
+      "minecraft:evoker",
+      "minecraft:piglin_brute",
+      "minecraft:drowned"
+    ],
+    "player": true,
+    "random": 1.875e-05,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:ray_core\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "minecraft:skeleton",
+      "minecraft:spider",
+      "minecraft:creeper",
+      "minecraft:husk",
+      "minecraft:stray",
+      "minecraft:cave_spider",
+      "minecraft:witch",
+      "minecraft:pillager",
+      "minecraft:zombified_piglin",
+      "minecraft:zombie_horse",
+      "minecraft:wither_skeleton",
+      "minecraft:phantom",
+      "minecraft:vindicator",
+      "minecraft:zoglin",
+      "minecraft:ravager",
+      "minecraft:evoker",
+      "minecraft:piglin_brute",
+      "minecraft:drowned"
+    ],
+    "player": true,
+    "random": 8.75e-05,
+    "item": "sinisterarmory:smoke_grenade",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "minecraft:skeleton",
+      "minecraft:spider",
+      "minecraft:creeper",
+      "minecraft:husk",
+      "minecraft:stray",
+      "minecraft:cave_spider",
+      "minecraft:witch",
+      "minecraft:pillager",
+      "minecraft:zombified_piglin",
+      "minecraft:zombie_horse",
+      "minecraft:wither_skeleton",
+      "minecraft:phantom",
+      "minecraft:vindicator",
+      "minecraft:zoglin",
+      "minecraft:ravager",
+      "minecraft:evoker",
+      "minecraft:piglin_brute",
+      "minecraft:drowned"
+    ],
+    "player": true,
+    "random": 8.75e-05,
+    "item": "sinisterarmory:flash_grenade",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "minecraft:skeleton",
+      "minecraft:spider",
+      "minecraft:creeper",
+      "minecraft:husk",
+      "minecraft:stray",
+      "minecraft:cave_spider",
+      "minecraft:witch",
+      "minecraft:pillager",
+      "minecraft:zombified_piglin",
+      "minecraft:zombie_horse",
+      "minecraft:wither_skeleton",
+      "minecraft:phantom",
+      "minecraft:vindicator",
+      "minecraft:zoglin",
+      "minecraft:ravager",
+      "minecraft:evoker",
+      "minecraft:piglin_brute",
+      "minecraft:drowned"
+    ],
+    "player": true,
+    "random": 8.75e-05,
+    "item": "sinisterarmory:frag_grenade",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:serpent_hollow",
+      "bankaimc:stalker_hollow"
+    ],
+    "player": true,
+    "random": 0.012,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:field_bolt\"}",
+    "itemcount": "6-16"
+  },
+  {
+    "mob": [
+      "bankaimc:serpent_hollow",
+      "bankaimc:stalker_hollow"
+    ],
+    "player": true,
+    "random": 0.012,
+    "item": "sinisterarmory:battery_pack",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:serpent_hollow",
+      "bankaimc:stalker_hollow"
+    ],
+    "player": true,
+    "random": 0.012,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:fang\"}",
+    "itemcount": "3-8"
+  },
+  {
+    "mob": [
+      "bankaimc:serpent_hollow",
+      "bankaimc:stalker_hollow"
+    ],
+    "player": true,
+    "random": 0.012,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:subsonic\"}",
+    "itemcount": "8-20"
+  },
+  {
+    "mob": [
+      "bankaimc:serpent_hollow",
+      "bankaimc:stalker_hollow"
+    ],
+    "player": true,
+    "random": 0.012,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:plasma_cell\"}",
+    "itemcount": "3-8"
+  },
+  {
+    "mob": [
+      "bankaimc:serpent_hollow",
+      "bankaimc:stalker_hollow"
+    ],
+    "player": true,
+    "random": 0.012,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:belt_link\"}",
+    "itemcount": "12-30"
+  },
+  {
+    "mob": [
+      "bankaimc:serpent_hollow",
+      "bankaimc:stalker_hollow"
+    ],
+    "player": true,
+    "random": 0.012,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:pyro_cell\"}",
+    "itemcount": "6-16"
+  },
+  {
+    "mob": [
+      "bankaimc:serpent_hollow",
+      "bankaimc:stalker_hollow"
+    ],
+    "player": true,
+    "random": 0.012,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:ferro_spike\"}",
+    "itemcount": "2-5"
+  },
+  {
+    "mob": [
+      "bankaimc:serpent_hollow",
+      "bankaimc:stalker_hollow"
+    ],
+    "player": true,
+    "random": 0.003,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:flux_cell\"}",
+    "itemcount": "1-2"
+  },
+  {
+    "mob": [
+      "bankaimc:serpent_hollow",
+      "bankaimc:stalker_hollow"
+    ],
+    "player": true,
+    "random": 0.003,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:ray_core\"}",
+    "itemcount": "2-6"
+  },
+  {
+    "mob": [
+      "bankaimc:serpent_hollow",
+      "bankaimc:stalker_hollow"
+    ],
+    "player": true,
+    "random": 0.014,
+    "item": "sinisterarmory:smoke_grenade",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:serpent_hollow",
+      "bankaimc:stalker_hollow"
+    ],
+    "player": true,
+    "random": 0.014,
+    "item": "sinisterarmory:flash_grenade",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:serpent_hollow",
+      "bankaimc:stalker_hollow"
+    ],
+    "player": true,
+    "random": 0.014,
+    "item": "sinisterarmory:frag_grenade",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:horned_hollow"
+    ],
+    "player": true,
+    "random": 0.000625,
+    "item": "tacz:modern_kinetic_gun{GunId:\"sinisterarmory:automatic_crossbow\",GunFireMode:\"AUTO\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:horned_hollow"
+    ],
+    "player": true,
+    "random": 0.000625,
+    "item": "tacz:modern_kinetic_gun{GunId:\"sinisterfield:arc_taser\",GunFireMode:\"SEMI\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:horned_hollow"
+    ],
+    "player": true,
+    "random": 0.000625,
+    "item": "tacz:modern_kinetic_gun{GunId:\"sinisterarmory:widowmaker\",GunFireMode:\"SEMI\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:horned_hollow"
+    ],
+    "player": true,
+    "random": 0.000625,
+    "item": "tacz:modern_kinetic_gun{GunId:\"sinisterarmory:revenant\",GunFireMode:\"AUTO\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:horned_hollow"
+    ],
+    "player": true,
+    "random": 0.000625,
+    "item": "tacz:modern_kinetic_gun{GunId:\"sinisterarmory:breacher\",GunFireMode:\"AUTO\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:horned_hollow"
+    ],
+    "player": true,
+    "random": 0.000625,
+    "item": "tacz:modern_kinetic_gun{GunId:\"sinisterarmory:riptide\",GunFireMode:\"AUTO\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:horned_hollow"
+    ],
+    "player": true,
+    "random": 0.000625,
+    "item": "tacz:modern_kinetic_gun{GunId:\"sinisterarmory:scorcher\",GunFireMode:\"AUTO\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:horned_hollow"
+    ],
+    "player": true,
+    "random": 0.000625,
+    "item": "tacz:modern_kinetic_gun{GunId:\"sinisterarmory:reclaimer\",GunFireMode:\"SEMI\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:horned_hollow"
+    ],
+    "player": true,
+    "random": 0.02,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:field_bolt\"}",
+    "itemcount": "6-16"
+  },
+  {
+    "mob": [
+      "bankaimc:horned_hollow"
+    ],
+    "player": true,
+    "random": 0.02,
+    "item": "sinisterarmory:battery_pack",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:horned_hollow"
+    ],
+    "player": true,
+    "random": 0.02,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:fang\"}",
+    "itemcount": "3-8"
+  },
+  {
+    "mob": [
+      "bankaimc:horned_hollow"
+    ],
+    "player": true,
+    "random": 0.02,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:subsonic\"}",
+    "itemcount": "8-20"
+  },
+  {
+    "mob": [
+      "bankaimc:horned_hollow"
+    ],
+    "player": true,
+    "random": 0.02,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:plasma_cell\"}",
+    "itemcount": "3-8"
+  },
+  {
+    "mob": [
+      "bankaimc:horned_hollow"
+    ],
+    "player": true,
+    "random": 0.02,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:belt_link\"}",
+    "itemcount": "12-30"
+  },
+  {
+    "mob": [
+      "bankaimc:horned_hollow"
+    ],
+    "player": true,
+    "random": 0.02,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:pyro_cell\"}",
+    "itemcount": "6-16"
+  },
+  {
+    "mob": [
+      "bankaimc:horned_hollow"
+    ],
+    "player": true,
+    "random": 0.02,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:ferro_spike\"}",
+    "itemcount": "2-5"
+  },
+  {
+    "mob": [
+      "bankaimc:horned_hollow"
+    ],
+    "player": true,
+    "random": 0.005,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:flux_cell\"}",
+    "itemcount": "1-2"
+  },
+  {
+    "mob": [
+      "bankaimc:horned_hollow"
+    ],
+    "player": true,
+    "random": 0.005,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:ray_core\"}",
+    "itemcount": "2-6"
+  },
+  {
+    "mob": [
+      "bankaimc:horned_hollow"
+    ],
+    "player": true,
+    "random": 0.02333333,
+    "item": "sinisterarmory:smoke_grenade",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:horned_hollow"
+    ],
+    "player": true,
+    "random": 0.02333333,
+    "item": "sinisterarmory:flash_grenade",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:horned_hollow"
+    ],
+    "player": true,
+    "random": 0.02333333,
+    "item": "sinisterarmory:frag_grenade",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.0025,
+    "item": "tacz:modern_kinetic_gun{GunId:\"sinisterarmory:automatic_crossbow\",GunFireMode:\"AUTO\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.0025,
+    "item": "tacz:modern_kinetic_gun{GunId:\"sinisterfield:arc_taser\",GunFireMode:\"SEMI\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.0025,
+    "item": "tacz:modern_kinetic_gun{GunId:\"sinisterarmory:widowmaker\",GunFireMode:\"SEMI\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.0025,
+    "item": "tacz:modern_kinetic_gun{GunId:\"sinisterarmory:revenant\",GunFireMode:\"AUTO\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.0025,
+    "item": "tacz:modern_kinetic_gun{GunId:\"sinisterarmory:breacher\",GunFireMode:\"AUTO\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.0025,
+    "item": "tacz:modern_kinetic_gun{GunId:\"sinisterarmory:riptide\",GunFireMode:\"AUTO\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.0025,
+    "item": "tacz:modern_kinetic_gun{GunId:\"sinisterarmory:scorcher\",GunFireMode:\"AUTO\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.0025,
+    "item": "tacz:modern_kinetic_gun{GunId:\"sinisterarmory:reclaimer\",GunFireMode:\"SEMI\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.035,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:field_bolt\"}",
+    "itemcount": "6-16"
+  },
+  {
+    "mob": [
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.035,
+    "item": "sinisterarmory:battery_pack",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.035,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:fang\"}",
+    "itemcount": "3-8"
+  },
+  {
+    "mob": [
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.035,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:subsonic\"}",
+    "itemcount": "8-20"
+  },
+  {
+    "mob": [
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.035,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:plasma_cell\"}",
+    "itemcount": "3-8"
+  },
+  {
+    "mob": [
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.035,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:belt_link\"}",
+    "itemcount": "12-30"
+  },
+  {
+    "mob": [
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.035,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:pyro_cell\"}",
+    "itemcount": "6-16"
+  },
+  {
+    "mob": [
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.035,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:ferro_spike\"}",
+    "itemcount": "2-5"
+  },
+  {
+    "mob": [
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.00875,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:flux_cell\"}",
+    "itemcount": "1-2"
+  },
+  {
+    "mob": [
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.00875,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:ray_core\"}",
+    "itemcount": "2-6"
+  },
+  {
+    "mob": [
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.04083333,
+    "item": "sinisterarmory:smoke_grenade",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.04083333,
+    "item": "sinisterarmory:flash_grenade",
+    "itemcount": "1"
+  },
+  {
+    "mob": [
+      "bankaimc:cero_hollow",
+      "bankaimc:glutton_hollow"
+    ],
+    "player": true,
+    "random": 0.04083333,
+    "item": "sinisterarmory:frag_grenade",
+    "itemcount": "1"
+  },
+  {
+    "mob": "mutantmonsters:mutant_zombie",
+    "player": true,
+    "random": 0.01,
+    "item": "tacz:modern_kinetic_gun{GunId:\"sinisterarmory:automatic_crossbow\",GunFireMode:\"AUTO\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": "mutantmonsters:mutant_zombie",
+    "player": true,
+    "random": 0.01,
+    "item": "tacz:modern_kinetic_gun{GunId:\"sinisterfield:arc_taser\",GunFireMode:\"SEMI\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": "mutantmonsters:mutant_zombie",
+    "player": true,
+    "random": 0.01,
+    "item": "tacz:modern_kinetic_gun{GunId:\"sinisterarmory:widowmaker\",GunFireMode:\"SEMI\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": "mutantmonsters:mutant_zombie",
+    "player": true,
+    "random": 0.01,
+    "item": "tacz:modern_kinetic_gun{GunId:\"sinisterarmory:revenant\",GunFireMode:\"AUTO\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": "mutantmonsters:mutant_zombie",
+    "player": true,
+    "random": 0.01,
+    "item": "tacz:modern_kinetic_gun{GunId:\"sinisterarmory:breacher\",GunFireMode:\"AUTO\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": "mutantmonsters:mutant_zombie",
+    "player": true,
+    "random": 0.01,
+    "item": "tacz:modern_kinetic_gun{GunId:\"sinisterarmory:riptide\",GunFireMode:\"AUTO\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": "mutantmonsters:mutant_zombie",
+    "player": true,
+    "random": 0.01,
+    "item": "tacz:modern_kinetic_gun{GunId:\"sinisterarmory:scorcher\",GunFireMode:\"AUTO\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": "mutantmonsters:mutant_zombie",
+    "player": true,
+    "random": 0.01,
+    "item": "tacz:modern_kinetic_gun{GunId:\"sinisterarmory:reclaimer\",GunFireMode:\"SEMI\"}",
+    "itemcount": "1"
+  },
+  {
+    "mob": "mutantmonsters:mutant_zombie",
+    "player": true,
+    "random": 0.085,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:field_bolt\"}",
+    "itemcount": "6-16"
+  },
+  {
+    "mob": "mutantmonsters:mutant_zombie",
+    "player": true,
+    "random": 0.085,
+    "item": "sinisterarmory:battery_pack",
+    "itemcount": "1"
+  },
+  {
+    "mob": "mutantmonsters:mutant_zombie",
+    "player": true,
+    "random": 0.085,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:fang\"}",
+    "itemcount": "3-8"
+  },
+  {
+    "mob": "mutantmonsters:mutant_zombie",
+    "player": true,
+    "random": 0.085,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:subsonic\"}",
+    "itemcount": "8-20"
+  },
+  {
+    "mob": "mutantmonsters:mutant_zombie",
+    "player": true,
+    "random": 0.085,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:plasma_cell\"}",
+    "itemcount": "3-8"
+  },
+  {
+    "mob": "mutantmonsters:mutant_zombie",
+    "player": true,
+    "random": 0.085,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:belt_link\"}",
+    "itemcount": "12-30"
+  },
+  {
+    "mob": "mutantmonsters:mutant_zombie",
+    "player": true,
+    "random": 0.085,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:pyro_cell\"}",
+    "itemcount": "6-16"
+  },
+  {
+    "mob": "mutantmonsters:mutant_zombie",
+    "player": true,
+    "random": 0.085,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:ferro_spike\"}",
+    "itemcount": "2-5"
+  },
+  {
+    "mob": "mutantmonsters:mutant_zombie",
+    "player": true,
+    "random": 0.02125,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:flux_cell\"}",
+    "itemcount": "1-2"
+  },
+  {
+    "mob": "mutantmonsters:mutant_zombie",
+    "player": true,
+    "random": 0.02125,
+    "item": "tacz:ammo{AmmoId:\"sinisterarmory:ray_core\"}",
+    "itemcount": "2-6"
+  },
+  {
+    "mob": "mutantmonsters:mutant_zombie",
+    "player": true,
+    "random": 0.09916667,
+    "item": "sinisterarmory:smoke_grenade",
+    "itemcount": "1"
+  },
+  {
+    "mob": "mutantmonsters:mutant_zombie",
+    "player": true,
+    "random": 0.09916667,
+    "item": "sinisterarmory:flash_grenade",
+    "itemcount": "1"
+  },
+  {
+    "mob": "mutantmonsters:mutant_zombie",
+    "player": true,
+    "random": 0.09916667,
+    "item": "sinisterarmory:frag_grenade",
+    "itemcount": "1"
+  }
+]

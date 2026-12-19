@@ -24,9 +24,9 @@ While a pet is **resting** (carried in your roster but not out), its needs drop 
 - **Feed**: uses one of the pet's foods from your inventory.
 - **Clean**: a quick scrub.
 - **Play**: play together.
-- **Name Tag**: rename the pet and pick a name colour. The first name when you tame a pet is free; renaming later costs one Name Tag.
+- **Name Tag**: rename the pet and pick a name color. The first name when you tame a pet is free; renaming later costs one Name Tag.
 - **Hide / show name tag**.
-- **Unbind** (chain icon, adopted vanilla or modded mobs only): returns the mob to its normal behaviour.
+- **Unbind** (chain icon, adopted vanilla or modded mobs only): returns the mob to its normal behavior.
 
 Right-clicking your pet with anything other than its food makes it **sit** or **stand**.
 

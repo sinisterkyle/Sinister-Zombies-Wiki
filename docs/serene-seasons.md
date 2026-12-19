@@ -1,6 +1,6 @@
 # Serene Seasons
 
-**Serene Seasons** (version 9.0.0.46) gives the overworld four seasons. They change the colour of grass and leaves, the weather, snow and ice, and most importantly **which crops grow**. Plan your farms around the calendar.
+**Serene Seasons** (version 9.0.0.46) gives the overworld four seasons. They change the color of grass and leaves, the weather, snow and ice, and most importantly **which crops grow**. Plan your farms around the calendar.
 
 <div class="grid cards season-grid" markdown>
 
@@ -15,7 +15,7 @@
 
 </div>
 
-<small>The same scene in mid spring, summer, autumn and winter, rendered in game with Serene Seasons' colour changes. Snow isn't shown: it builds up over time during winter.</small>
+<small>The same scene in mid spring, summer, autumn and winter, rendered in game with Serene Seasons' color changes. Snow isn't shown: it builds up over time during winter.</small>
 
 ## The calendar
 
@@ -77,7 +77,7 @@ See [Crops & Lures](insane-pets/crops-and-lures.md) for each pet crop's own grow
 
 - Rain, snow and thunderstorms are more or less common depending on the season.
 - In **winter**, snow falls and water freezes in temperate biomes that normally only get rain. Hot biomes stay snow-free. Snow and ice melt again as spring arrives.
-- Grass, leaves and birch leaves change colour through the year, as in the images above.
+- Grass, leaves and birch leaves change color through the year, as in the images above.
 
 ## Commands
 
@@ -90,4 +90,4 @@ Operators can change the season:
 The sub-seasons are `early_`, `mid_` and `late_` followed by `spring`, `summer`, `autumn` or `winter`.
 
 !!! info "Settings used here"
-    Timings and crop rules on this page are Serene Seasons' default settings, which this wiki was checked against. A server can change them in its Serene Seasons config.
+    The crop and weather rules on this page match the pack's own Serene Seasons config. Season length is stored in the world folder, so the timings here are Serene Seasons' defaults.

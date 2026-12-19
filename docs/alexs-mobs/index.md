@@ -6,7 +6,7 @@
 
 - **Tame it the Alex's Mobs way** (see the table below). If you tamed an animal that was wild when you found it, Insane Pets **adopts it automatically**: it joins your pets and you get the message *"… is one of your pets now!"*.
 - **Already-tamed animals** (for example crocodiles and caimans, which hatch tame) aren't adopted automatically. **Sneak + right-click** one you own to adopt it.
-- Once adopted, **sneak + right-click** opens the **Pet Care** screen: feed, wash, play, rename. The chain icon **unbinds** it back to normal Alex's Mobs behaviour. It stays tamed by you and keeps its pet level if you adopt it again later.
+- Once adopted, **sneak + right-click** opens the **Pet Care** screen: feed, wash, play, rename. The chain icon **unbinds** it back to normal Alex's Mobs behavior. It stays tamed by you and keeps its pet level if you adopt it again later.
 - Adopted animals count towards your **10 carried pets**, can be called out and sent back from the **Pets menu** (++p++), and can live at a **Pet Manager**. They keep their own model, animations and Alex's Mobs abilities.
 - **Food Bowls** accept normal food (meat, fish, seeds) for adopted animals as well as pet crops.
 

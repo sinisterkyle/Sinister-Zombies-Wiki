@@ -1,6 +1,6 @@
 # Ammo
 
-All 25 calibres in the TaCZ default gun pack. Ammo is made at the **Ammo Assembly Table**; each craft makes a batch of rounds.
+All 25 calibers in the TaCZ default gun pack. Ammo is made at the **Ammo Assembly Table**; each craft makes a batch of rounds.
 
 {{ ammo }}
 

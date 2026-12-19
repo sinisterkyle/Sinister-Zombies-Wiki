@@ -32,7 +32,8 @@
 "minecraft:beetroot_seeds",
 "minecraft:melon_seeds",
 "minecraft:pumpkin_seeds",
-"minecraft:wheat_seeds"
+"minecraft:wheat_seeds",
+"car:canola_seeds"
 ],
 "alexsmobs:crow_foodstuffs": [
 "minecraft:egg",
@@ -44,7 +45,8 @@
 "minecraft:beetroot_seeds",
 "minecraft:melon_seeds",
 "minecraft:pumpkin_seeds",
-"minecraft:wheat_seeds"
+"minecraft:wheat_seeds",
+"car:canola_seeds"
 ],
 "alexsmobs:elephant_foodstuffs": [
 "minecraft:jungle_leaves",
@@ -647,6 +649,64 @@
 "minecraft:stripped_warped_hyphae",
 "minecraft:stripped_cherry_wood"
 ],
+"curios:back": [
+"sinisterarmory:shadow_pack",
+"sinisterarmory:shadow_pack_gold",
+"sinisterarmory:shadow_pack_diamond",
+"sinisterarmory:shadow_pack_netherite",
+"sinisterarmory:woodland_pack",
+"sinisterarmory:woodland_pack_gold",
+"sinisterarmory:woodland_pack_diamond",
+"sinisterarmory:woodland_pack_netherite",
+"sinisterarmory:olive_pack",
+"sinisterarmory:olive_pack_gold",
+"sinisterarmory:olive_pack_diamond",
+"sinisterarmory:olive_pack_netherite",
+"sinisterarmory:coyote_pack",
+"sinisterarmory:coyote_pack_gold",
+"sinisterarmory:coyote_pack_diamond",
+"sinisterarmory:coyote_pack_netherite",
+"sinisterarmory:slate_pack",
+"sinisterarmory:slate_pack_gold",
+"sinisterarmory:slate_pack_diamond",
+"sinisterarmory:slate_pack_netherite",
+"sinisterarmory:crimson_pack",
+"sinisterarmory:crimson_pack_gold",
+"sinisterarmory:crimson_pack_diamond",
+"sinisterarmory:crimson_pack_netherite",
+"sinisterarmory:steel_pack",
+"sinisterarmory:steel_pack_gold",
+"sinisterarmory:steel_pack_diamond",
+"sinisterarmory:steel_pack_netherite",
+"sinisterarmory:void_operator_pack",
+"sinisterarmory:sakura_pack",
+"sinisterarmory:sakura_pack_gold",
+"sinisterarmory:sakura_pack_diamond",
+"sinisterarmory:sakura_pack_netherite",
+"sinisterarmory:spring_wisp_pack",
+"sinisterarmory:spring_wisp_pack_gold",
+"sinisterarmory:spring_wisp_pack_diamond",
+"sinisterarmory:spring_wisp_pack_netherite",
+"sinisterarmory:briar_rose_pack",
+"sinisterarmory:briar_rose_pack_gold",
+"sinisterarmory:briar_rose_pack_diamond",
+"sinisterarmory:briar_rose_pack_netherite",
+"sinisterarmory:cotton_candy_pack",
+"sinisterarmory:cotton_candy_pack_gold",
+"sinisterarmory:cotton_candy_pack_diamond",
+"sinisterarmory:cotton_candy_pack_netherite",
+"sinisterarmory:stormcaller_pack",
+"sinisterarmory:stormcaller_pack_gold",
+"sinisterarmory:stormcaller_pack_diamond",
+"sinisterarmory:stormcaller_pack_netherite",
+"sinisterarmory:prismatic_pack",
+"sophisticatedbackpacks:backpack",
+"sophisticatedbackpacks:copper_backpack",
+"sophisticatedbackpacks:iron_backpack",
+"sophisticatedbackpacks:gold_backpack",
+"sophisticatedbackpacks:diamond_backpack",
+"sophisticatedbackpacks:netherite_backpack"
+],
 "curios:head": [
 "create:goggles"
 ],
@@ -799,13 +859,17 @@
 "minecraft:carrot",
 "minecraft:nether_wart",
 "minecraft:potato",
-"minecraft:wheat"
+"minecraft:wheat",
+"car:canola"
 ],
 "forge:crops/banana": [
 "alexsmobs:banana"
 ],
 "forge:crops/beetroot": [
 "minecraft:beetroot"
+],
+"forge:crops/canola": [
+"car:canola"
 ],
 "forge:crops/carrot": [
 "minecraft:carrot"
@@ -1253,6 +1317,9 @@
 "forge:ingots/steel": [
 "marbledsapi:steel_ingot"
 ],
+"forge:ingots/titanium": [
+"k_turrets:titanium_ingot"
+],
 "forge:ingots/zinc": [
 "create:zinc_ingot"
 ],
@@ -1463,10 +1530,14 @@
 ],
 "forge:rods": [
 "minecraft:blaze_rod",
-"minecraft:stick"
+"minecraft:stick",
+"car:iron_stick"
 ],
 "forge:rods/blaze": [
 "minecraft:blaze_rod"
+],
+"forge:rods/iron": [
+"car:iron_stick"
 ],
 "forge:rods/wooden": [
 "minecraft:stick"
@@ -1495,10 +1566,14 @@
 "minecraft:beetroot_seeds",
 "minecraft:melon_seeds",
 "minecraft:pumpkin_seeds",
-"minecraft:wheat_seeds"
+"minecraft:wheat_seeds",
+"car:canola_seeds"
 ],
 "forge:seeds/beetroot": [
 "minecraft:beetroot_seeds"
+],
+"forge:seeds/canola": [
+"car:canola_seeds"
 ],
 "forge:seeds/melon": [
 "minecraft:melon_seeds"
@@ -2477,7 +2552,8 @@
 "minecraft:raw_gold",
 "minecraft:raw_gold_block",
 "create:golden_sheet",
-"create:crushed_raw_gold"
+"create:crushed_raw_gold",
+"car:gold_license_plate_holder"
 ],
 "minecraft:piglin_repellents": [
 "minecraft:soul_torch",

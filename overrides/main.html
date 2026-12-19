@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% macro pages(nodes) %}
+{% for entry in nodes %}
+{% if entry.is_section %}
+<h3>{{ entry.title | replace('&amp;', '&') | e }}</h3>
+{{ pages(entry.children) }}
+{% else %}
+<a href="{{ entry.url | url }}" {% if entry == page %}aria-current="page"{% endif %}>{{ entry.title | replace('&amp;', '&') | e }}</a>
+{% endif %}
+{% endfor %}
+{% endmacro %}
+{% block content %}
+{% set icons = ['favicon.png','mystery-box-key.png','icons-hd/minecraft_writable_book.png','icons-hd/petmod_pet_manager.png','icons-hd/bankaimc_netherite_katana.png','icons-hd/minecraft_zombie_head.png','icons-hd/tacz/ak47.png','icons-hd/marbledsarsenal_black_gp5_gas_mask.png','icons-hd/tacz/sinisterarmory_ray_mk2.png','icons-hd/create_cogwheel.png','icons-hd/minecraft_map.png','icons-hd/minecraft_crafting_table.png','icons-hd/minecraft_chest.png'] %}
+<div class="field-ui">
+<div class="field-bar">
+<button type="button" data-map><img src="{{ 'assets/icons-hd/minecraft_map.png' | url }}" width="22" height="22" alt=""> Field map</button>
+<span>{{ page.title if page != nav.homepage else "" }}</span>
+<button type="button" data-pin aria-pressed="false">☆ Save page</button>
+</div>
+<nav class="gear-rail" aria-label="Guide sections">
+{% for item in nav.items %}
+{% set icon = 'assets/' ~ (icons[loop.index0] | default('favicon.png')) %}
+{% if item.is_section %}
+<button type="button" data-section="sector-{{ loop.index }}" aria-haspopup="dialog" class="{{ 'current' if item.active }}">
+{% else %}
+<a href="{{ item.url | url }}" class="{{ 'current' if item.active }}">
+{% endif %}
+<img src="{{ icon | url }}" alt=""><span>{{ item.title | replace('&amp;', '&') | e }}</span>
+{% if item.is_section %}</button>{% else %}</a>{% endif %}
+{% endfor %}
+</nav>
+<dialog class="field-map" aria-label="Field map">
+<header><strong>Field map</strong><button type="button" data-close aria-label="Close map">✕</button></header>
+<div class="map-grid">
+<section data-saved><h2>Saved pages</h2><div></div></section>
+{% for item in nav.items %}
+<section id="sector-{{ loop.index }}">
+{% if item.is_section %}<h2>{{ item.title | replace('&amp;', '&') | e }}</h2>{{ pages(item.children) }}
+{% if item.title == 'Sinister Armory' %}<a href="{{ 'tacz/sinister-armory-weapons/' | url }}">Custom Weapons</a>{% endif %}
+{% else %}{{ pages([item]) }}{% endif %}
+</section>
+{% endfor %}
+</div>
+</dialog>
+</div>
+{{ super() }}
+{% endblock %}
+

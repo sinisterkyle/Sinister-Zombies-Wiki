@@ -1,0 +1,181 @@
+{
+"skins": [
+{
+"n": 2,
+"weight": 100,
+"chance": 3.7
+},
+{
+"n": 3,
+"weight": 100,
+"chance": 3.7
+},
+{
+"n": 4,
+"weight": 100,
+"chance": 3.7
+},
+{
+"n": 5,
+"weight": 100,
+"chance": 3.7
+},
+{
+"n": 6,
+"weight": 75,
+"chance": 2.8
+},
+{
+"n": 7,
+"weight": 100,
+"chance": 3.7
+},
+{
+"n": 8,
+"weight": 100,
+"chance": 3.7
+},
+{
+"n": 9,
+"weight": 100,
+"chance": 3.7
+},
+{
+"n": 10,
+"weight": 25,
+"chance": 0.9
+},
+{
+"n": 11,
+"weight": 100,
+"chance": 3.7
+},
+{
+"n": 12,
+"weight": 100,
+"chance": 3.7
+},
+{
+"n": 13,
+"weight": 100,
+"chance": 3.7
+},
+{
+"n": 14,
+"weight": 100,
+"chance": 3.7
+},
+{
+"n": 15,
+"weight": 100,
+"chance": 3.7
+},
+{
+"n": 16,
+"weight": 50,
+"chance": 1.9
+},
+{
+"n": 17,
+"weight": 50,
+"chance": 1.9
+},
+{
+"n": 18,
+"weight": 100,
+"chance": 3.7
+},
+{
+"n": 19,
+"weight": 100,
+"chance": 3.7
+},
+{
+"n": 20,
+"weight": 100,
+"chance": 3.7
+},
+{
+"n": 21,
+"weight": 100,
+"chance": 3.7
+},
+{
+"n": 22,
+"weight": 100,
+"chance": 3.7
+},
+{
+"n": 23,
+"weight": 100,
+"chance": 3.7
+},
+{
+"n": 24,
+"weight": 100,
+"chance": 3.7
+},
+{
+"n": 25,
+"weight": 100,
+"chance": 3.7
+},
+{
+"n": 26,
+"weight": 100,
+"chance": 3.7
+},
+{
+"n": 27,
+"weight": 100,
+"chance": 3.7
+},
+{
+"n": 28,
+"weight": 100,
+"chance": 3.7
+},
+{
+"n": 29,
+"weight": 100,
+"chance": 3.7
+},
+{
+"n": 30,
+"weight": 100,
+"chance": 3.7
+}
+],
+"total_weight": 2700,
+"glow": [
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16,
+17,
+18,
+19,
+20,
+21,
+22,
+23,
+24,
+25,
+26,
+27,
+28,
+29,
+30
+]
+}

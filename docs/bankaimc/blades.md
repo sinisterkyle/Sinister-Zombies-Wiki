@@ -59,8 +59,9 @@ The **Heilig Bogen** is a Quincy spirit bow. It doesn't count as a blade and has
 
 - **No arrows needed.** It fires Reishi arrows made of spirit energy. Holding the draw keeps firing, one fully charged arrow every 1.5 seconds.
 - **Damage:** 14 per fully charged shot, +2.4 per level of Power (up to Power V).
-- Press ++r++ while holding it to cast **Licht Regen**, a rain of spirit arrows (6 s cooldown, costs 5 durability).
+- Press ++v++ while holding it to cast **Licht Regen**, a rain of spirit arrows (6 s cooldown, costs 5 durability).
+- Its tooltip tracks kills made with the bow.
 - 1,200 durability. Accepts Power, Unbreaking and Mending. Repaired with Diamonds.
-- Crafted from Diamonds and String, or dropped by [Hollows](hollows.md) (5% chance, +1% per level of Looting).
+- Crafted from Diamonds and String, or dropped by [Hollows](hollows.md) (5% chance, plus 1 percentage point per level of Looting in the current config).
 
 {{ recipe bankaimc:heilig_bogen }}

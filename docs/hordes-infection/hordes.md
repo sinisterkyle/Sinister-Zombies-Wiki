@@ -2,68 +2,65 @@
 
 > *"You hear the howls of a nearby horde"*: the chat message that starts every horde.
 
-A horde is a **personal event**: it is scheduled for each player from their own playtime, and its mobs spawn around and track that player.
+A horde is a **personal event**: it's scheduled from **your own playtime**, and its mobs spawn around you and hunt you. Sinister Zombies runs hordes much more often, and much bigger, than The Hordes normally does.
 
-## When hordes come
+## The horde cycle
 
-| Setting | Default | Meaning |
-|---|---|---|
-| Days between hordes | **10** | Horde days are day 10, 20, 30… of *your* playtime |
-| Start time | **18000** (midnight) | The horde begins at midnight on a horde day |
-| Random delay | 0 days | Hordes are not randomly delayed |
-| First day | No horde on day 0 | |
-| Paused when offline | Yes | Horde timers and the daylight cycle pause while nobody is online |
+| | On the Sinister Zombies server |
+|---|---|
+| **How often** | Every **3 days** of your own playtime: day 3, 6, 9, 12… |
+| **When it starts** | At **nightfall** (time 13000) on your horde day |
+| **How long** | **5000 ticks** (about 4 minutes 10 seconds), so it's over by midnight |
+| **Waves** | A new wave every **800 ticks** (40 seconds): **6 waves** per horde, the first 10 seconds in |
+| **Wave size** | **30 mobs**, plus **15 more for every horde so far** (45 on day 3, 60 on day 6…) |
+| **Cap** | Spawning pauses while **350** of your horde mobs are alive |
+| **Where they spawn** | About **75 blocks** away in one direction, in a dark spot out of water, then they path straight to you |
 
-On a horde night you can't sleep: *"A feeling of impending dread prevents you from sleeping."* A horde scheduled for any online player also stops everyone else from skipping that night (*"…is restless, it seems this night will be eventful"*).
+"Your playtime" is the time you've spent online, counted in 20-minute Minecraft days, so a player who joins late gets their own first horde on their own day 3. The server pauses the day/night cycle and any running horde while nobody is online.
 
-## How a horde plays out
+!!! warning "You can't sleep through it"
+    On a horde day you can't sleep at night: *"A feeling of impending dread prevents you from sleeping."*
 
-- The horde lasts **6000 ticks**: midnight until sunrise.
-- A **wave** spawns every **1000 ticks** (about 50 seconds), so a full night is six waves.
-- Each wave is **25 mobs**. Every horde you survive makes the next one **5% bigger** (×1.05).
-- No more than **160** horde mobs can be alive at once.
-- Mobs spawn about **75 blocks** away, avoiding lit areas where possible, and path straight to you.
-- If several players are close together, each player's horde is scaled down to 80%.
-- When it ends: *"The air is quiet, the horde has stopped."*
+### Wave sizes
+
+| Horde day | Mobs per wave | Whole horde (6 waves) |
+|:-:|:-:|:-:|
+| 3 | 45 | 270 |
+| 6 | 60 | 360 |
+| 9 | 75 | 450 |
+| 12 | 90 | 540 |
+| 15 | 105 | 630 |
+| 18 | 120 | 720 |
+| 21 | 135 | 810 |
+| 30 | 180 | 1,080 |
+| 42 | 240 | 1,440 |
+| 51 | 285 | 1,710 |
+| 60 | 330 | 1,980 |
+
+The whole-horde totals assume you kill as fast as they arrive: from about day 18, the 350-mob cap stops later waves if you let the horde pile up.
+
+**Playing together:** for every other player within **25 blocks** who is fighting their own horde at the same time, your waves are 20% smaller (×0.8). Groups get several smaller hordes instead of several full ones on top of each other.
 
 ## Which mobs come
 
-The mobs in a horde depend on **which horde day it is**. In ocean biomes (except frozen oceans) hordes use a separate table of drowned instead.
+What spawns depends on the **horde day**. Because hordes come every 3 days, each horde lands in one of these bands:
 
-| Mob | Weight | Days | Notes |
-|---|---|---|---|
-| Zombie | 35 | 0–20 | |
-| Zombie Villager | 1 | 0–20 | |
-| Zombie Horse | 3 | 20–40 | |
-| Husk | 40 | 20–40 | |
-| Drowned | 3 | 30–40 | Holding a trident |
-| Zoglin | 3 | 40 only | |
-| Zombified Piglin | 10 | 40 onwards | |
-| Husk | 25 | 50 onwards | |
-| Zoglin | 3 | 50 onwards | Ridden by a trident drowned |
-| Zombie Horse | 3 | 50 onwards | Ridden by a trident drowned |
+| Horde days | The horde is | |
+|---|---|---|
+| **3 – 18** | Zombies (97%), the odd zombie villager | <img src="../../assets/mobs/vanilla/zombie.png" alt="Zombie" class="tbl-mob"> |
+| **21 – 27** | Husks (93%), zombie horses (7%) | <img src="../../assets/mobs/vanilla/husk.png" alt="Husk" class="tbl-mob"> |
+| **30 – 39** | Husks (87%), zombie horses and trident drowned (7% each) | <img src="../../assets/mobs/vanilla/drowned.png" alt="Drowned" class="tbl-mob"> |
+| **42 – 48** | **Only zombified piglins** | <img src="../../assets/mobs/vanilla/zombified_piglin.png" alt="Zombified Piglin" class="tbl-mob"> |
+| **51 onward** | Husks (61%), zombified piglins (24%), plus zoglins and zombie horses each carrying a trident drowned (7% each) | <img src="../../assets/mobs/vanilla/husk.png" alt="Husk" class="tbl-mob"> |
 
-Weights are relative within the mobs allowed on that day. In practice:
-
-| Horde day | What you face |
-|---|---|
-| **10** | Zombies, with the odd zombie villager |
-| **20** | Mostly husks and zombies, a few zombie horses |
-| **30** | Husks, zombie horses, trident drowned |
-| **40** | Husks, zombified piglins, zombie horses, zoglins, trident drowned |
-| **50+** | Husks and zombified piglins, plus zoglins and zombie horses carrying trident-wielding drowned |
-
-<div class="mob-row">
-  <div class="mob-card"><div class="mob-img"><img src="../../assets/mobs/vanilla/zombie.png" alt="Zombie"></div><div class="mob-text"><strong>Zombie</strong><span>Days 10–20</span></div></div>
-  <div class="mob-card"><div class="mob-img"><img src="../../assets/mobs/vanilla/husk.png" alt="Husk"></div><div class="mob-text"><strong>Husk</strong><span>Day 20 onwards</span></div></div>
-  <div class="mob-card"><div class="mob-img"><img src="../../assets/mobs/vanilla/drowned.png" alt="Drowned"></div><div class="mob-text"><strong>Drowned</strong><span>With a trident from day 30</span></div></div>
-  <div class="mob-card"><div class="mob-img"><img src="../../assets/mobs/vanilla/zombified_piglin.png" alt="Zombified Piglin"></div><div class="mob-text"><strong>Zombified Piglin</strong><span>Day 40 onwards</span></div></div>
-</div>
+!!! info "Why some mobs never show up"
+    The horde table also has zoglins on day 40 and husk/horse overlaps on day 20, but horde days are always multiples of 3, so those exact days never come up.
 
 ## Preparing for a horde
 
-- **Light the area around your base.** Horde mobs try to avoid spawning in light, which pushes them further out.
-- **Build walls, not just doors.** Hordes path to you specifically and arrive from every direction.
-- **Carry golden apples.** Every zombie-type hit is an infection roll ([Infection](infection.md)).
-- **Fight together but not on top of each other.** Nearby players get smaller hordes each, but the mobs add up.
-- **Pets help.** Happy [pets](../insane-pets/care.md#combat-and-levels) attack whatever attacks you and level up from the kills. A pet that is "killed" just goes home to rest.
+- **Count your own days.** Hordes follow your playtime, not the world day that [SeasonTracker](../serene-seasons.md#the-calendar) shows, so a horde can come on a different night for each player.
+- **Be home before nightfall.** Hordes start at dusk, not midnight.
+- **Light up and wall in.** Mobs spawn in the dark about 75 blocks out and come at you from one direction per wave. Walls and a lit perimeter buy time; some mobs [break glass, doors and fence gates](../hostile-mobs.md#smarter-mobs).
+- **Bring guns and ammo.** A [shotgun](../tacz/weapons.md#shotguns) or rifle thins a wave fast, but gunfire also pulls in other hostile mobs within 32 blocks.
+- **Carry golden apples.** Any zombie-type hit can [infect](infection.md) you.
+- **Pets help.** Happy [pets](../insane-pets/care.md#combat-and-levels) fight whatever attacks you, and level up from the kills.

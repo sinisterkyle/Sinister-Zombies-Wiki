@@ -1,6 +1,6 @@
 # Crafting Recipes
 
-Every recipe on this wiki is read straight from the recipe files inside the mod JARs, and drawn with real Minecraft GUI textures and in-game item renders. Slots that accept several items (for example *any planks*) cycle through them; hover a slot to see what it accepts. The small grey line under each recipe is its recipe id.
+Every recipe on this wiki is read straight from the recipe files inside the mod JARs, and drawn with real Minecraft GUI textures and in-game item renders. Slots that accept several items (for example *any planks*) cycle through them; hover a slot to see what it accepts. The small gray line under each recipe is its recipe id.
 
 <ul class="fact-strip">
   <li><b>37</b> Insane Pets recipes</li>

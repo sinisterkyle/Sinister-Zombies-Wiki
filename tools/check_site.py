@@ -141,6 +141,13 @@ for page, pr in pages.items():
             continue
         seen.add(rid)
         ns, path = rid.split(':', 1)
+        if rid == 'cure_inc:brewing/filtered_quality_anti':
+            # registered in code (MakeitmoreBrewingRecipe), checked by hand against the decompiled class
+            got = [set(icon_ids(x['imgs'])) for x in r['slots']]
+            want = [{'cure_inc:filtered_standard_anti'}, {'minecraft:fermented_spider_eye'}, {'cure_inc:filtered_quality_anti'}]
+            if [g & w for g, w in zip(got, want)] != want:
+                problems.append(f'{rid}: brewing slots {got}')
+            continue
         f = os.path.join(JARS, ns, 'data', ns, 'recipes', path + '.json')
         if r.get('kind') == 'workbench' or (ns == 'tacz' and not os.path.exists(f)):
             f = os.path.join(TACZ_PACK, path + '.json')
@@ -171,6 +178,8 @@ for page, pr in pages.items():
             problems.append(f'{rid}: recipe file not found for verification'); continue
         d = json.load(open(f))
         t = d['type'] if ':' in d['type'] else 'minecraft:' + d['type']
+        if t == 'sophisticatedbackpacks:backpack_upgrade':
+            t = 'minecraft:crafting_shaped'
         if t == 'minecraft:crafting_shaped':
             expect = {}
             for j, row in enumerate(d['pattern']):

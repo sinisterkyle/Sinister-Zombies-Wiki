@@ -4,30 +4,11 @@ Hits from zombie-type mobs can give you the **Infection** status effect. Left al
 
 ## Who can infect you
 
-Every hit (that actually deals damage) from one of these mobs rolls for infection:
+Every hit that deals damage from one of these mobs has a **10% chance** to infect you on the Sinister Zombies server:
 
-| Mob | Infectivity |
-|---|---|
-| Husk, Player Husk | 80% |
-| Zombie, Zombie Villager, Player Zombie | 75% |
-| Drowned, Drowned Player, Zombie Horse, Zombified Piglin | 70% |
-| Zoglin | 50% |
+Zombies, zombie villagers, husks, drowned, zombie horses, zombified piglins, zoglins, and the [player zombies](zombie-players.md) left by infected players. The chance is the same for every mob and **armor doesn't change it**; it only stops the damage. You can't be infected again while you're already infected.
 
-**Chance to be infected = infectivity × (1 − your infection resistance).** Players start with **25% resistance**, so an unarmoured player hit by a zombie has a 56% chance to be infected. You can't be infected again while you're already infected.
-
-## Armour and infection
-
-Each piece of vanilla armour you wear multiplies your infection resistance (leather and chainmail ×1.05 per piece, iron and gold ×1.10, diamond ×1.15, netherite ×1.20).
-
-| Full set | Resistance | Zombie hit | Husk hit | Drowned hit |
-|---|---|---|---|---|
-| None | 25.0% | 56% | 60% | 53% |
-| Leather or chainmail | 30.4% | 52% | 56% | 49% |
-| Iron or gold | 36.6% | 48% | 51% | 44% |
-| Diamond | 43.7% | 42% | 45% | 39% |
-| Netherite | 51.8% | 36% | 39% | 34% |
-
-A Turtle Shell counts like a netherite piece (×1.20). Horse armour protects horses the same way.
+A 10% chance per hit adds up fast in a horde: after 7 hits you're more likely infected than not, and 20 hits make it about 88%.
 
 ## The four stages
 
@@ -39,7 +20,7 @@ A Turtle Shell counts like a netherite piece (×1.20). Horse armour protects hor
 | Infection IV | 5 min | Fastest hunger drain · 30% slower movement |
 | *End of stage IV* | — | You die: *"… succumbed to infection."* |
 
-So you have **20 minutes** from the first bite. Dying for **any** reason while infected also turns you into a zombie player.
+So you have **20 minutes** from the first bite. Dying for **any** reason while infected also turns you into a [zombie player](zombie-players.md).
 
 ## Curing it
 
@@ -47,27 +28,32 @@ So you have **20 minutes** from the first bite. Dying for **any** reason while i
 
 - **Eat a Golden Apple or an Enchanted Golden Apple** to cure the infection immediately.
 - An **Enchanted Golden Apple** also gives **Infection Immunity for 150 seconds**: no new infections while it lasts.
-- Each time you're cured, your *next* infections run a little faster: every stage is 5% shorter per previous cure (×0.95 each time). This resets when you die.
+- Each time you're cured, your *next* infections run a little faster: every stage is 5% shorter per previous cure (×0.95 each time).
+
+Need a lot of gold? See [automating gold with Create](index.md).
+
+!!! tip "Vaccines: cure and immunity"
+    **Cure Inc.** syringe shots cure you too, and the Standard and Quality vaccines make you **immune to infection** afterwards (25 minutes, or until you die or drink milk). Unlike apples, they don't make your next infection faster. See [Cure Inc. Vaccines](cure-inc.md).
 
 !!! tip "Cure your animals and villagers too"
     Right-click an infected mob (not a player) with a cure to heal it.
 
 ## Infected animals and villagers
 
-Some mobs can be infected too. If they die while infected they come back as a zombie version:
+Zombie-type mobs can infect other mobs too. If an infected mob dies, it comes back as a zombie version. Zombies actively hunt these mobs to spread the infection.
 
-| Mob | Becomes | Natural resistance |
+| Mob | Becomes | Chance per hit |
 |---|---|---|
-| Villager | Zombie Villager | 15% |
-| Wandering Trader | Zombie Wandering Trader | 15% |
-| Pillager | Zombie Pillager | 15% |
-| Vindicator | Zombie Vindicator | 65% |
+| Villager | Zombie Villager | 25% |
+| Wandering Trader | Zombie Wandering Trader | 75% |
+| Pillager | Zombie Pillager | 75% |
+| Piglin | Zombified Piglin | 75% |
+| Horse | Zombie Horse | 65% |
 | Evoker | Zombie Evoker | 50% |
-| Illusioner | Zombie Illusioner | 60% |
-| Witch | Zombie Witch | 70% |
-| Horse | Zombie Horse | 35% |
-| Piglin | Zombified Piglin | 15% |
-| Piglin Brute | Zombified Piglin Brute | 65% |
-| Hoglin | Zoglin | 85% |
+| Vindicator | Zombie Vindicator | 35% |
+| Piglin Brute | Zombified Piglin Brute | 35% |
+| Witch | Zombie Witch | 25% |
+| Hoglin | Zoglin | 15% |
+| Illusioner | Zombie Illusioner | 15% |
 
-Zombies actively target these mobs to spread the infection. Remember that **zombie villagers can't be cured** with the vanilla weakness-and-golden-apple method in this pack.
+**Zombie villagers can be cured** the vanilla way on this server: throw a Splash Potion of Weakness at one, then feed it a Golden Apple.

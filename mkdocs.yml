@@ -7,6 +7,7 @@ edit_uri: edit/main/docs/
 
 theme:
   name: material
+  custom_dir: overrides
   language: en
   logo: assets/logo-header.png
   favicon: assets/favicon.png
@@ -54,9 +55,14 @@ markdown_extensions:
 
 extra_css:
   - stylesheets/extra.css
+  - stylesheets/containment.css
+  - stylesheets/field.css
 
 extra_javascript:
   - javascripts/sz.js
+  - javascripts/containment.js
+  - javascripts/field.js
+  - javascripts/guns3d.js
 
 nav:
   - Home: index.md
@@ -87,6 +93,7 @@ nav:
   - TaCZ Guns:
       - tacz/index.md
       - Weapons: tacz/weapons.md
+      - Sinister Armory: tacz/sinister-armory-weapons.md
       - Ammo: tacz/ammo.md
       - Attachments: tacz/attachments.md
   - Military Gear:
@@ -96,13 +103,14 @@ nav:
       - Plate Carriers: marbleds-arsenal/plate-carriers.md
       - Helmets & Gas Masks: marbleds-arsenal/helmets.md
       - Melee Weapons: marbleds-arsenal/weapons.md
-      - Sinister Armory:
-          - marbleds-arsenal/sinister-armory/index.md
-          - Goggles & Gas Masks: marbleds-arsenal/sinister-headgear.md
-          - Shields: marbleds-arsenal/sinister-shields.md
-          - Drones: marbleds-arsenal/sinister-drones.md
-          - Tactical Backpacks: marbleds-arsenal/sinister-backpacks.md
-          - Healing: marbleds-arsenal/sinister-healing.md
+  - Sinister Armory:
+      - marbleds-arsenal/sinister-armory/index.md
+      - Goggles & Gas Masks: marbleds-arsenal/sinister-headgear.md
+      - Shields: marbleds-arsenal/sinister-shields.md
+      - Drones: marbleds-arsenal/sinister-drones.md
+      - Tactical Backpacks: marbleds-arsenal/sinister-backpacks.md
+      - Healing: marbleds-arsenal/sinister-healing.md
+      - Throwables: marbleds-arsenal/sinister-armory/throwables.md
   - Create:
       - create/index.md
       - Kinetics & Components: create/components.md
@@ -140,11 +148,8 @@ copyright: "Sinister Zombies community wiki · Minecraft is © Mojang Studios. N
 
 extra:
   generator: false
-  # Home-page install button. When you upload a new pack version, paste its
-  # install link here (CurseForge > Files > the file > Install).
   modpack:
     page: https://www.curseforge.com/minecraft/modpacks/sinister-zombies
-    install: https://www.curseforge.com/minecraft/modpacks/sinister-zombies/install/
   social:
     - icon: simple/curseforge
       link: https://www.curseforge.com/minecraft/modpacks/sinister-zombies
@@ -152,3 +157,7 @@ extra:
     - icon: simple/discord
       link: https://discord.gg/jsFAdMU7wf
       name: Sinister Zombies Discord
+
+
+
+
