@@ -285,3 +285,18 @@ body:has(.field-ui[data-ready]) .md-header label[for="__drawer"] { display:none 
 html.breach-effects-off :is(.sz-city-lights,.sz-storm) { display:none }
 @media(prefers-reduced-motion:reduce) { .sz-city-lights,.sz-storm { display:none } }
 .sa-dialog .sa-design-credit { display:block; margin-top:12px; font-size:.65rem; font-style:italic; line-height:1.5; color:var(--sz-text-dim); }
+.gun-img[data-preview]{position:relative;cursor:zoom-in}
+.gun-img[data-preview]::after{content:"⛶ 3D";position:absolute;bottom:3px;right:3px;background:#141416e6;color:#ffab91;padding:3px 6px;font:600 11px monospace;border:1px solid #633431}
+.gun-img[data-preview]:is(:hover,:focus-visible){outline:1px solid #ff6149}
+.gun-view{position:relative;grid-column:1/-1;margin:12px 0;padding:0;width:100%;background:#141417;color:white;border:1px solid #763433;border-top:3px solid #ff594c;scroll-margin:130px 0 20px}
+.gun-view header,.gun-view footer{display:flex;align-items:center;padding:14px 18px;gap:10px;background:linear-gradient(105deg,#30191c,#141416);font:14px system-ui}
+.gun-view small{font:600 11px monospace;letter-spacing:.15em;color:#ff957c}
+.md-typeset .gun-view h2{font-size:clamp(17px,3vw,25px);margin:3px 0 0}
+.gun-view button{color:white;cursor:pointer;padding:9px 12px;border:1px solid #71403b;background:#241c20}
+.gun-view header button{margin-left:auto;font-size:22px;padding:2px 10px}
+.gun-view .reset,.gun-view button:hover{background:#79282b;border-color:#dc5647}
+.gun-view canvas{display:block;width:100%;height:clamp(210px,40vh,380px);touch-action:none;cursor:grab;background:linear-gradient(#ffffff06 1px,transparent 1px) center/32px 32px,linear-gradient(90deg,#ffffff06 1px,transparent 1px) center/32px 32px,radial-gradient(ellipse,#45434a,#1d1e24 65%,#111216)}
+.gun-view canvas:active{cursor:grabbing}
+.gun-view footer span{margin-right:auto;color:#c9c2c2}
+.gun-view p{position:absolute;top:45%;width:100%;text-align:center}
+@media(max-width:560px){.gun-view footer span{display:none}.gun-view footer{justify-content:center;padding:10px;font-size:12px}}
