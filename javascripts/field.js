@@ -131,3 +131,53 @@
   if (typeof document$ !== 'undefined') document$.subscribe(fitRail);
   fitRail();
 })();
+
+
+// Fetch only on Installation & Joining. The static link works without JS or CFWidget.
+(() => {
+  const project = 1829669;
+  const files = 'https://www.curseforge.com/minecraft/modpacks/sinister-zombies/files/';
+  let busy = false;
+  async function updatePack() {
+    const badge = document.querySelector('[data-sz-pack]');
+    if (!badge || busy) return;
+    busy = true;
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 8000);
+    let label = 'Latest release on CurseForge', target = 'all';
+    try {
+      const response = await fetch('https://api.cfwidget.com/' + project, {
+        signal: controller.signal, credentials: 'omit', referrerPolicy: 'no-referrer', cache: 'no-cache'
+      });
+      if (!response.ok) throw Error('Feed unavailable');
+      const data = await response.json();
+      if (Number(data.id) !== project) throw Error('Unexpected project');
+      const latest = data.files.filter(f => f.type === 'release' &&
+        Number.isSafeInteger(f.id) && Number.isFinite(Date.parse(f.uploaded_at)) &&
+        f.versions?.includes('Forge') && f.versions.includes('1.20.1') &&
+        !/server[\s_-]*pack/i.test(f.name))
+        .sort((a,b) => Date.parse(b.uploaded_at) - Date.parse(a.uploaded_at) || b.id - a.id)[0];
+      const version = (latest.display || latest.name).replace(/\.zip$/i, '')
+        .replace(/^sinister[\s_-]*zombies[\s_:-]*/i, '').trim();
+      if (!version || version.length > 64) throw Error('Missing version');
+      const date = new Date(latest.uploaded_at).toLocaleDateString('en-US',
+        {month:'short', day:'numeric', year:'numeric', timeZone:'UTC'});
+      label = version + ' (' + date + ')';
+      target = String(latest.id);
+    } catch {
+      // Never leave an old release labeled as current after a failed check.
+    } finally {
+      clearTimeout(timer);
+      busy = false;
+    }
+    const current = document.querySelector('[data-sz-pack]');
+    if (current) {
+      current.href = files + target;
+      current.textContent = label;
+    }
+  }
+  if (typeof document$ !== 'undefined') document$.subscribe(updatePack);
+  else updatePack();
+  setInterval(() => { if (!document.hidden) updatePack(); }, 15 * 60 * 1000);
+})();
+
