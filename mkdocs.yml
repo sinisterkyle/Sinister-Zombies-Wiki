@@ -59,6 +59,7 @@ extra_css:
   - stylesheets/field.css
   - stylesheets/farmers-delight.css
   - stylesheets/decor.css
+  - stylesheets/survival.css
   - stylesheets/sportsmc.css
 
 extra_javascript:
@@ -66,6 +67,7 @@ extra_javascript:
   - javascripts/containment.js
   - javascripts/field.js
   - javascripts/guns3d.js
+  - javascripts/survival.js
 
 nav:
   - Home: index.md
@@ -122,6 +124,7 @@ nav:
       - create/index.md
       - Kinetics & Components: create/components.md
       - Processing: create/processing.md
+      - Create Add-ons: create/addons.md
       - Crafting Recipes: create/crafting.md
       - Stonecutting: create/stonecutting.md
   - SportsMC:
@@ -155,6 +158,13 @@ nav:
       - Controllers & Trim: storage-logistics/network.md
       - Keys & Labels: storage-logistics/keys.md
       - Upgrades & Redstone: storage-logistics/upgrades.md
+  - Immersive Aircraft:
+      - immersive-aircraft/index.md
+      - Components: immersive-aircraft/components.md
+      - Upgrades: immersive-aircraft/upgrades.md
+      - Weapons & Optics: immersive-aircraft/weapons.md
+  - Ender Telepads:
+      - ender-telepads/index.md
   - World:
       - World Generation: world-generation.md
       - Natural Chest Loot: world-loot.md

@@ -29,6 +29,7 @@ The Blaze Burner has no crafting recipe: craft an **Empty Blaze Burner** and use
 | [Processing](processing.md) | Every machine recipe: crushing, milling, pressing, mixing, sawing, fan processing, deploying, filling, sequenced assembly… |
 | [Crafting Recipes](crafting.md) | All of Create's crafting-table, furnace and smithing recipes, searchable |
 | [Stonecutting](stonecutting.md) | Create's decorative stone and metal variants |
+| [Create Add-ons](addons.md) | Rail transport, building details, experience, Nether materials and salvage |
 | [Create item catalog](../items-and-blocks/create.md) | Every Create item and block with its in-game icon |
 
 !!! note "Only recipes active in this install"

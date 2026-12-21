@@ -10,7 +10,7 @@ Sinister Zombies is a Minecraft **1.20.1 Forge** survival modpack set in a ruine
 ## Where to go next
 
 - **[Installation & Joining](installation.md)**: install the pack and connect to the server.
-- **[Your First Nights](first-nights.md)**: what is different from vanilla and how to stay alive.
+- **[Your First Nights](first-nights.md)**: stay safe at spawn, set your home, stash a backup kit and prepare for the first horde.
 - **[Land Claims](land-claims.md)**: protect a large area with Cadmus chunks or make a small Flan claim for an outpost.
 
 ## What you start with

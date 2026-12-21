@@ -64,9 +64,9 @@ hide:
     <span class="sz-card-top"><img src="assets/icons-hd/tacz/ak47.png" data-cycle="assets/icons-hd/tacz/ak47.png,assets/icons-hd/tacz/glock_17.png,assets/icons-hd/tacz/aa12.png,assets/icons-hd/tacz/m4a1.png" alt=""><span><strong>TaCZ Guns</strong><small>70 guns · 128 attachments</small></span></span>
     <p>Loot guns from the Lost Cities or build them at the Gun Smith Table: stats, ammo and attachments.</p>
   </a>
-  <a class="sz-card" href="alexs-mobs/">
-    <span class="sz-card-top"><img src="assets/icons-hd/alexsmobs_spawn_egg_grizzly_bear.png" data-cycle="assets/icons-hd/alexsmobs_spawn_egg_grizzly_bear.png,assets/mobs/alexsmobs/bald_eagle.png,assets/mobs/alexsmobs/elephant.png,assets/mobs/alexsmobs/crocodile.png,assets/mobs/alexsmobs/capuchin_monkey.png" alt=""><span><strong>Alex's Mobs</strong><small>19 tameable animals</small></span></span>
-    <p>Tame bears, crows, elephants and more, then manage them from your Pets menu.</p>
+  <a class="sz-card" href="ender-telepads/">
+    <span class="sz-card-top"><img src="assets/telepads/telepad_networking_enabled.png" data-cycle="assets/telepads/telepad_networking_enabled.png,assets/telepads/ender_energy_scanner.png,assets/telepads/telepad_enabled.png,assets/telepads/pearl_shard.png" alt=""><span><strong>Ender Telepads</strong><small>Linked routes · Scanner</small></span></span>
+    <p>Link your safe house to an outpost or pick a destination on the go.</p>
   </a>
   <a class="sz-card" href="create/">
     <span class="sz-card-top"><img src="assets/icons-hd/create_cogwheel.png" data-cycle="assets/icons-hd/create_cogwheel.png,assets/icons-hd/create_goggles.png,assets/icons/create/mechanical_press.png,assets/icons/create/steam_engine.png,assets/icons/create/water_wheel.png" alt=""><span><strong>Create</strong><small>0.5.1.f</small></span></span>
@@ -87,6 +87,14 @@ hide:
   <a class="sz-card" href="storage-logistics/">
     <span class="sz-card-top"><img src="assets/storage/storagedrawers-oak_full_drawers_4.png" data-cycle="assets/storage/storagedrawers-oak_full_drawers_4.png,assets/storage/storagedrawers-controller.png,assets/storage/storagedrawers-warped_full_drawers_2.png,assets/storage/storagedrawers-compacting_drawers_3.png,assets/storage/storagedrawers-crimson_full_drawers_1.png,assets/storage/storagedrawers-drawer_key.png" alt=""><span><strong>Storage &amp; Logistics</strong><small>75 survival items</small></span></span>
     <p>Sort a supply run in two clicks with drawers, controllers and upgrades.</p>
+  </a>
+  <a class="sz-card" href="immersive-aircraft/">
+    <span class="sz-card-top"><img src="assets/aircraft/biplane.png" data-cycle="assets/aircraft/biplane.png,assets/aircraft/airship.png,assets/aircraft/gyrodyne.png,assets/aircraft/quadrocopter.png,assets/aircraft/cargo_airship.png,assets/aircraft/warship.png" alt=""><span><strong>Immersive Aircraft</strong><small>6 aircraft · 3D previews</small></span></span>
+    <p>Scout rooftops, haul supplies and bring your crew home.</p>
+  </a>
+  <a class="sz-card" href="alexs-mobs/">
+    <span class="sz-card-top"><img src="assets/icons-hd/alexsmobs_spawn_egg_grizzly_bear.png" data-cycle="assets/icons-hd/alexsmobs_spawn_egg_grizzly_bear.png,assets/mobs/alexsmobs/bald_eagle.png,assets/mobs/alexsmobs/elephant.png,assets/mobs/alexsmobs/crocodile.png,assets/mobs/alexsmobs/capuchin_monkey.png" alt=""><span><strong>Alex's Mobs</strong><small>19 tameable animals</small></span></span>
+    <p>Tame bears, crows, elephants and more, then manage them from your Pets menu.</p>
   </a>
 </div>
 
@@ -111,6 +119,9 @@ hide:
   <a class="sz-tile" href="serene-seasons/"><img src="assets/icons-hd/sereneseasons_calendar.png" alt=""><span><strong>Serene Seasons</strong><small>Seasons and which crops grow when</small></span></a>
   <a class="sz-tile" href="resource-packs/"><img src="assets/icons-hd/minecraft_painting.png" alt=""><span><strong>Resource Packs</strong><small>Tissou's Zombie and Mutants packs</small></span></a>
   <a class="sz-tile" href="gameplay-mechanics/"><img src="assets/icons-hd/minecraft_clock.png" alt=""><span><strong>Gameplay Mechanics</strong><small>Timers, chances and the numbers behind them</small></span></a>
+  <a class="sz-tile" href="getting-started/land-claims/"><img src="assets/icons/minecraft/compass.png" alt=""><span><strong>Land Claims</strong><small>Protect a base or claim entire chunks</small></span></a>
+  <a class="sz-tile" href="world-loot/"><img src="assets/icons/minecraft/barrel.png" alt=""><span><strong>Chest Loot</strong><small>Find loot locations and drop rates</small></span></a>
+  <a class="sz-tile" href="hordes-infection/cure-inc/"><img src="assets/icons/cure_inc/strong_vaccine.png" alt=""><span><strong>Cures &amp; Vaccines</strong><small>Treat infection and gain immunity</small></span></a>
 </div>
 
 <p class="sz-footnote">Values on this wiki come from the Sinister Zombies pack's own configuration where it has one, and the mods' defaults otherwise. If the server changes a setting, in-game behavior wins. See <a href="about/sources/">how this wiki is made</a>.</p>
