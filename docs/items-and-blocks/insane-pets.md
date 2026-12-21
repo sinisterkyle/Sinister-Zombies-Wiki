@@ -1,6 +1,6 @@
 # Insane Pets items
 
-All 116 items added by Insane Pets (Pet Mod 1.43.0). Click through to the [crafting recipes](../crafting-recipes.md#insane-pets) or see how they're used in [Crops, Lures & Toys](../insane-pets/crops-and-lures.md).
+All 116 items added by Insane Pets (Pet Mod 1.43.0). Click through to the [crafting recipes](../insane-pets/crafting.md) or see how they're used in [Crops, Lures & Toys](../insane-pets/crops-and-lures.md).
 
 ## Blocks and tools
 

@@ -9,6 +9,8 @@
   <div class="mob-card"><div class="mob-img"><img src="../assets/mobs/pets/ice_wyvern.png" alt="Ice Wyvern"></div><div class="mob-text"><strong>Ice Wyvern</strong><span>Ice · Legendary</span></div></div>
 </div>
 
+[Browse all Insane Pets crafting recipes](crafting.md)
+
 ## How to get a pet
 
 1. **Craft a theme's seeds.** Ice, Air, Leaf and Water seeds are cheap. Fire, Death, House and Tech seeds need an easy seed plus harder ingredients.

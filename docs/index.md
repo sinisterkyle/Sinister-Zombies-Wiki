@@ -36,13 +36,17 @@ hide:
 <h2 class="sz-section-title">Featured mods</h2>
 
 <div class="sz-featured">
-  <a class="sz-card" href="create/">
-    <span class="sz-card-top"><img src="assets/icons-hd/create_cogwheel.png" data-cycle="assets/icons-hd/create_cogwheel.png,assets/icons-hd/create_goggles.png,assets/icons/create/mechanical_press.png,assets/icons/create/steam_engine.png,assets/icons/create/water_wheel.png" alt=""><span><strong>Create</strong><small>0.5.1.f</small></span></span>
-    <p>Rotational power, processing machines and every Create recipe in a searchable browser.</p>
+  <a class="sz-card" href="mystery-box/">
+    <span class="sz-card-top"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/sinister-mystery-box.png"><img src="assets/mystery-box.gif" alt="" style="width:84px;height:68px;object-fit:contain"></picture><span><strong>Mystery Box</strong><small>80 possible weapons</small></span></span>
+    <p>Spend a vote key at spawn. Inspect every weapon you can pull in 3D.</p>
   </a>
-  <a class="sz-card" href="alexs-mobs/">
-    <span class="sz-card-top"><img src="assets/icons-hd/alexsmobs_spawn_egg_grizzly_bear.png" data-cycle="assets/icons-hd/alexsmobs_spawn_egg_grizzly_bear.png,assets/mobs/alexsmobs/bald_eagle.png,assets/mobs/alexsmobs/elephant.png,assets/mobs/alexsmobs/crocodile.png,assets/mobs/alexsmobs/capuchin_monkey.png" alt=""><span><strong>Alex's Mobs</strong><small>19 tameable animals</small></span></span>
-    <p>Tame bears, crows, elephants and more, then manage them from your Pets menu.</p>
+  <a class="sz-card" href="insane-pets/">
+    <span class="sz-card-top"><img src="assets/icons-hd/petmod_pet_manager.png" data-cycle="assets/icons-hd/petmod_pet_manager.png,assets/mobs/pets/arctic_fox.png,assets/mobs/pets/armordillo.png,assets/mobs/pets/babydactyl.png,assets/mobs/pets/bee.png" alt=""><span><strong>Insane Pets</strong><small>67 pets · 8 themes</small></span></span>
+    <p>Grow themed crops, craft lures, tame companions and keep them fed, clean and happy.</p>
+  </a>
+  <a class="sz-card" href="marbleds-arsenal/sinister-armory/">
+    <span class="sz-card-top"><img src="assets/icons/sinisterarmory/first_aid_kit.png" data-cycle="assets/icons/sinisterarmory/first_aid_kit.png,assets/icons-hd/tacz/sinisterarmory_ray_mk2.png,assets/mobs/sinisterarmory/drones/void_drone.png,assets/icons/sinisterarmory/frag_grenade.png,assets/mobs/sinisterarmory/crimson_reaper.png" alt=""><span><strong>Sinister Armory</strong><small>Military gear &amp; healing items</small></span></span>
+    <p>Browse the pack's armor sets, goggles, shields, drones, backpacks and healing items.</p>
   </a>
   <a class="sz-card" href="bankaimc/">
     <span class="sz-card-top"><img src="assets/icons-hd/bankaimc_netherite_katana.png" data-cycle="assets/icons-hd/bankaimc_netherite_katana.png,assets/mobs/hollows/horned.png,assets/icons-hd/bankaimc_heilig_bogen.png,assets/mobs/hollows/serpent.png,assets/mobs/hollows/stalker.png" alt=""><span><strong>BankaiMC</strong><small>50 blades · 10 spirits</small></span></span>
@@ -56,17 +60,33 @@ hide:
     <span class="sz-card-top"><img src="assets/icons-hd/marbledsarsenal_black_gp5_gas_mask.png" data-cycle="assets/icons-hd/marbledsarsenal_black_gp5_gas_mask.png,assets/mobs/arsenal/black_juggernaut.png,assets/mobs/arsenal/hazmat.png,assets/mobs/arsenal/swat.png,assets/mobs/arsenal/desert_military.png" alt=""><span><strong>Marbled's Arsenal</strong><small>154 armor pieces · 15 weapons</small></span></span>
     <p>Turn iron into steel, then gear up in riot, military and Juggernaut armor, plus the pack's own Sinister Armory sets, goggles, drones and backpacks.</p>
   </a>
-  <a class="sz-card" href="marbleds-arsenal/sinister-armory/">
-    <span class="sz-card-top"><img src="assets/icons/sinisterarmory/first_aid_kit.png" data-cycle="assets/icons/sinisterarmory/first_aid_kit.png,assets/icons-hd/tacz/sinisterarmory_ray_mk2.png,assets/mobs/sinisterarmory/drones/void_drone.png,assets/icons/sinisterarmory/frag_grenade.png,assets/mobs/sinisterarmory/crimson_reaper.png" alt=""><span><strong>Sinister Armory</strong><small>Military gear &amp; healing items</small></span></span>
-    <p>Browse the pack's armor sets, goggles, shields, drones, backpacks and healing items.</p>
-  </a>
   <a class="sz-card" href="tacz/">
     <span class="sz-card-top"><img src="assets/icons-hd/tacz/ak47.png" data-cycle="assets/icons-hd/tacz/ak47.png,assets/icons-hd/tacz/glock_17.png,assets/icons-hd/tacz/aa12.png,assets/icons-hd/tacz/m4a1.png" alt=""><span><strong>TaCZ Guns</strong><small>70 guns · 128 attachments</small></span></span>
     <p>Loot guns from the Lost Cities or build them at the Gun Smith Table: stats, ammo and attachments.</p>
   </a>
-  <a class="sz-card" href="insane-pets/">
-    <span class="sz-card-top"><img src="assets/icons-hd/petmod_pet_manager.png" data-cycle="assets/icons-hd/petmod_pet_manager.png,assets/mobs/pets/arctic_fox.png,assets/mobs/pets/armordillo.png,assets/mobs/pets/babydactyl.png,assets/mobs/pets/bee.png" alt=""><span><strong>Insane Pets</strong><small>67 pets · 8 themes</small></span></span>
-    <p>Grow themed crops, craft lures, tame companions and keep them fed, clean and happy.</p>
+  <a class="sz-card" href="alexs-mobs/">
+    <span class="sz-card-top"><img src="assets/icons-hd/alexsmobs_spawn_egg_grizzly_bear.png" data-cycle="assets/icons-hd/alexsmobs_spawn_egg_grizzly_bear.png,assets/mobs/alexsmobs/bald_eagle.png,assets/mobs/alexsmobs/elephant.png,assets/mobs/alexsmobs/crocodile.png,assets/mobs/alexsmobs/capuchin_monkey.png" alt=""><span><strong>Alex's Mobs</strong><small>19 tameable animals</small></span></span>
+    <p>Tame bears, crows, elephants and more, then manage them from your Pets menu.</p>
+  </a>
+  <a class="sz-card" href="create/">
+    <span class="sz-card-top"><img src="assets/icons-hd/create_cogwheel.png" data-cycle="assets/icons-hd/create_cogwheel.png,assets/icons-hd/create_goggles.png,assets/icons/create/mechanical_press.png,assets/icons/create/steam_engine.png,assets/icons/create/water_wheel.png" alt=""><span><strong>Create</strong><small>0.5.1.f</small></span></span>
+    <p>Rotational power, processing machines and every Create recipe in a searchable browser.</p>
+  </a>
+  <a class="sz-card" href="sportsmc/">
+    <span class="sz-card-top"><img src="assets/sportsmc/football.png" data-cycle="assets/sportsmc/football.png,assets/sportsmc/tennis_racket.png,assets/sportsmc/tennis_ball.png,assets/sportsmc/field_blueprint_bowling.png" alt=""><span><strong>SportsMC</strong><small>4 match modes · 10 arcade games</small></span></span>
+    <p>Call a play, serve an ace or challenge a friend in the Card Dojo.</p>
+  </a>
+  <a class="sz-card" href="farmers-delight/">
+    <span class="sz-card-top"><img src="assets/farmers-delight/hamburger.png" data-cycle="assets/farmers-delight/hamburger.png,assets/farmers-delight/beef_stew.png,assets/farmers-delight/fried_rice.png,assets/farmers-delight/pasta_with_meatballs.png,assets/farmers-delight/roast_chicken_block.png" alt=""><span><strong>Farmer's Delight</strong><small>Farming · 327 recipes</small></span></span>
+    <p>Grow wild crops, cook hearty meals and serve a feast for your crew.</p>
+  </a>
+  <a class="sz-card" href="furniture-decor/">
+    <span class="sz-card-top"><img src="assets/decor/refurbished_furniture-red_sofa.png" data-cycle="assets/decor/refurbished_furniture-red_sofa.png,assets/decor/refurbished_furniture-oak_chair.png,assets/decor/refurbished_furniture-computer.png,assets/decor/refurbished_furniture-blue_grill.png,assets/decor/refurbished_furniture-light_fridge.png,assets/decor/refurbished_furniture-oak_desk.png" alt=""><span><strong>Furniture &amp; Decor</strong><small>579 survival items</small></span></span>
+    <p>Furnish your safe house, wire the lights and build an outdoor kitchen.</p>
+  </a>
+  <a class="sz-card" href="storage-logistics/">
+    <span class="sz-card-top"><img src="assets/storage/storagedrawers-oak_full_drawers_4.png" data-cycle="assets/storage/storagedrawers-oak_full_drawers_4.png,assets/storage/storagedrawers-controller.png,assets/storage/storagedrawers-warped_full_drawers_2.png,assets/storage/storagedrawers-compacting_drawers_3.png,assets/storage/storagedrawers-crimson_full_drawers_1.png,assets/storage/storagedrawers-drawer_key.png" alt=""><span><strong>Storage &amp; Logistics</strong><small>75 survival items</small></span></span>
+    <p>Sort a supply run in two clicks with drawers, controllers and upgrades.</p>
   </a>
 </div>
 
@@ -86,7 +106,7 @@ hide:
   <a class="sz-tile" href="getting-started/"><img src="assets/icons-hd/minecraft_writable_book.png" alt=""><span><strong>Getting Started</strong><small>Joining, first nights, survival tips</small></span></a>
   <a class="sz-tile" href="hostile-mobs/"><img src="assets/icons-hd/minecraft_rotten_flesh.png" alt=""><span><strong>Hostile Mobs</strong><small>Zombies, Hollows and Nether threats</small></span></a>
   <a class="sz-tile" href="items-and-blocks/"><img src="assets/icons-hd/minecraft_chest.png" alt=""><span><strong>Items &amp; Blocks</strong><small>Full catalogs with in-game icons</small></span></a>
-  <a class="sz-tile" href="crafting-recipes/"><img src="assets/icons-hd/minecraft_crafting_table.png" alt=""><span><strong>Crafting Recipes</strong><small>Read straight from the recipe files</small></span></a>
+  <a class="sz-tile" href="crafting-recipes/"><img src="assets/icons-hd/minecraft_crafting_table.png" alt=""><span><strong>Crafting Recipes</strong><small>Vanilla survival essentials</small></span></a>
   <a class="sz-tile" href="exploration/"><img src="assets/icons-hd/minecraft_map.png" alt=""><span><strong>Exploration</strong><small>The ruined world and its dangers</small></span></a>
   <a class="sz-tile" href="serene-seasons/"><img src="assets/icons-hd/sereneseasons_calendar.png" alt=""><span><strong>Serene Seasons</strong><small>Seasons and which crops grow when</small></span></a>
   <a class="sz-tile" href="resource-packs/"><img src="assets/icons-hd/minecraft_painting.png" alt=""><span><strong>Resource Packs</strong><small>Tissou's Zombie and Mutants packs</small></span></a>

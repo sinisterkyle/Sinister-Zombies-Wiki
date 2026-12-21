@@ -423,7 +423,9 @@ def h_recipes(args, kw, base):
 
 def recipe_page(r):
     """The page where a recipe is listed in full."""
-    if r['mod'] in ('petmod', 'bankaimc'):
+    if r['mod'] == 'petmod':
+        return 'insane-pets/crafting/'
+    if r['mod'] == 'bankaimc':
         return 'crafting-recipes/'
     if r['mod'] == 'tacz':
         if r.get('pack') == 'sinisterarmory':
@@ -569,11 +571,11 @@ def h_guns(args, kw, base):
     guns = [g for g in T.get('guns', []) if g['type'] in kw.get('type', '').split(',')]
     if 'pack' in kw:
         guns = [g for g in guns if g.get('pack') == kw['pack']]
-    return render_gun_cards(guns, base)
+    return render_gun_cards(guns, base, box=kw.get("pool") == "box")
 
 
 
-def render_gun_cards(guns, base):
+def render_gun_cards(guns, base, box=False):
     T = DATA.get('tacz', {})
     guns.sort(key=lambda g: (g['sort'], g['name']))
     ammo_names = {a['id']: a['name'] for a in T.get('ammo', [])}
@@ -600,11 +602,15 @@ def render_gun_cards(guns, base):
         rec = ''.join(render_recipe(r, base) for r in by_out.get(g['item'], []))
         if not rec:
             rec = '<div class="gun-norecipe">No Gun Smith Table recipe is included in this pack.</div>'
+        footer = f'<div class="gun-recipe">{rec}</div>'
+        if box:
+            source = "Sinister Armory" if g.get("pack") == "sinisterarmory" else "TaCZ"
+            footer = f'<small class="gun-desc">{source} · {esc(g["type"].upper())}</small>'
         cards.append(f'''<div class="gun-card" id="gun-{g["id"]}" data-search="{esc((g["name"] + " " + g["id"] + " " + ammo_names.get(aid, g.get("ammo_name", ""))).lower())}">
 <div class="gun-top"><div class="gun-img"><img class="gun-icon" src="{base}assets/icons-hd/tacz/{g["id"]}.png" width="128" height="128" alt="{esc(g["name"])}" loading="lazy"></div>
 <div class="gun-head"><span class="gun-name">{esc(g["name"])}</span><span class="gun-desc">{esc(g.get("desc", ""))}</span>
 <div class="gun-stats">{st}</div>{fall}</div></div>
-<div class="gun-recipe">{rec}</div></div>''')
+{footer}</div>''')
     s = '<div class="mc-filter"><input type="search" class="mc-filter-input" placeholder="Filter by name or ammo…" aria-label="Filter weapons"></div>' if len(guns) > 6 else ''
     return f'<div class="mc-recipes-wrap">{s}<div class="gun-list">' + ''.join(cards) + '</div></div>'
 

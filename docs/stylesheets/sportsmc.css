@@ -1,0 +1,12 @@
+
+.sport-picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,215px),1fr));gap:10px}
+.md-typeset .sport-picks a{display:grid;grid-template-columns:56px 1fr;gap:10px;align-items:center;border:1px solid #8884;border-left:3px solid #c32b35;background:#8881;padding:14px;color:inherit}
+.md-typeset .sport-picks a:is(:hover,:focus-visible){background:#dd313120;border-color:#ff434b}
+.sport-picks :is(img,i){width:56px;image-rendering:pixelated;text-align:center;color:#ff5359;font:42px monospace}
+.sport-picks small{display:block;line-height:1.45;opacity:.8}
+.sport-craft{display:inline-flex;flex-wrap:wrap;gap:12px;align-items:center;background:#c6c6c6;color:#353535;padding:14px;border:3px outset #fff;box-shadow:0 0 0 2px #000;font-size:14px}
+.sport-craft strong{width:100%}
+.sport-craft div{display:grid;grid-template-columns:40px 40px}
+.sport-craft span{display:grid;place-items:center;width:40px;height:40px;background:#888;border:2px inset white}
+.sport-craft img{width:34px;image-rendering:pixelated}
+.sport-craft b{font-size:34px;color:#555}

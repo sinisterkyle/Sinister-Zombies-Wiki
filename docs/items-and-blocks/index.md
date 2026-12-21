@@ -17,7 +17,7 @@ Catalogs of every item and block added by the documented mods, with the **icon r
 
 ## Where to find recipes
 
-- **[Crafting Recipes](../crafting-recipes.md)** for Insane Pets and BankaiMC.
+- **[Crafting Recipes](../crafting-recipes.md)** for vanilla essentials and BankaiMC. See [Insane Pets recipes](../insane-pets/crafting.md) for pet supplies.
 - **[Military Gear](../marbleds-arsenal/index.md)** for steel, armor and melee weapons.
 - **[Weapons](../tacz/weapons.md)**, **[Ammo](../tacz/ammo.md)** and **[Attachments](../tacz/attachments.md)** for TaCZ workbench recipes.
 - **[Create Crafting](../create/crafting.md)**, **[Processing](../create/processing.md)** and **[Stonecutting](../create/stonecutting.md)** for Create.

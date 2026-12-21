@@ -14,7 +14,7 @@ Thanks for supporting the server! Choose a listing below to open its voting page
   <div class="sz-vote-reward-copy">
     <span class="sz-vote-eyebrow">Vote reward</span>
     <h2>Earn a Mystery Box Key</h2>
-    <p><strong>Every vote earns 1 Mystery Box Key.</strong> Use your key at the Mystery Box at spawn to open it once.</p>
+    <p><strong>Every vote earns 1 <a href="../mystery-box/">Mystery Box</a> Key.</strong> Use your key at the Mystery Box at spawn to open it once.</p>
   </div>
   <img class="sz-vote-key-art" src="../assets/mystery-box-key.png" alt="Mystery Box Key">
 </div>

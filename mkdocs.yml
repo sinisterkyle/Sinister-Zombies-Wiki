@@ -57,6 +57,9 @@ extra_css:
   - stylesheets/extra.css
   - stylesheets/containment.css
   - stylesheets/field.css
+  - stylesheets/farmers-delight.css
+  - stylesheets/decor.css
+  - stylesheets/sportsmc.css
 
 extra_javascript:
   - javascripts/sz.js
@@ -67,6 +70,9 @@ extra_javascript:
 nav:
   - Home: index.md
   - Vote: vote.md
+  - Mystery Box:
+      - mystery-box/index.md
+      - Weapon Pool: mystery-box/weapons.md
   - Getting Started:
       - getting-started/index.md
       - Installation & Joining: getting-started/installation.md
@@ -74,6 +80,7 @@ nav:
       - Land Claims: getting-started/land-claims.md
   - Insane Pets:
       - insane-pets/index.md
+      - Crafting Recipes: insane-pets/crafting.md
       - Pet List: insane-pets/pet-list.md
       - Crops, Lures & Toys: insane-pets/crops-and-lures.md
       - Care, Homes & Trading: insane-pets/care.md
@@ -117,6 +124,37 @@ nav:
       - Processing: create/processing.md
       - Crafting Recipes: create/crafting.md
       - Stonecutting: create/stonecutting.md
+  - SportsMC:
+      - sportsmc/index.md
+      - Football: sportsmc/football.md
+      - Tennis: sportsmc/tennis.md
+      - Bowling: sportsmc/bowling.md
+      - Card Dojo: sportsmc/card-dojo.md
+      - Arcade: sportsmc/arcade.md
+  - Farmer's Delight:
+      - farmers-delight/index.md
+      - Farming & Foraging: farmers-delight/farming.md
+      - Crafting & Equipment: farmers-delight/crafting.md
+      - Cutting Board: farmers-delight/cutting.md
+      - Cooking Pot: farmers-delight/cooking.md
+      - Stove & Skillet: farmers-delight/heat.md
+      - Create Automation: farmers-delight/create.md
+  - Furniture & Decor:
+      - furniture-decor/index.md
+      - Living Room & Storage: furniture-decor/living.md
+      - Kitchen: furniture-decor/kitchen.md
+      - Bathroom: furniture-decor/bathroom.md
+      - Power & Lighting: furniture-decor/power.md
+      - Outdoor Furniture: furniture-decor/outdoors.md
+      - Industrial Decor: furniture-decor/industrial.md
+      - Camp Furniture: furniture-decor/camp.md
+      - Paintings & Easels: furniture-decor/art.md
+  - Storage & Logistics:
+      - storage-logistics/index.md
+      - Wooden Drawers: storage-logistics/drawers.md
+      - Controllers & Trim: storage-logistics/network.md
+      - Keys & Labels: storage-logistics/keys.md
+      - Upgrades & Redstone: storage-logistics/upgrades.md
   - World:
       - World Generation: world-generation.md
       - Natural Chest Loot: world-loot.md
