@@ -10,3 +10,30 @@
 .sport-craft span{display:grid;place-items:center;width:40px;height:40px;background:#888;border:2px inset white}
 .sport-craft img{width:34px;image-rendering:pixelated}
 .sport-craft b{font-size:34px;color:#555}
+
+.sports-demo{background:linear-gradient(145deg,#211b23,#10131e 56%);border:1px solid #603539;border-top:3px solid #ff5151;border-radius:9px;padding:12px;color:#f0edf2;box-shadow:0 10px 24px #0003;font-size:.74rem;scroll-margin-top:110px}
+.sports-demo .cab-head,.sports-demo .bank,.sports-demo .keys{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.sports-demo .cab-head{justify-content:space-between}
+.sports-demo .cab-head b,.sports-demo output{font:700 .69rem monospace;letter-spacing:.09em;color:#ffab91}
+.sports-demo output{color:#75ffd8;font-size:.95rem}
+.sports-demo button,.md-typeset button.cab-jump{color:#fff;background:#252838;border:1px solid #41475a;padding:6px 10px;border-radius:5px;cursor:pointer;font-size:.69rem;line-height:1.35;touch-action:manipulation}
+.sports-demo button:is(:hover,:focus-visible,[aria-pressed=true]),.sports-demo button.run,.md-typeset button.cab-jump:hover{background:#652833;border-color:#ff625d}
+.sports-demo .cab-list,.sports-demo .hand{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin:10px 0}
+.sports-demo .cab-list button{padding:7px 1px;font-size:.63rem}
+.sports-demo canvas{display:block;width:100%;max-width:570px;height:auto;margin:10px auto;border:1px solid #393848;border-radius:5px;cursor:pointer;touch-action:manipulation}
+.sports-demo canvas:focus-visible{outline:1px solid #ff8670}
+.sports-demo .cab-head span{flex:1;text-align:center;font-size:.65rem}
+.sports-demo .keys{justify-content:center;margin-top:9px}
+.sports-demo .keys:empty{display:none}
+.sports-demo .keys button{user-select:none;touch-action:none;min-width:46px;font-weight:700}
+.sports-demo .bank{color:#c1c4d1;min-height:42px;font-size:.65rem;margin:7px 0}
+.sports-demo .bank b{min-width:56px;color:#fff}
+.sports-demo .bank-card{border-bottom:2px solid var(--ink);padding:4px;background:#ffffff0d}
+.sports-demo .bank-card.winner{outline:2px solid #ffe07f}
+.sports-demo .duel{background:linear-gradient(100deg,#442028,#161624,#153548);padding:16px;text-align:center;min-height:78px;display:grid;align-content:center}
+.sports-demo .hand button{display:flex;flex-direction:column;align-items:center;gap:4px;padding:9px 2px;border-top:4px solid var(--ink);background:linear-gradient(#303140,#101422);border-radius:7px}
+.sports-demo .hand button:enabled:hover{transform:translateY(-3px);border-color:var(--ink)}
+.sports-demo .hand button small{color:var(--ink);font-size:.6rem}
+.sports-demo .hand button strong{font-size:1.22rem;color:#fff}
+.sports-demo .hand button span{font-size:.58rem;color:#bfc2d3}
+@media(max-width:600px){.sports-demo{padding:7px}.sports-demo .cab-list{grid-template-columns:repeat(2,1fr)}.sports-demo .hand{gap:3px}.sports-demo .hand button strong{font-size:.78rem}.sports-demo .hand button small{font-size:.49rem}.sports-demo .hand button span{overflow-wrap:anywhere;font-size:.5rem}.sports-demo .keys button{min-width:36px}}

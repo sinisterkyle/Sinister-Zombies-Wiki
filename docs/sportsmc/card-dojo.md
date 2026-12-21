@@ -4,6 +4,12 @@
 
 Press **Home → Card Dojo**. Invite a player or challenge the CPU Sensei. Pick the match length and watch the game target at the top of the board.
 
+## Practice against Sensei
+
+<div class="sports-demo" data-sports-demo="dojo" tabindex="0" aria-label="Card Dojo practice match"></div>
+
+**Fire beats Ice · Ice beats Water · Water beats Fire.** This untimed practice match uses the SportsMC deck with a random opponent. The colored stripe shows the card color. The symbol shows its element.
+
 ## Play a round
 
 Click a card or press **1–5** before time runs out. Wait too long and the game plays a random card. Both picks reveal together. **Esc** hides the board while the match continues. Press **Home** to return.

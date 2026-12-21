@@ -67,6 +67,7 @@ extra_javascript:
   - javascripts/containment.js
   - javascripts/field.js
   - javascripts/guns3d.js
+  - javascripts/sportsmc.js
   - javascripts/survival.js
 
 nav:

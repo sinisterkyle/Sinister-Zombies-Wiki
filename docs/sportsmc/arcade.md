@@ -4,6 +4,10 @@
 
 Press **Home → Arcade**. Use **← / →** to browse games and **Enter** to play. Compare your personal best with the server’s top ten. **P** pauses or resumes, **Esc** returns to the arcade and **R** retries after game over. Pause only stops the minigame.
 
+<div class="sports-demo" data-sports-demo="arcade"></div>
+
+**Practice here.** Pick a game and press **Play**. Use the controls below the screen or your keyboard. **P** pauses. These short demos simplify the in-game rules and keep scores off the server leaderboard.
+
 ## Block Stack
 
 Fill horizontal rows without gaps to clear lines. Keep space near the top as the pieces speed up. Save a long piece for a deep opening.

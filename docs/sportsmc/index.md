@@ -6,8 +6,8 @@ Press **Home** to open SportsMC. Invite a rival, practice against the CPU or go 
 <a href="football/"><img src="../assets/sportsmc/football.png" alt=""><span><strong>Football ↗</strong><small>Read the coverage, call a play and take it to the end zone.</small></span></a>
 <a href="tennis/"><img src="../assets/sportsmc/tennis_racket.png" alt=""><span><strong>Tennis ↗</strong><small>Time your serve and work the angles in singles or doubles.</small></span></a>
 <a href="bowling/"><img src="../assets/sportsmc/field_blueprint_bowling.png" alt=""><span><strong>Bowling ↗</strong><small>Line up a strike, add spin and pick up the spare.</small></span></a>
-<a href="card-dojo/"><i aria-hidden="true">♠</i><span><strong>Card Dojo ↗</strong><small>Read your opponent and bank three different colors.</small></span></a>
-<a href="arcade/"><i aria-hidden="true">▦</i><span><strong>Arcade ↗</strong><small>Chase a high score across ten solo games.</small></span></a>
+<a href="card-dojo/"><img src="../assets/sportsmc/dojo-preview.svg" alt=""><span><strong>Card Dojo ↗</strong><small>Practice against Sensei and bank three different colors.</small></span></a>
+<a href="arcade/"><img src="../assets/sportsmc/arcade-preview.svg" alt=""><span><strong>Arcade ↗</strong><small>Try all ten games right here in the wiki.</small></span></a>
 </div>
 
 ## Start a match
