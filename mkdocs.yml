@@ -163,8 +163,7 @@ nav:
       - Components: immersive-aircraft/components.md
       - Upgrades: immersive-aircraft/upgrades.md
       - Weapons & Optics: immersive-aircraft/weapons.md
-  - Ender Telepads:
-      - ender-telepads/index.md
+  - Ender Telepads: ender-telepads/index.md
   - World:
       - World Generation: world-generation.md
       - Natural Chest Loot: world-loot.md
