@@ -1,0 +1,23 @@
+.dc-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:10px;align-items:stretch}
+.md-typeset .dc-list details.dc-item{margin:0;padding:0;border:1px solid #85858c55;border-left:3px solid #98393d;border-radius:5px;background:#7771;box-shadow:none;scroll-margin-top:120px;min-width:0}
+.md-typeset .dc-list details:is(:hover,:target,[open]){border-color:#eb464b}
+.md-typeset .dc-list details[open]{grid-column:1/-1}
+.md-typeset .dc-list summary{display:flex;align-items:center;gap:12px;margin:0;padding:10px;background:none;cursor:pointer;font-size:.76rem;line-height:1.25;min-height:94px}
+.md-typeset .dc-list summary::before{display:none}
+.md-typeset .dc-list summary::after{content:'+';position:static;mask:none;-webkit-mask:none;background:none;color:var(--signal,#e94848);margin-left:auto;font-size:1rem}
+.md-typeset .dc-list details[open] summary::after{content:'−'}
+.dc-list small{display:block;font-size:.62rem;font-weight:500;opacity:.76;margin-top:5px}
+.dc-list summary img{width:68px;height:68px;object-fit:contain;flex:none}
+.dc-list img{image-rendering:pixelated}
+.dc-list .dc-body{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr));gap:18px;padding:16px;border-top:1px solid #8883;font-size:.75rem}
+.dc-body>div:first-child>img{display:block;margin:auto;width:172px;height:172px;object-fit:contain}
+.dc-body code{overflow-wrap:anywhere}
+.dc-method{padding:10px 0}
+.dc-method small{text-transform:uppercase;color:var(--signal,#ff5252);letter-spacing:.08em;opacity:1;font-weight:bold}
+.dc-path{display:flex;align-items:center;gap:12px;font-size:22px;margin:9px 0}
+.dc-in,.dc-out{display:grid;grid-template-columns:repeat(3,36px);padding:6px;border:2px outset #eee;background:#c6c6c6}
+.dc-out{grid-template-columns:36px}
+.dc-path span{display:grid;place-items:center;position:relative;width:36px;height:36px;background:#888;border:2px inset #eee}
+.dc-path b{position:absolute;bottom:-4px;right:0;color:white;text-shadow:1px 1px 2px black;font-size:14px}
+.dc-path img{width:30px;height:30px;object-fit:contain}
+.dc-list .mc-hidden{display:none}
