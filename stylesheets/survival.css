@@ -1,0 +1,16 @@
+.md-typeset .sz-evac,.md-typeset .sz-kit{margin:1em 0;padding:18px;border:1px solid #8b353b;border-left:4px solid #ff4349;border-radius:6px;background:linear-gradient(115deg,#671e2345,#151519);color:#f1eeee;display:flow-root}
+.sz-evac img{float:right;width:clamp(70px,20%,135px);height:165px;object-fit:contain;image-rendering:pixelated}
+.sz-evac small{font:bold 12px monospace;color:#ff8484;letter-spacing:2px}
+.md-typeset .sz-evac h2{margin:.4em 0;font-weight:750;color:white}
+.md-typeset .sz-evac button,.md-typeset .sz-kit button{padding:7px 12px;color:#fff;border:1px solid #a94848;background:#47171a;border-radius:4px;cursor:pointer;margin-right:1em}
+.md-typeset .sz-kit{background:#16171a;border-color:#414246;border-left-color:#ef4148}
+.sz-kit>div{display:flex;justify-content:space-between;gap:10px}
+.sz-kit output{white-space:nowrap;color:#90e5ac}
+.sz-kit progress{width:100%;height:8px;accent-color:#71d797}
+.sz-kit label{display:flex;align-items:baseline;gap:12px;padding:10px 0;border-bottom:1px solid #ffffff17;cursor:pointer}
+.sz-kit input{accent-color:#71d797;transform:scale(1.25);flex:none}
+.sz-kit input:checked+span{color:#90e5ac}
+.md-typeset .sz-kit button{font-size:.66rem;margin-top:12px;background:#25252a;border-color:#555}
+.sz-present{font-size:.7rem;color:#b9dfbf;align-self:center;padding:10px 0}
+.sz-present:before{content:'●';color:#68e590;margin-right:8px}
+

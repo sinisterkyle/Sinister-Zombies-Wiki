@@ -43,9 +43,21 @@
     return {faces,extent:sub(max,min),diameter:Math.hypot(...sub(max,min))};
   }
 
+  // Map both UV axes along each edge of a triangular Blockbench face.
+  function meshGeometry(g){
+    const faces=[];
+    for(const [p,q,r] of g.triangles){
+      const u=sub(q,p),v=sub(r,p),n=cross(u,v),length=Math.hypot(...n);
+      if(!length)continue;
+      faces.push({p,u,v,n:n.map(x=>x/length),uv:p.slice(3),
+        size:[u[3],v[4]],other:[v[3],u[4]]});
+    }
+    return {faces,extent:g.extent,diameter:Math.hypot(...g.extent)};
+  }
+
   // Orthographic textured quads with a depth buffer, including on browsers without WebGL.
   function renderer(canvas,g,image) {
-    const {faces,extent,diameter}=geometry(g);
+    const {faces,extent,diameter}=g.triangles?meshGeometry(g):geometry(g);
     const atlas=document.createElement('canvas'),tex=atlas.getContext('2d');
     const tw=atlas.width=image.naturalWidth,th=atlas.height=image.naturalHeight;
     tex.drawImage(image,0,0);
@@ -63,7 +75,7 @@
       }
       const out=buffer.data;out.fill(0);depth.fill(-Infinity);
       const scale=.89*Math.min(w/diameter,h/dot(up.map(Math.abs),extent));
-      for(const {p,u,v,n,uv,size,glow} of faces){
+      for(const {p,u,v,n,uv,size,glow,other} of faces){
         const ax=dot(u,right)*scale,ay=-dot(u,up)*scale,bx=dot(v,right)*scale,by=-dot(v,up)*scale;
         const det=ax*by-ay*bx;if(Math.abs(det)<.03)continue;
         const x=w/2+dot(p,right)*scale,y=h/2-dot(p,up)*scale;
@@ -76,9 +88,9 @@
         for(let j=top;j<bottom;j++)for(let i=left;i<end;i++){
           const dx=i+.5-x,dy=j+.5-y;
           const a=(dx*by-dy*bx)/det,b=(dy*ax-dx*ay)/det;
-          if(a<0||a>=1||b<0||b>=1)continue;
+          if(a<0||b<0||(other ? a+b>1 : a>=1||b>=1))continue;
           const k=j*w+i,d=z+a*az+b*bz;if(depth[k]>d)continue;
-          const tx=Math.floor((uv[0]+size[0]*a)*sx),ty=Math.floor((uv[1]+size[1]*b)*sy);
+          const tx=Math.floor((uv[0]+size[0]*a+(other?other[0]*b:0))*sx),ty=Math.floor((uv[1]+size[1]*b+(other?other[1]*a:0))*sy);
           const t=4*(ty*tw+tx);if(!pixels[t+3])continue;
           depth[k]=d;
           for(let c=0;c<3;c++)out[k*4+c]=pixels[t+c]*light;
@@ -91,6 +103,8 @@
 
   const base=new URL('../assets/guns3d/',document.currentScript.src);
   function open(icon){
+    const aircraft=!!icon.closest('.aircraft-card');
+    const modelBase=aircraft?new URL('../aircraft3d/',base):base;
     const id=icon.src.split('/').pop().split('.')[0];
     const trigger=icon.closest('.gun-img');
     const same=trigger.getAttribute('aria-expanded')==='true';
@@ -100,6 +114,7 @@
     const modal=document.createElement('section');
     modal.className='gun-view';modal.setAttribute('aria-labelledby','gun-title');
     modal.innerHTML='<header><div><small>ARMORY // 3D PREVIEW</small><h2 id="gun-title"></h2></div><button aria-label="Close preview">×</button></header><canvas tabindex="0" aria-label="Drag to rotate in any direction or use arrow keys"></canvas><p role="status">Loading model…</p><footer><span>Drag to rotate</span><button class="spin"></button><button class="reset">↺ Reset position</button></footer>';
+    if(aircraft)modal.querySelector('small').textContent='HANGAR // 3D PREVIEW';
     modal.querySelector('h2').textContent=icon.alt;
     (trigger.closest('.gun-top')||trigger.parentElement).after(modal);
     modal.scrollIntoView({block:'nearest'});
@@ -116,7 +131,7 @@
     }
     function reset(){
       basis=[[0,0,1],[0,1,0],[-1,0,0]];
-      turn(-.31,.18);
+      turn(aircraft ? -.72 : -.31,aircraft ? .33 : .18);
     }
     function animate(now){
       if(auto&&canvas.offsetWidth&&!drag&&!document.hidden&&now-last>=33){
@@ -146,8 +161,8 @@
     modal.close=()=>{trigger.setAttribute("aria-expanded","false");observer.disconnect();cancelAnimationFrame(frame);modal.remove();};
     modal.onkeydown=e=>{if(e.key==='Escape'){modal.close();trigger.focus();}};
     canvas.focus({preventScroll:true});
-    const image=new Image();image.src=new URL(id+'.png',base);
-    Promise.all([fetch(new URL(id+'.json',base)).then(r=>r.json()),image.decode()]).then(([g])=>{
+    const image=new Image();image.src=new URL(id+'.png',modelBase);
+    Promise.all([fetch(new URL(id+'.json',modelBase)).then(r=>r.json()),image.decode()]).then(([g])=>{
       if(!modal.isConnected)return;
       draw=renderer(canvas,g,image);draw(basis);observer.observe(canvas);
       status.hidden=true;frame=requestAnimationFrame(animate);

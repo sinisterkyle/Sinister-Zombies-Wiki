@@ -21,3 +21,29 @@
 .dc-path b{position:absolute;bottom:-4px;right:0;color:white;text-shadow:1px 1px 2px black;font-size:14px}
 .dc-path img{width:30px;height:30px;object-fit:contain}
 .dc-list .mc-hidden{display:none}
+
+/* Aircraft hangar */
+.md-typeset .aircraft-card .air-recipe{margin:8px 0 0;border-color:#843640;font-size:.72rem}
+.md-typeset .aircraft-card .air-recipe summary{background:#8c202622;padding-block:6px}
+.aircraft-card .gun-top>img{image-rendering:pixelated;flex:none;max-width:25%;height:auto}
+.aircraft-card .gun-head small{display:block;font-size:.65rem;line-height:1.4;color:var(--sz-text-dim)}
+.aircraft-card .gun-head>strong:not(.gun-name){font-size:.81rem;color:#ffab91}
+.aircraft-card .gun-top{flex-direction:row;align-items:center;gap:12px}
+.aircraft-card .gun-img,.aircraft-card .gun-img img{width:96px;height:96px}
+.md-typeset .aircraft-card .gun-desc{margin:3px 0 6px}
+.flight-panel{display:grid;grid-template-columns: minmax(218px, 43%) 1fr;gap:18px;margin-top:10px;padding:10px 4px 0;border-top:1px solid #8884;font-size:.72rem;line-height:1.5}
+.flight-panel .dc-method{padding:0;font-size:.64rem}
+.flight-panel .dc-path{margin:5px 0;gap:9px}
+.flight-panel .dc-path span{width:30px;height:30px}
+.flight-panel .dc-path img{width:25px;height:25px}
+.flight-panel .dc-in{grid-template-columns:repeat(3,30px)}
+.flight-panel .dc-out{grid-template-columns:30px}
+.flight-panel strong{color:var(--signal,#ff5252);text-transform:uppercase;letter-spacing:.08em;font-size:.56rem}
+.md-typeset .flight-panel p{margin:5px 0}
+.md-typeset .flight-panel details{margin:8px 0 0;border-color:#843640;font-size:.68rem}
+.md-typeset .flight-panel summary{background:#8c202622;padding-block:5px}
+@media(max-width:640px){
+ .flight-panel{grid-template-columns:1fr;gap:10px}
+ .aircraft-card .gun-img,.aircraft-card .gun-img img{width:76px;height:76px}
+ .aircraft-card .gun-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
